@@ -1396,14 +1396,14 @@
     "translatedAt": "2026-11-24T04:23:23.176Z"
   },
   "xx025/carrot": {
-    "positioning": "按场景分类的 AI 工具导航，快速筛选可用资源",
-    "summary": "收录 AI 助手、智能搜索、Agent、开发、创作与行业应用等数百个网站，按使用场景分类便于查找比较。通过免费使用、需登录、需国际网络等标记帮助快速筛选，支持社区提交站点与反馈纠错，并提供在线导航站浏览。",
+    "positioning": "AI 工具导航大全，按场景分类快速查找免费实用的 AI 资源",
+    "summary": "收录 AI 助手、智能搜索、Agent 自动化、模型 API、编程开发、图像音视频创作等数百个站点，按使用场景分为 12 个大类，方便查找和比较。每个站点标注免费额度、登录要求和网络条件等标记，帮助用户快速筛选合适的工具。",
     "scenarios": [
-      "快速寻找免费 AI 聊天工具",
-      "按场景对比 AI 创作平台",
-      "开发者查找模型 API 服务",
-      "发现绘画视频类 AI 工具",
-      "跟踪新增的 AI 资源动态"
+      "快速挑选合适的 AI 聊天助手",
+      "开发者查找模型 API 与算力服务",
+      "创作者寻找图像视频生成工具",
+      "对比免费 AI 工具使用额度",
+      "了解 AI 工具生态与资讯"
     ],
     "quickStart": "见 README",
     "categories": [
@@ -1415,9 +1415,9 @@
       "工具合集",
       "ChatGPT",
       "免费资源",
-      "资源索引"
+      "智能助手"
     ],
-    "translatedAt": "2026-11-21T23:54:04.169Z"
+    "translatedAt": "2026-11-29T00:46:01.262Z"
   },
   "The-Vibe-Company/quivr": {
     "positioning": "开源内容流检索引擎，支持混合搜索与主题监控",
@@ -2502,30 +2502,29 @@
     "translatedAt": "2026-10-26T23:15:09.113Z"
   },
   "matthart1983/netwatch": {
-    "positioning": "终端里的网络诊断工具，可视查看流量、连接与网络行为",
-    "summary": "netwatch 是一个用 Rust 编写的终端 TUI 网络诊断工具，单个二进制文件、无需配置，支持 Linux、macOS、Windows 和 FreeBSD。它提供十个标签页，展示连接与进程、逐跳延迟、接口速率，并可在有抓包权限时解码到应用层，包括 TLS 解密与 JA4 指纹。其 Diagnose 标签会学习网络的正常基线，发现异常时按检查项排序可能原因，并在修复生效后自动关闭问题；还提供 daemon 模式导出 Prometheus 指标。",
+    "positioning": "终端网络诊断工具，实时查看流量、连接与网络行为",
+    "summary": "netwatch 是用 Rust 编写的终端网络诊断工具，支持 Linux、macOS、Windows 和 FreeBSD。它以 TUI 展示每个连接及其进程、逐跳延迟、实时数据包解码（含 TLS 解密与 JA4），并支持受限时长诊断、断网记录和 Prometheus 指标导出。单二进制文件、零配置，提供 Lite 和 Dense 视图适配从小屏幕到大终端的不同场景。",
     "scenarios": [
-      "排查网络延迟与丢包",
-      "查看进程级网络连接",
-      "抓包解密分析 TLS 流量",
-      "服务器无界面持续监控",
-      "诊断家庭或内网异常"
+      "排查网络连接异常与延迟问题",
+      "监控各进程的带宽占用情况",
+      "抓包分析 TLS 流量与协议细节",
+      "SSH 或树莓派上做轻量巡检",
+      "记录断网时间与故障原因"
     ],
-    "quickStart": "brew install netwatch\nscoop install netwatch\ncargo binstall netwatch-tui\ncargo install netwatch-tui\nparu -S netwatch-tui\nconda install -c conda-forge netwatch\ndocker run --rm -it --net=host --pid=host --cap-add=NET_RAW ghcr.io/matthart1983/netwatch",
+    "quickStart": "brew install netwatch\nscoop install netwatch\ncargo install netwatch-tui\nconda install -c conda-forge netwatch\ndocker run --rm -it --net=host --pid=host --cap-add=NET_RAW ghcr.io/matthart1983/netwatch",
     "categories": [
       "CLI工具",
-      "安全隐私"
+      "DevOps运维"
     ],
     "tags": [
-      "终端",
       "网络诊断",
       "抓包",
       "TUI",
+      "网络监控",
       "Rust",
-      "网络监控"
+      "终端工具"
     ],
-    "sourceHash": "ddcd0919d7a8dea267d1f5b94e6b83ae7a6da4bd66296fce1f4bfcc90be1df48",
-    "translatedAt": "2026-11-14T23:13:23.908Z"
+    "translatedAt": "2026-11-29T00:45:41.777Z"
   },
   "tt-a1i/archify": {
     "positioning": "将想法与代码库转化为可交互图表的 AI Agent 技能",
@@ -2552,16 +2551,15 @@
     "translatedAt": "2026-11-24T04:22:45.274Z"
   },
   "hooosberg/AgentLimb": {
-    "positioning": "让任意 MCP AI 代理直接操控你的真实 Chrome",
-    "summary": "AgentLimb 是一个 Chrome 扩展，为任何支持 MCP 的 AI 代理提供操控真实浏览器的能力。复制一条连接提示即完成授权，无需确认页面或配对码，全程本地运行、不追踪数据。支持后台标签页操作、多浏览器配置文件路由、单次调用批量提交最多 20 个动作，且零 npm 依赖。",
+    "positioning": "让任意 MCP 智能体驱动真实 Chrome 的本地控制扩展",
+    "summary": "AgentLimb 是一个 Chrome 扩展，为任何支持 MCP 协议的 AI 智能体提供真实浏览器控制能力。首次授权只需在侧边栏复制一条连接提示词，30 分钟内首个连接的 AI 自动获得信任，无需确认页面或配对码，全部通信 100% 本地完成。它支持后台标签页操作、多浏览器配置文件路由，内置 16 个浏览器工具，且零第三方依赖。",
     "scenarios": [
-      "让 AI 代理自动完成网页操作",
-      "自动化网页测试与调试",
-      "多账号浏览器批量管理",
-      "AI 辅助读取与分析页面",
-      "开发者浏览器自动化工作流"
+      "让 AI 智能体自动操作网页",
+      "AI 批量填表与页面信息读取",
+      "自动化浏览器调试与测试",
+      "多账号浏览器 AI 协同操作"
     ],
-    "quickStart": "node --version\nbash scripts/install.sh --client-name \"WorkBuddy\" --client-kind \"workbuddy\"\nnode bin/agentlimb.mjs status",
+    "quickStart": "node --version\nbash scripts/install.sh --client-name \"WorkBuddy\" --client-kind \"workbuddy\"\npowershell -ExecutionPolicy Bypass -File scripts/install.ps1 --client-name WorkBuddy --client-kind workbuddy\n# 然后在 chrome://extensions 开发者模式加载本扩展，并在侧边栏点击 Copy connection prompt 完成配对",
     "categories": [
       "人工智能",
       "效率工具"
@@ -2570,12 +2568,11 @@
       "MCP",
       "Chrome扩展",
       "浏览器自动化",
-      "AI代理",
+      "AI智能体",
       "本地优先",
       "开发者工具"
     ],
-    "sourceHash": "860c15177d5e70db53214cda9691dff6785325a953aa838c23191e82d73c207b",
-    "translatedAt": "2026-11-15T23:27:45.870Z"
+    "translatedAt": "2026-11-29T00:45:49.856Z"
   },
   "34306/vphone-aio": {
     "positioning": "一键脚本在 Mac 上运行已越狱的 iOS 虚拟手机",
@@ -3917,14 +3914,14 @@
     "translatedAt": "2026-11-13T00:38:10.992Z"
   },
   "BigDawnGhost/wenyi": {
-    "positioning": "面向长文本的 AI 整本书翻译应用，语境连贯且术语统一",
-    "summary": "Wenyi 是一款面向小说、社科专著等长文本的 AI 翻译工具，提供桌面端、CLI 和 Web 三种形态。它借助章节摘要与全书语境保持译文连贯，自动提取并统一人名术语，支持基于证据的整书校对和断点续译。支持 EPUB、PDF、DOCX 等格式，可接入 DeepSeek、OpenAI、Gemini、Ollama 等 OpenAI 兼容模型服务。",
+    "positioning": "AI 整书翻译工具，保障术语一致与全书连贯",
+    "summary": "Wenyi 是一款面向小说、社科专著等长篇文本的 AI 翻译工具，提供桌面端、CLI 和自托管 Web 三种形态。它通过章节摘要与全书梗概保持上下文连贯，自动提取并统一人名术语，支持润色、基于证据的全书审校和断点续翻。支持 EPUB、PDF、DOCX 等格式的输入输出，可保留原书排版样式并导出双语对照版本。",
     "scenarios": [
       "翻译小说等长篇文学作品",
-      "社科专著与纪实作品翻译",
-      "制作双语对照电子书",
-      "批量翻译文档并保留排版",
-      "接入本地模型翻译私有书籍"
+      "EPUB 电子书翻译保留排版",
+      "社科专著与叙事非虚构翻译",
+      "导出中英双语对照版本",
+      "长书翻译中断后续翻"
     ],
     "quickStart": "uv tool install wenyi-cli\nwenyi models list\nexport DEEPSEEK_API_KEY=\"YOUR_DEEPSEEK_API_KEY\"\nwenyi translate book.epub",
     "categories": [
@@ -3933,13 +3930,13 @@
     ],
     "tags": [
       "AI翻译",
-      "书籍翻译",
-      "整本书翻译",
-      "文档翻译",
+      "电子书翻译",
+      "术语一致性",
       "EPUB",
-      "断点续译"
+      "PDF翻译",
+      "桌面应用"
     ],
-    "translatedAt": "2026-11-21T00:54:42.700Z"
+    "translatedAt": "2026-11-29T00:45:42.453Z"
   },
   "hanliang97/MatrixMedia": {
     "positioning": "视频矩阵工具，一键批量发布视频到抖音等多平台",
@@ -4480,29 +4477,29 @@
     "translatedAt": "2026-11-23T00:24:36.111Z"
   },
   "colbymchenry/codegraph": {
-    "positioning": "面向 AI 编程代理的本地代码知识图谱，省 Token 提速问答",
-    "summary": "CodeGraph 为 Claude Code、Cursor、Codex 等 AI 编程代理构建预索引的代码知识图谱，一次查询即可返回相关源码、调用路径与影响范围，显著减少工具调用与 Token 消耗。支持 20+ 编程语言、框架路由识别与跨语言桥接，文件变更自动同步，全部数据存储在本地 SQLite，无需 API 密钥。",
+    "positioning": "为 AI 编程代理预索引代码知识图谱，本地运行大幅省 Token",
+    "summary": "CodeGraph 为 Claude Code、Cursor、Codex 等 AI 编程代理提供预构建的代码知识图谱，一次调用即返回相关符号源码、调用路径和影响范围，免去逐文件 grep 探索。基于 Rust 内核解析 20+ 种语言，文件变动时自动增量同步，全部数据留在本地 SQLite。官方基准测试显示平均减少约 62% Token、88% 工具调用。",
     "scenarios": [
-      "AI 编程代理代码问答提速",
-      "大型代码库结构快速探索",
-      "代码改动影响面分析",
-      "跨语言调用链路追踪",
-      "降低 Agent Token 成本"
+      "大型代码库的 AI 辅助开发",
+      "降低 AI 编程代理 Token 成本",
+      "分析调用链与代码变更影响",
+      "Monorepo 多服务代码探索",
+      "需数据不出本地的代码索引"
     ],
-    "quickStart": "npx @colbymchenry/codegraph\ncd your-project\ncodegraph init",
+    "quickStart": "curl -fsSL https://raw.githubusercontent.com/colbymchenry/codegraph/main/install.sh | sh\n# 或 Windows PowerShell: irm https://raw.githubusercontent.com/colbymchenry/codegraph/main/install.ps1 | iex\n# 或 npm i -g @colbymchenry/codegraph\ncodegraph install\ncd your-project\ncodegraph init",
     "categories": [
       "人工智能",
       "效率工具"
     ],
     "tags": [
-      "代码知识图谱",
-      "MCP服务器",
-      "AI编程代理",
+      "AI编程",
+      "MCP",
+      "代码图谱",
       "静态分析",
       "本地索引",
-      "Token优化"
+      "Claude Code"
     ],
-    "translatedAt": "2026-11-21T00:55:08.923Z"
+    "translatedAt": "2026-11-29T00:45:45.809Z"
   },
   "BigPizzaV3/CodexPlusPlus": {
     "positioning": "Codex 等 AI 编程 Agent 的统一管理与增强工具",
@@ -7172,29 +7169,28 @@
   },
   "fishjar/kiss-translator": {
     "positioning": "简约开源的双语对照网页翻译扩展与油猴脚本",
-    "summary": "开源双语对照翻译工具，提供浏览器扩展与油猴脚本两种形态，支持网页翻译、划词查词、输入框翻译和 YouTube 双语字幕。内置 Google、DeepL、OpenAI、Gemini 等多种传统与 AI 翻译服务，并提供本地 AI 离线翻译、PDF/EPUB 等文件翻译能力。支持可视化规则编辑、术语库，以及基于 WebDAV 或 Cloudflare Worker 的多端配置同步。",
+    "summary": "开源的双语对照翻译浏览器扩展与油猴脚本，覆盖网页翻译、输入框即时翻译、划词查词、YouTube 双语字幕及 PDF/EPUB 等文档翻译场景。内置 Google、DeepL、OpenAI 等海量翻译与 AI 服务，支持接口插件扩展与本地 AI 离线推理，兼顾隐私与可用性。配置支持 WebDAV、GitHub Gist 等方式跨设备同步。",
     "scenarios": [
-      "网页双语对照阅读",
-      "外文文档与电子书翻译",
-      "YouTube 双语字幕学习",
-      "划词查词与生词收藏",
-      "多个翻译服务效果对比"
+      "网页双语对照阅读外文内容",
+      "阅读外文技术文档与资料",
+      "YouTube 视频双语字幕学习",
+      "划词查词与生词本收藏",
+      "PDF、EPUB 电子书与图片翻译"
     ],
-    "quickStart": "见 README（通过 Chrome/Edge/Firefox 应用商店或 Tampermonkey 安装油猴脚本，配置翻译服务后按 Alt+Q 启动网页翻译）",
+    "quickStart": "见 README",
     "categories": [
       "效率工具",
       "人工智能"
     ],
     "tags": [
-      "浏览器扩展",
       "双语翻译",
+      "浏览器扩展",
       "油猴脚本",
       "AI翻译",
-      "划词翻译",
-      "文档翻译"
+      "本地AI",
+      "视频字幕"
     ],
-    "sourceHash": "f7a4a72c84631e5ec1cd7c4d82177e3a1a46eb354e22b75e04e6d9d3c07ec26d",
-    "translatedAt": "2026-11-15T23:29:38.576Z"
+    "translatedAt": "2026-11-29T00:45:50.591Z"
   },
   "9001/copyparty": {
     "positioning": "单文件便携文件服务器，支持断点续传与多协议共享",
@@ -8355,17 +8351,18 @@
     "translatedAt": "2026-10-21T17:48:28.293Z"
   },
   "awesome-android-root/awesome-android-root": {
-    "positioning": "安卓 Root 社区精选知识库，收录 800+ 应用、模块与刷机教程",
-    "summary": "面向安卓玩家的社区维护知识库，收录 800+ 经筛选的 Root 应用与 Magisk、KernelSU、APatch、LSPosed（Xposed）模块，每条附源码链接、许可证与兼容框架徽章。同时提供 Bootloader 解锁、Root 框架安装、机型专属刷机指南，以及去广告、系统精简、Play Integrity 修复、救砖等教程与 FAQ。配套网站支持即时搜索并可安装为 PWA，内容明确声明由人工维护。",
+    "positioning": "社区维护的安卓 Root 应用、模块与刷机知识库",
+    "summary": "Awesome Android Root 是一个人工精选的安卓 Root 知识库，收录 800+ 个 Root 应用及 Magisk、KernelSU、APatch、LSPosed（Xposed）模块，每条附源码链接、许可证和框架兼容徽标。项目还提供 Pixel、三星、小米、一加等主流机型的解锁 Bootloader 与刷 Root 分步教程，以及去广告、精简预装、Play Integrity 修复、救砖等实用指南。配套网站支持全站搜索并可作为 PWA 安装。",
     "scenarios": [
-      "新手入门安卓刷机与 Root",
-      "查找 Magisk、KernelSU 模块",
-      "去广告与精简预装应用",
-      "修复 Play Integrity 与救砖",
-      "探索无需 Root 的替代方案"
+      "挑选 Root 管理应用与模块",
+      "解锁 Bootloader 前查攻略",
+      "救砖与完整性校验排错",
+      "免 Root 实现类似功能",
+      "去广告与精简预装应用"
     ],
     "quickStart": "见 README",
     "categories": [
+      "移动开发",
       "学习资源"
     ],
     "tags": [
@@ -8373,10 +8370,10 @@
       "Magisk",
       "KernelSU",
       "LSPosed",
-      "精选列表",
-      "刷机教程"
+      "刷机指南",
+      "Awesome清单"
     ],
-    "translatedAt": "2026-11-21T23:53:44.614Z"
+    "translatedAt": "2026-11-29T00:45:50.462Z"
   },
   "vzhd1701/gridplayer": {
     "positioning": "基于 MPV/VLC 的多视频同屏网格播放器",
@@ -8577,14 +8574,14 @@
     "translatedAt": "2026-10-21T17:48:51.910Z"
   },
   "icloud-photos-downloader/icloud_photos_downloader": {
-    "positioning": "命令行工具，将 iCloud 照片批量下载并同步到本地",
-    "summary": "开源命令行工具 icloudpd，可把整个 iCloud 照片图库下载到 Linux、Windows、macOS 电脑或 NAS。支持复制、同步、移动三种模式，兼容实况照片和 RAW 格式，可自动去重、持续监控 iCloud 变化并更新 EXIF 元数据。提供可执行文件、Docker、PyPI、npm、AUR 等多种安装方式。",
+    "positioning": "命令行工具，批量下载并同步 iCloud 照片到本地",
+    "summary": "icloudpd 是一个开源命令行工具，可将 iCloud 照片库批量下载到本地，支持 Linux、Windows、macOS 及 NAS。提供复制、同步、移动三种模式，支持 Live Photo、RAW 格式、自动去重、EXIF 元数据写入，并可通过定时监听持续同步 iCloud 变更。可通过可执行文件、Docker、PyPI、npm、AUR 等多种方式安装。",
     "scenarios": [
       "批量备份 iCloud 照片到本地",
-      "NAS 上定时同步照片库",
-      "迁出 iCloud 前导出全部照片",
-      "镜像同步共享照片图库",
-      "整理 RAW 与实况照片素材"
+      "NAS 上持续同步照片库",
+      "迁移 iCloud 照片到其他存储",
+      "定时增量下载新增照片",
+      "整理 Live Photo 与 RAW 原图"
     ],
     "quickStart": "icloudpd --directory /data --username my@email.address --watch-with-interval 3600\nicloudpd --username my@email.address --auth-only",
     "categories": [
@@ -8594,11 +8591,12 @@
     "tags": [
       "iCloud",
       "照片备份",
-      "照片同步",
       "命令行工具",
-      "NAS"
+      "数据同步",
+      "Python",
+      "照片下载"
     ],
-    "translatedAt": "2026-11-21T23:53:50.770Z"
+    "translatedAt": "2026-11-29T00:45:52.526Z"
   },
   "abiosoft/colima": {
     "positioning": "在 macOS 和 Linux 上以极简配置运行容器的轻量工具",
@@ -10301,29 +10299,29 @@
     "translatedAt": "2026-10-21T17:51:16.298Z"
   },
   "FluentRead/FluentRead": {
-    "positioning": "开源浏览器双语翻译插件，支持 AI 阅读辅助与视频字幕",
-    "summary": "FluentRead 是一款开源免费的浏览器双语翻译插件，译文与原文对照显示，支持划词翻译、悬停翻译和自动翻译规则。它还提供 AI 阅读卡片、图片与文档翻译、YouTube 等平台的双语视频字幕，以及保存生词语境的学习中心，可接入免费翻译服务、DeepL、AI 服务商或本地 Ollama 模型。设置与学习记录默认保存在本地，注重隐私。",
+    "positioning": "开源隐私优先的浏览器双语翻译插件与阅读工作台",
+    "summary": "FluentRead 是一款开源的双语翻译浏览器插件，在原网页旁展示译文，支持免费引擎、DeepL、OpenAI/Claude/Gemini 等主流 AI 及本地 Ollama 离线翻译。它还集成了 17 种格式文档翻译（含扫描版 PDF OCR）、PaddleOCR 漫画与图片翻译、本地 Whisper 视频会议字幕、生词本与 Anki 同步等功能。数据默认本地存储，云端翻译前自动脱敏敏感信息，支持端到端加密配置同步。",
     "scenarios": [
-      "阅读英文网页与技术文档",
-      "观看 YouTube/X 双语字幕",
-      "翻译 PDF、ePub 等文档",
-      "识别网页图片中的文字并翻译",
-      "生词句子的收集与复习"
+      "外文网页双语阅读",
+      "学术论文与文档翻译",
+      "漫画与图片连续翻译",
+      "视频与在线会议字幕",
+      "生词收藏与复习记忆"
     ],
     "quickStart": "见 README",
     "categories": [
       "效率工具",
-      "学习资源"
+      "人工智能"
     ],
     "tags": [
       "浏览器插件",
       "双语翻译",
-      "划词翻译",
-      "AI阅读辅助",
+      "本地离线AI",
+      "漫画翻译",
       "视频字幕",
-      "文档翻译"
+      "词汇学习"
     ],
-    "translatedAt": "2026-11-21T23:53:56.590Z"
+    "translatedAt": "2026-11-29T00:45:59.807Z"
   },
   "BuilderIO/gpt-crawler": {
     "positioning": "爬取网站生成知识文件，快速打造自定义 GPT",
@@ -10426,29 +10424,29 @@
     "translatedAt": "2026-10-21T17:51:27.449Z"
   },
   "spacedriveapp/spacedrive": {
-    "positioning": "基于 Rust 的跨平台文件管理器，统一管理多设备存储",
-    "summary": "Spacedrive 是一款开源跨平台文件浏览器，核心是由 Rust 编写的虚拟分布式文件系统。它将本地磁盘、NAS、私有服务器与可选云存储聚合为一个统一的私人文件系统，提供跨源搜索、重复文件检测、历史快照与操作前预览等能力。设备间通过 Iroh 与 QUIC 端到端加密直连，无需托管账号、不受厂商控制，并提供 CLI、SDK 与 MCP 服务器等统一 API。",
+    "positioning": "基于 Rust 虚拟分布式文件系统的开源跨平台文件管理器",
+    "summary": "Spacedrive 将本地磁盘、NAS、私有服务器与可选的云存储整合为一个跨设备的私有文件系统，由 Rust 守护进程驱动，无需托管账号、无遥测。它提供实时索引、跨源搜索、基于 BLAKE3 的去重、操作前预览与历史快照，设备间通过 Iroh/QUIC 端到端加密直连访问。桌面、Web、移动端、CLI、SDK 与 MCP 服务器共用同一套类型化操作接口，使文件操作可安全地验证、预览并委托执行。",
     "scenarios": [
-      "跨设备统一浏览管理文件",
-      "本地磁盘与云盘聚合检索",
-      "重复文件清理与备份追踪",
-      "敏感操作前预览执行结果",
-      "多设备端到端加密互访"
+      "跨设备统一管理散落文件",
+      "本地磁盘与 NAS 建立索引",
+      "查找并安全清理重复文件",
+      "不经云端远程访问家中设备",
+      "搭建自主可控的数据基础设施"
     ],
-    "quickStart": "shasum -a 256 -c sd-macos-aarch64.sha256 sd-daemon-macos-aarch64.sha256\nchmod +x sd-macos-aarch64 sd-daemon-macos-aarch64\nmv sd-macos-aarch64 ~/.local/bin/sd\nmv sd-daemon-macos-aarch64 ~/.local/bin/sd-daemon\nsd daemon install",
+    "quickStart": "git clone https://github.com/spacedriveapp/spacedrive\ncd spacedrive\n./scripts/setup.sh\nbun install\ncargo run -p xtask -- setup\njust dev-daemon\njust dev-desktop",
     "categories": [
-      "效率工具",
-      "自托管服务"
+      "自托管服务",
+      "效率工具"
     ],
     "tags": [
       "文件管理",
-      "分布式文件系统",
-      "跨平台",
+      "分布式存储",
       "Rust",
+      "跨平台",
       "端到端加密",
-      "数据自主"
+      "数据主权"
     ],
-    "translatedAt": "2026-11-21T23:54:05.308Z"
+    "translatedAt": "2026-11-29T00:46:05.290Z"
   },
   "everywall/ladder": {
     "positioning": "自托管网页代理，移除CORS限制并按规则修改页面",
@@ -14097,29 +14095,29 @@
     "translatedAt": "2026-11-14T00:29:23.470Z"
   },
   "hoochanlon/fq-book": {
-    "positioning": "讲解代理、VPN与GFW原理的网络科普开源书",
-    "summary": "《这本书能让你连接互联网》是一本基于 docsify 构建的在线图书，系统阐述代理、隧道、VPN 的运作原理，并对地址端口封锁、缓存投毒、证书攻击、SSL 阻断等 GFW 策略做原理解析。书中还收录了常见科学上网工具的配置方法、Git/Mac 终端/SSH 的代理设置，以及 DNS 污染、证书异常等访问故障的排查方案。项目仅 144KB，支持 fork 后一键部署到 GitHub Pages。",
+    "positioning": "讲解代理、VPN与网络封锁原理的开源电子书",
+    "summary": "《这本书能让你连接互联网》是一本聚焦上网方式与信息获取技巧的开源在线书籍，详细阐述代理、隧道、VPN的运作过程，并对地址端口封锁、缓存投毒、证书攻击、SSL阻断等网络封锁策略做原理解析。书中还收录了Git、终端、SSH等常见代理配置方法及各类上网软件的配置指引，基于docsify支持在线访问与本地部署。",
     "scenarios": [
-      "了解代理与VPN运作原理",
-      "学习GFW封锁策略机制",
-      "排查DNS与证书访问故障",
-      "配置终端与Git代理环境",
-      "获取上网工具配置教程"
+      "学习代理与VPN工作原理",
+      "了解网络封锁的技术机制",
+      "配置Git与终端代理环境",
+      "排查证书错误与DNS问题",
+      "搭建个人在线知识文档"
     ],
-    "quickStart": "npm i docsify-cli -g\ndocsify serve",
+    "quickStart": "npm i docsify-cli -g\ndocsify init .\ndocsify serve",
     "categories": [
       "学习资源",
       "安全隐私"
     ],
     "tags": [
-      "网络原理",
-      "代理",
-      "VPN",
       "科学上网",
-      "开源书籍",
-      "docsify"
+      "网络代理",
+      "VPN",
+      "docsify",
+      "电子书",
+      "网络原理"
     ],
-    "translatedAt": "2026-11-19T01:21:46.621Z"
+    "translatedAt": "2026-11-29T00:46:05.428Z"
   },
   "opensourcewin/opensourcewin.github.io": {
     "positioning": "开源运动宣言与中国开源开发者英雄榜网站",
