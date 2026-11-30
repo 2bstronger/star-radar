@@ -64,8 +64,8 @@
     "eternity4719/HowToLiveBetter": {
       "active": true,
       "starredAt": "2026-10-09T01:12:38Z",
-      "newPending": false,
-      "fingerprint": "blob:9f0b69735c9f90cf46f085011e2855a2738a6b89"
+      "fingerprint": "blob:fb719f3601c39602ffd481e199b9c11d0bbc10d2",
+      "lastAttemptAt": "2026-11-30T01:30:36.937Z"
     },
     "linyqh/NarratoAI": {
       "active": true,
@@ -680,7 +680,8 @@
     "UniClipboard/UniClipboard": {
       "active": true,
       "starredAt": "2026-05-25T18:32:29Z",
-      "fingerprint": "blob:b1b1646c44b9e3c323fd79158931cc678cc69f49"
+      "fingerprint": "blob:73ce670f3ad05650f51d6263dfefd8dc117776f3",
+      "lastAttemptAt": "2026-11-30T01:30:39.786Z"
     },
     "jipika/WaifuX": {
       "active": true,
@@ -690,7 +691,8 @@
     "himomohi/AirTranslate": {
       "active": true,
       "starredAt": "2026-05-22T10:06:01Z",
-      "fingerprint": "blob:96232404dda9abb28faea19613e066255a23f468"
+      "fingerprint": "blob:a61016ded87394149c50a89a4570f1de49746683",
+      "lastAttemptAt": "2026-11-30T01:30:39.805Z"
     },
     "buoooou/v2ray-clash-clients-download": {
       "active": true,
@@ -755,8 +757,8 @@
     "cosmicstack-labs/mercury-agent": {
       "active": true,
       "starredAt": "2026-04-27T22:02:19Z",
-      "newPending": false,
-      "fingerprint": "blob:ce9dd34285af8ea273ae9f3ae940bfa44b330202"
+      "fingerprint": "blob:e813495010e441e1e60c48e981b31c6b55e1410d",
+      "lastAttemptAt": "2026-11-30T01:30:40.249Z"
     },
     "YaoFANGUK/video-subtitle-remover": {
       "active": true,
@@ -1198,13 +1200,14 @@
     "MiroMindAI/MiroThinker": {
       "active": true,
       "starredAt": "2026-01-08T22:25:01Z",
-      "newPending": false,
-      "fingerprint": "blob:64d4deb6ca6fb0b3103dba39768edb122da2db08"
+      "fingerprint": "blob:b78fa084fa0a6e858a22c04de83a25e655f88534",
+      "lastAttemptAt": "2026-11-30T01:30:43.431Z"
     },
     "browser-use/browser-use": {
       "active": true,
       "starredAt": "2026-01-08T10:33:37Z",
-      "fingerprint": "blob:c008578af5b4b60406097d1c3b41633212c9d401"
+      "fingerprint": "blob:91c3dd0fbc34cdeab3816c4b0617813adc824392",
+      "lastAttemptAt": "2026-11-30T01:30:43.448Z"
     },
     "anomalyco/opencode": {
       "active": true,
@@ -1220,7 +1223,8 @@
     "tonyantony300/dashbeam": {
       "active": true,
       "starredAt": "2026-01-06T03:00:56Z",
-      "fingerprint": "blob:bfce4caf560b90b61a0460bb8de147986183468a"
+      "fingerprint": "blob:d4cef73950d84b2707ba631a0a20a7a9068dcaa3",
+      "lastAttemptAt": "2026-11-30T01:30:43.571Z"
     },
     "opsre/AutoOps": {
       "active": true,
@@ -1294,7 +1298,8 @@
     "wshobson/agents": {
       "active": true,
       "starredAt": "2025-09-08T09:31:54Z",
-      "fingerprint": "blob:7528ca6f3096e38af62283df8029dca7c104e2f0"
+      "fingerprint": "blob:900acc3e1745573e7973738fbb54511073dc594a",
+      "lastAttemptAt": "2026-11-30T01:30:44.618Z"
     },
     "9001/copyparty": {
       "active": true,
@@ -1885,7 +1890,8 @@
     "llaoj/gcopy": {
       "active": true,
       "starredAt": "2024-05-21T16:49:29Z",
-      "fingerprint": "blob:4ec6e67ee4745d1022731f70170a224f8f1d3862"
+      "fingerprint": "blob:a090852543ba2b3ae5eb1f213ed840b9bb05dea5",
+      "lastAttemptAt": "2026-11-30T01:30:53.201Z"
     },
     "ngc660sec/NGCBot": {
       "active": true,
@@ -2480,8 +2486,8 @@
     "jesseduffield/lazygit": {
       "active": true,
       "starredAt": "2023-06-07T04:45:44Z",
-      "newPending": false,
-      "fingerprint": "blob:ef7ac0c4a81806c8389c5995d8d61e945bfd2bd3"
+      "fingerprint": "blob:624863e37192218afececff23ac8f31c53440de0",
+      "lastAttemptAt": "2026-11-30T01:30:57.337Z"
     },
     "spacedriveapp/spacedrive": {
       "active": true,
@@ -2935,7 +2941,8 @@
     "Atlas-OS/Atlas": {
       "active": true,
       "starredAt": "2022-11-26T05:57:02Z",
-      "fingerprint": "blob:3fd532de1f801f5223c25dd5d0319a9810f60466"
+      "fingerprint": "blob:2ded376a4681fbc42e1e5edfb6783044e14759e7",
+      "lastAttemptAt": "2026-11-30T01:30:59.804Z"
     },
     "wxext/wxext": {
       "active": true,
@@ -3336,7 +3343,8 @@
       "active": true,
       "starredAt": "2022-03-30T08:42:19Z",
       "newPending": false,
-      "fingerprint": "blob:d0fe5036201095539cc4d5c111470d1b376e9a5b"
+      "fingerprint": "blob:d0fe5036201095539cc4d5c111470d1b376e9a5b",
+      "lastAttemptAt": "2026-11-30T01:31:02.458Z"
     },
     "excalidraw/excalidraw": {
       "active": true,
@@ -3577,8 +3585,8 @@
     "nicolargo/glances": {
       "active": true,
       "starredAt": "2021-09-23T00:57:51Z",
-      "newPending": false,
-      "fingerprint": "blob:9dcf12dec5cf782abf94c3677e46d585e90fd38f"
+      "fingerprint": "blob:a960eac3bf688cfc732da84b3304c699c9f47cac",
+      "lastAttemptAt": "2026-11-30T01:31:04.159Z"
     },
     "jlevy/the-art-of-command-line": {
       "active": true,
