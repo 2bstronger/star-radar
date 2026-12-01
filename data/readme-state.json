@@ -153,8 +153,8 @@
     "Tencent/teamai-cli": {
       "active": true,
       "starredAt": "2026-09-10T13:04:00Z",
-      "newPending": false,
-      "fingerprint": "blob:b78504c23382673819290e90e8f3b49e304e9f17"
+      "fingerprint": "blob:6de6424105ec32012c4d543aa745c0c390efc7de",
+      "lastAttemptAt": "2026-12-01T09:01:53.807Z"
     },
     "OpenBMB/PilotDeck": {
       "active": true,
@@ -224,7 +224,8 @@
     "jub0t/Concat": {
       "active": true,
       "starredAt": "2026-09-02T07:38:01Z",
-      "fingerprint": "blob:80dd06f0d24f22b6de0b70e5061d7360b0256498"
+      "fingerprint": "blob:0f81f23bb4e627909776f7feb7a02e3c21546021",
+      "lastAttemptAt": "2026-12-01T09:01:54.230Z"
     },
     "daimon3332/address": {
       "active": true,
@@ -247,7 +248,8 @@
     "tt-a1i/archify": {
       "active": true,
       "starredAt": "2026-08-29T04:19:38Z",
-      "fingerprint": "blob:e868a7d6dd98c42c56a02052872444c012da3cda"
+      "fingerprint": "blob:8f997dc43b7290a5e255baec2a6cfb5b6f7c1392",
+      "lastAttemptAt": "2026-12-01T09:01:54.655Z"
     },
     "gauthierpiarrette/highball": {
       "active": true,
@@ -312,12 +314,14 @@
     "3441293738/creatorhub": {
       "active": true,
       "starredAt": "2026-08-26T02:54:31Z",
-      "fingerprint": "blob:22a9f67f98eadd22c8264f8377b6fe1aa9f2831f"
+      "fingerprint": "blob:7e888a6089f87ed7d0c5ddb992ca27d8931f867a",
+      "lastAttemptAt": "2026-12-01T09:01:55.004Z"
     },
     "iAmCorey/Wake": {
       "active": true,
       "starredAt": "2026-08-23T02:36:25Z",
-      "fingerprint": "blob:0ef36171d3d35e2a3bcd7b3c09b9b3642f2a9525"
+      "fingerprint": "blob:a8df9056a0a8658ddeaa7a644569163b084896d1",
+      "lastAttemptAt": "2026-12-01T09:01:55.137Z"
     },
     "geeklee/srt-whiteboard-animation": {
       "active": true,
@@ -462,7 +466,8 @@
     "jundot/omlx": {
       "active": true,
       "starredAt": "2026-07-16T02:06:39Z",
-      "fingerprint": "blob:e44be4a136d6a6d8c185363ae48a4e7abd57ec98"
+      "fingerprint": "blob:e3aea8b5d0c83d68021f2e84a8f9070a96a9fd89",
+      "lastAttemptAt": "2026-12-01T09:01:57.227Z"
     },
     "twpayne/chezmoi": {
       "active": true,
@@ -520,12 +525,14 @@
     "FrizzleM/SideInstaller": {
       "active": true,
       "starredAt": "2026-07-13T15:44:22Z",
-      "fingerprint": "blob:326b350c3dae3af184e799680a5f79025b06dd3c"
+      "fingerprint": "blob:60f7a3e54fda08961c4fa992b60cdb4758644838",
+      "lastAttemptAt": "2026-12-01T09:01:58.181Z"
     },
     "raojiacui/prompt-lens": {
       "active": true,
       "starredAt": "2026-07-12T06:41:33Z",
-      "fingerprint": "blob:5ae1caf636fa602b10a82d7ec1e314261f7fd390"
+      "fingerprint": "blob:694be09c447164e6707a6b0c84a518f8f5d59882",
+      "lastAttemptAt": "2026-12-01T09:01:58.380Z"
     },
     "dominostars/playtranslate": {
       "active": true,
@@ -553,7 +560,8 @@
     "shanraisshan/claude-code-best-practice": {
       "active": true,
       "starredAt": "2026-07-05T14:31:44Z",
-      "fingerprint": "blob:94796a938232231469f35b58fa678c7772190beb"
+      "fingerprint": "blob:f25249a86af81961a09eca92b6515f141f511174",
+      "lastAttemptAt": "2026-12-01T09:01:59.637Z"
     },
     "Crosstalk-Solutions/project-nomad": {
       "active": true,
@@ -593,8 +601,8 @@
     "caezium/burrow": {
       "active": true,
       "starredAt": "2026-06-07T04:43:19Z",
-      "newPending": false,
-      "fingerprint": "blob:7311302fba5c3d9e44b6598c8bd4e52aa502f776"
+      "fingerprint": "blob:ef7eff7e0614f513e4791ddc24b94d81c43d2515",
+      "lastAttemptAt": "2026-12-01T09:02:03.966Z"
     },
     "sigoden/dufs": {
       "active": true,
@@ -617,7 +625,8 @@
     "hicccc77/WeFlow": {
       "active": true,
       "starredAt": "2026-06-03T03:32:54Z",
-      "fingerprint": "blob:2789264fee1276dc75bf465323ff92d3e48e1a97"
+      "fingerprint": "blob:a6d1487a8ce33eabd46ad965cc8044870877af3f",
+      "lastAttemptAt": "2026-12-01T09:02:05.145Z"
     },
     "k8sgpt-ai/k8sgpt": {
       "active": true,
@@ -663,7 +672,8 @@
     "BigPizzaV3/CodexPlusPlus": {
       "active": true,
       "starredAt": "2026-05-26T09:18:01Z",
-      "fingerprint": "blob:b4f5fa3c9fe181f88aadec7d721551332d6dca58"
+      "fingerprint": "blob:9945fa818aa5cc9edf41434ad578261cdaba5b71",
+      "lastAttemptAt": "2026-12-01T09:02:09.914Z"
     },
     "colbymchenry/codegraph": {
       "active": true,
@@ -886,7 +896,8 @@
     "wechaty/wechaty": {
       "active": true,
       "starredAt": "2026-03-31T09:39:27Z",
-      "fingerprint": "blob:a18cfafab4f4b8b70d662e401be36fd65a26c308"
+      "fingerprint": "blob:8213a99d772efd082a93a43e3dcf1d703c9852ae",
+      "lastAttemptAt": "2026-12-01T09:02:16.764Z"
     },
     "lifedever/PasteMemo": {
       "active": true,
@@ -991,8 +1002,8 @@
     "jamiepine/voicebox": {
       "active": true,
       "starredAt": "2026-02-28T02:33:07Z",
-      "newPending": false,
-      "fingerprint": "blob:b4db9a4f611e2d0d33a7dd82471f467837a9ce89"
+      "fingerprint": "blob:2993839e0c990b38ee257e018f42e34d8224d192",
+      "lastAttemptAt": "2026-12-01T09:02:18.309Z"
     },
     "github/gh-aw": {
       "active": true,
@@ -1218,7 +1229,8 @@
     "code-yeongyu/oh-my-openagent": {
       "active": true,
       "starredAt": "2026-01-07T03:54:02Z",
-      "fingerprint": "blob:3db037bb599b4e2ea1b5e4236dd097a93d3c464c"
+      "fingerprint": "blob:a31a56fff53af368cbaf3190d94bf1a4436fc494",
+      "lastAttemptAt": "2026-12-01T09:02:21.146Z"
     },
     "tonyantony300/dashbeam": {
       "active": true,
@@ -1229,12 +1241,14 @@
     "opsre/AutoOps": {
       "active": true,
       "starredAt": "2025-11-06T03:44:52Z",
-      "fingerprint": "blob:1ea08e2b1390030a090ea66be321d04b29c9529c"
+      "fingerprint": "blob:f9b77a89cfb594f3d880f87916899f7118014e6c",
+      "lastAttemptAt": "2026-12-01T09:02:21.502Z"
     },
     "selkies-project/selkies": {
       "active": true,
       "starredAt": "2025-10-28T06:53:07Z",
-      "fingerprint": "blob:5ac3dfca435e72caadab9f2d1661cdae891853f3"
+      "fingerprint": "blob:dcb436d70531ea13d21c7891a60e339b55e32f6e",
+      "lastAttemptAt": "2026-12-01T09:02:21.675Z"
     },
     "nickrunning/wechat-selkies": {
       "active": true,
@@ -1397,7 +1411,8 @@
     "murtaza-nasir/speakr": {
       "active": true,
       "starredAt": "2025-05-27T10:23:00Z",
-      "fingerprint": "blob:2e69ff6efa20e0fdd7d1436560909bde667f0ad4"
+      "fingerprint": "blob:2e9b0ac815caaf7325a86315150925f183025edd",
+      "lastAttemptAt": "2026-12-01T09:02:26.457Z"
     },
     "crossplane/crossplane": {
       "active": true,
@@ -2010,7 +2025,8 @@
     "rooktwo/rectg": {
       "active": true,
       "starredAt": "2023-12-18T16:51:21Z",
-      "fingerprint": "blob:f191132baaaa3ab81ab5bff0d10ec3b58a2b341d"
+      "fingerprint": "blob:900f9f8afc8296cf6145eaef09ae5553fd530df9",
+      "lastAttemptAt": "2026-12-01T09:02:37.474Z"
     },
     "pot-app/pot-desktop": {
       "active": true,
@@ -2894,8 +2910,8 @@
     "DIYgod/RSSHub": {
       "active": true,
       "starredAt": "2022-12-16T15:40:25Z",
-      "newPending": false,
-      "fingerprint": "blob:2b9abe2ac0c86b38926229e7d2b0b14121052b96"
+      "fingerprint": "blob:08b8428b4c33dc5f30720703ad42421377b41af8",
+      "lastAttemptAt": "2026-12-01T09:02:43.958Z"
     },
     "zas023/JdBuyer": {
       "active": true,
@@ -2912,7 +2928,8 @@
     "tw93/Pake": {
       "active": true,
       "starredAt": "2022-12-15T19:17:03Z",
-      "fingerprint": "blob:0bcb5d9a8ca8d735b5b5cba341b46365df17f9bc"
+      "fingerprint": "blob:e166dab034e8564ac8393be1763b9354a62e8208",
+      "lastAttemptAt": "2026-12-01T09:02:44.055Z"
     },
     "sonnylazuardi/chat-ai-desktop": {
       "active": true,
@@ -2976,7 +2993,8 @@
     "cubxxw/awesome-cs-cloudnative-blockchain": {
       "active": true,
       "starredAt": "2022-11-10T07:58:25Z",
-      "fingerprint": "blob:19e7f98f9a23fff5483b885af6ff1cef6863996b"
+      "fingerprint": "blob:28068a01dc50923224baf0780ee45febfca1602e",
+      "lastAttemptAt": "2026-12-01T09:02:44.955Z"
     },
     "ryanhanwu/How-To-Ask-Questions-The-Smart-Way": {
       "active": true,
@@ -3051,7 +3069,8 @@
     "qier222/YesPlayMusic": {
       "active": true,
       "starredAt": "2022-06-30T07:16:52Z",
-      "fingerprint": "blob:2631217c01cb41490faa23f024e1c105ff9b7304"
+      "fingerprint": "blob:53f59990b99d4497fb82b4b9c5635ef659e53484",
+      "lastAttemptAt": "2026-12-01T09:02:45.261Z"
     },
     "TGSAN/CMWTAT_Digital_Edition": {
       "active": true,
@@ -3414,7 +3433,8 @@
     "serhii-londar/open-source-mac-os-apps": {
       "active": true,
       "starredAt": "2021-12-29T03:23:14Z",
-      "fingerprint": "blob:19850d0966b837b64f28b0750ed50859d2ee5d7b"
+      "fingerprint": "blob:94fae3114b720479e75d58431ea0788818edbf73",
+      "lastAttemptAt": "2026-12-01T09:02:50.775Z"
     },
     "sealerio/sealer": {
       "active": true,
@@ -3612,7 +3632,8 @@
     "sqlpxc/airhand": {
       "active": true,
       "starredAt": "2026-11-20T09:31:45Z",
-      "fingerprint": "blob:67333671c8eeccd9aa0e02cb2291eab1c8bd36a1"
+      "fingerprint": "blob:99b0400ceb1d4faf67082f868020dc718a1fda70",
+      "lastAttemptAt": "2026-12-01T09:01:52.837Z"
     },
     "geo-fer/deja": {
       "active": true,

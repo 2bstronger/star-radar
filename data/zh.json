@@ -2247,30 +2247,28 @@
     "translatedAt": "2026-11-28T02:04:52.671Z"
   },
   "Tencent/teamai-cli": {
-    "positioning": "用 Git 管理团队 AI 资源，一次初始化全员自动同步",
-    "summary": "腾讯开源的 TypeScript CLI 工具，用 Git 仓库统一管理团队的 skills、rules、agents、hooks、MCP、模型配置等智能体资源。成员初始化一次后即可自动拉取团队最新资源，兼容 Claude Code、Codex、Cursor 等主流 AI 编码工具。还提供团队上下文沉淀与使用效果评估等进阶能力，帮助团队沉淀和复用 AI 资产。",
+    "positioning": "基于 Git 集中管理团队 AI 智能体资源的命令行工具",
+    "summary": "TeamAI 将团队的技能、规则、智能体、hooks、MCP、模型等 AI 资源统一托管在 Git 仓库中，一名成员初始化后即可自动同步最新资源。它支持 Claude Code、Codex、Cursor、GitHub Copilot CLI 等多种 AI 编码工具，并提供团队执行、团队上下文、团队改进三层能力。",
     "scenarios": [
-      "团队共享 AI 编码技能与规则",
-      "统一管理 MCP 服务器配置",
-      "新成员快速接入团队 AI 环境",
-      "沉淀团队经验与代码库知识",
-      "多 AI 工具间配置保持一致"
+      "团队统一管理 AI 编码规范",
+      "新成员快速接入团队资源",
+      "跨多种 AI 工具共享技能配置",
+      "沉淀团队经验与知识库",
+      "集中管理 MCP 与模型环境"
     ],
-    "quickStart": "npm install -g teamai-cli\nteamai init https://github.com/your-org/your-repo\nteamai init https://github.com/your-org/your-repo --scope user",
+    "quickStart": "npm install -g teamai-cli\nteamai init https://github.com/your-org/your-repo",
     "categories": [
       "人工智能",
       "CLI工具"
     ],
     "tags": [
-      "AI编程",
       "团队协作",
-      "智能体",
-      "Git",
-      "MCP",
-      "资源同步"
+      "AI智能体",
+      "技能共享",
+      "Git同步",
+      "编程助手"
     ],
-    "sourceHash": "709cba3d92be9d9813f4ce39d02cd780b9bf2abeb46e0c9ded15b02e0af5c522",
-    "translatedAt": "2026-11-15T23:27:40.785Z"
+    "translatedAt": "2026-12-01T09:02:02.542Z"
   },
   "yizhi-chengzi/video-ai-talking": {
     "positioning": "本机运行的 AI 真人口播视频生成器，一键出竖屏 MP4",
@@ -2526,28 +2524,29 @@
     "translatedAt": "2026-11-29T00:45:41.777Z"
   },
   "tt-a1i/archify": {
-    "positioning": "将想法与代码库转化为可交互图表的 AI Agent 技能",
-    "summary": "Archify 是一个开源 Agent 技能，可在 Claude Code、Cursor、Codex、OpenCode 等 AI 编程助手中，把一段描述或整个代码库转化为可交互的 HTML 图表，覆盖架构图、流程图、时序图、ERD 等十种类型。输出为单个自包含 HTML 文件，支持节点聚焦、路径追踪、主题切换，并可导出图片、视频和分享卡片。还内置仓库架构诊断、问答解释页与 PR 变更走读等扩展能力。",
+    "positioning": "AI Agent 技能，把想法或代码库变成可交互图表",
+    "summary": "Archify 是一个开源 Agent Skill，可将想法、计划或代码库转化为可交互探索的 HTML 图表，支持架构、流程、时序等 10 种图表类型，以及 4 种风格的单页答案。内置架构诊断功能可识别依赖循环、耦合热点等代码问题，还支持带时间轴的故事视频导出和 PR/MR 变更讲解。兼容 Claude Code、Codex CLI、Cursor、OpenCode 等主流 AI 编码工具。",
     "scenarios": [
-      "代码库架构梳理与理解",
-      "系统设计与技术方案评审",
-      "学习路线、旅行计划可视化",
-      "PR 变更讲解与团队分享",
-      "复杂技术问题的诊断报告页"
+      "代码库架构可视化",
+      "系统设计评审沟通",
+      "PR/MR 变更讲解",
+      "架构诊断与代码分析",
+      "技术方案文档分享"
     ],
-    "quickStart": "Install Archify for me by reading https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt\nnpx -y skills@latest add https://archify.si --skill archify --agent cursor --global --copy --yes\nnpx skills use tt-a1i/archify@archify --agent codex",
+    "quickStart": "Install Archify for me by reading https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt\nnpx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent cursor --global --copy --yes\nnpx skills use tt-a1i/archify@archify --agent codex",
     "categories": [
-      "数据可视化",
-      "人工智能"
+      "人工智能",
+      "数据可视化"
     ],
     "tags": [
-      "AI Agent",
-      "交互图表",
+      "AI技能",
       "架构图",
-      "代码可视化",
-      "Claude Code"
+      "数据可视化",
+      "代码分析",
+      "交互式图表",
+      "开发工具"
     ],
-    "translatedAt": "2026-11-24T04:22:45.274Z"
+    "translatedAt": "2026-12-01T09:02:06.761Z"
   },
   "hooosberg/AgentLimb": {
     "positioning": "让任意 MCP 智能体驱动真实 Chrome 的本地控制扩展",
@@ -2624,29 +2623,29 @@
     "translatedAt": "2026-11-13T00:37:21.689Z"
   },
   "jub0t/Concat": {
-    "positioning": "免费开源无水印的本地优先跨平台视频编辑器",
-    "summary": "Concat 是一款免费开源的跨平台视频编辑器，支持 Windows、macOS、Linux、Android 和 iOS，无水印、无账号、无订阅。它内置自动字幕、人声分离、语音克隆、背景移除、关键帧动画与 4K 导出等功能，AI 模型下载一次后即可完全离线运行，素材不上传。此外还提供 JSON-RPC API 和内置 MCP 服务器，可通过脚本或 AI 代理自动化剪辑视频。",
+    "positioning": "开源免费的剪映替代品，全本地离线视频编辑器",
+    "summary": "Concat 是一款免费开源的跨平台视频编辑器，支持 macOS、Windows、Linux 和 Android。内置自动字幕、人声分离、语音克隆、背景移除、关键帧动画、多轨剪辑与 4K 导出，无水印、无账号、无订阅。所有 AI 模型下载后完全离线运行，素材不上传，并内置 MCP 服务器与 JSON-RPC API，可供 AI 代理和脚本驱动剪辑。",
     "scenarios": [
-      "短视频与 Shorts 制作",
-      "YouTube 视频剪辑",
-      "教程与屏幕录制剪辑",
-      "播客片段快速剪辑",
-      "脚本化批量视频处理"
+      "短视频与社交媒体剪辑",
+      "教程与屏幕录制制作",
+      "播客与访谈片段剪辑",
+      "AI 代理自动化剪辑",
+      "隐私素材本地离线剪辑"
     ],
-    "quickStart": "# 从官网或 GitHub Releases 下载安装包\n# 从源码运行（macOS 需先安装 FFmpeg）\nbrew install ffmpeg\ncd src\ncargo run -p concat",
+    "quickStart": "brew install ffmpeg\ncd src\ncargo run -p concat",
     "categories": [
-      "其他",
-      "效率工具"
+      "设计资源",
+      "人工智能"
     ],
     "tags": [
-      "视频编辑",
-      "开源软件",
-      "本地优先",
-      "AI字幕",
+      "视频剪辑",
+      "跨平台",
+      "离线运行",
+      "自动字幕",
       "语音克隆",
-      "跨平台"
+      "无水印"
     ],
-    "translatedAt": "2026-11-23T00:24:55.191Z"
+    "translatedAt": "2026-12-01T09:02:14.916Z"
   },
   "XiakeMan777/xiakeman-ai-short-drama": {
     "positioning": "本地运行的AI短剧创作工作台，从小说到成片一站式生成",
@@ -2801,28 +2800,29 @@
     "translatedAt": "2026-10-21T17:39:02.974Z"
   },
   "3441293738/creatorhub": {
-    "positioning": "本地运行的多平台内容监控采集工作台，一个面板管九大平台",
-    "summary": "本地运行的内容管理工作台，覆盖抖音、小红书、快手、视频号、TikTok、哔哩哔哩、Instagram、Twitter 等九大平台。支持账号矩阵运维、作品与评论监控、关键词采集、素材下载及跨平台错峰群发，内置账号级防关联隔离与拟人化浏览器自动化。登录态、数据库与媒体文件均保存在本地，基于 Python + FastAPI + Playwright 构建。",
+    "positioning": "本地运行的多平台内容监控采集与自动发布工作台",
+    "summary": "CreatorHub 是一个本地运行的多平台内容管理工作台，支持抖音、小红书、TikTok、哔哩哔哩、YouTube、Instagram 等十余个平台。它统一管理账号矩阵，提供内容监控、关键词采集、素材下载、文案提取与 AI 拆解，以及跨平台发布和互动任务。账号登录态、数据库与媒体文件均保存在本地，基于 Python、FastAPI 与浏览器自动化技术构建。",
     "scenarios": [
-      "多平台账号矩阵统一运维",
-      "关键词内容采集与素材下载",
-      "竞品账号动态监控跟踪",
-      "跨平台内容分发与错峰群发",
-      "个人作品与素材本地备份"
+      "多平台账号矩阵统一管理",
+      "竞品动态监控与关键词采集",
+      "素材批量下载与文案提取",
+      "视频图文跨平台分发发布",
+      "评论区互动与私信管理"
     ],
-    "quickStart": "git clone https://github.com/3441293738/creatorhub.git\ncd creatorhub\n# Windows\n.\\start.cmd\n# macOS / Linux\nchmod +x start.sh\n./start.sh",
+    "quickStart": "git clone https://github.com/3441293738/creatorhub.git\ncd creatorhub\n.\\start.cmd   # Windows\nchmod +x start.sh\n./start.sh    # macOS / Linux",
     "categories": [
       "自托管服务",
       "效率工具"
     ],
     "tags": [
-      "多平台采集",
-      "内容监控",
+      "内容采集",
+      "平台监控",
+      "自动化发布",
       "账号矩阵",
-      "浏览器自动化",
+      "短视频运营",
       "爬虫"
     ],
-    "translatedAt": "2026-11-24T04:22:38.832Z"
+    "translatedAt": "2026-12-01T09:02:10.820Z"
   },
   "harry0703/AudioNotes": {
     "positioning": "本地运行的音视频转写与智能笔记工具",
@@ -2954,28 +2954,29 @@
     "translatedAt": "2026-11-14T00:25:33.068Z"
   },
   "iAmCorey/Wake": {
-    "positioning": "汇聚所有 AI 编码代理会话的桌面工作台",
-    "summary": "Wake 是用 Rust + GPUI 构建的原生桌面应用，把散落在各工具目录里的 AI 编码代理会话（Claude Code、Codex、Cursor 等 20 多种）汇聚到一处，支持全文搜索、转录阅读和一键回终端续聊。数据全程只读且在本机处理，不读取凭据、无后台联网，并内置 MCP 服务器与 CLI，供其他代理查询和接续历史会话。",
+    "positioning": "集中管理 AI 编程代理会话的桌面工具，可搜索续聊",
+    "summary": "Wake 是一款用 Rust + GPUI 构建的原生桌面应用，把散落在 ~/.claude、~/.codex 等目录里的 AI 编程代理会话（支持 Claude Code、Codex、Cursor 等 20 多种）集中到一个界面，提供按代理和项目分组、全文检索（含中文与代码）、完整回放和一键回到终端续聊。数据全部本机只读访问，不碰凭证文件、无后台网络请求；配套 MCP 服务器与 CLI 可让任何代理查询历史，还能通过 SSH 镜像远程主机的会话。",
     "scenarios": [
-      "跨工具集中搜索历史会话",
-      "在原目录一键续聊会话",
-      "查看代理记忆与技能清单",
-      "同步远程主机上的会话",
+      "查找散落各代理的历史会话",
+      "全文检索对话与代码片段",
+      "一键回终端续聊之前的任务",
+      "用 MCP 给代理注入历史上下文",
       "清理占用磁盘的旧会话"
     ],
-    "quickStart": "git clone https://github.com/iAmCorey/Wake && cd Wake\nscripts/make-app.sh\nopen dist/Wake.app",
+    "quickStart": "git clone https://github.com/iAmCorey/Wake && cd Wake\nscripts/make-app.sh          # dist/Wake.app (--universal builds both architectures)\nopen dist/Wake.app",
     "categories": [
-      "人工智能",
-      "效率工具"
+      "效率工具",
+      "人工智能"
     ],
     "tags": [
       "AI代理",
       "会话管理",
       "全文搜索",
+      "MCP",
       "Rust",
-      "MCP"
+      "桌面应用"
     ],
-    "translatedAt": "2026-11-24T04:22:42.086Z"
+    "translatedAt": "2026-12-01T09:02:14.292Z"
   },
   "DietrichGebert/ponytail": {
     "positioning": "让 AI 编程代理像懒惰的资深开发一样只写必要代码",
@@ -3461,29 +3462,29 @@
     "translatedAt": "2026-10-21T17:40:14.868Z"
   },
   "jundot/omlx": {
-    "positioning": "Mac 本地 LLM 推理服务器，菜单栏管理，支持分级缓存",
-    "summary": "oMLX 是专为 Apple Silicon 优化的 LLM 推理服务器，支持连续批处理与内存+SSD 两级 KV 缓存，前缀缓存可跨请求复用、跨重启保留。它兼容 OpenAI 与 Anthropic API，可同时服务文本、视觉、OCR、嵌入与重排序模型，并提供 Web 管理面板与原生 macOS 菜单栏应用，无需终端即可启停和监控服务。",
+    "positioning": "面向苹果芯片的本地 LLM 推理服务器，菜单栏即可管理",
+    "summary": "oMLX 是为 Apple Silicon 优化的 LLM 推理服务器，支持连续批处理与内存/SSD 两级 KV 缓存，兼容 OpenAI 和 Anthropic API。可同时服务 LLM、VLM、OCR、嵌入与重排模型，并提供 Web 管理面板和原生 macOS 菜单栏应用，用于监控、模型下载与性能基准测试。",
     "scenarios": [
-      "Mac 本地运行大模型",
-      "为编码工具提供本地模型后端",
-      "多模型按需加载与切换",
-      "视觉、OCR 与嵌入模型推理",
-      "局域网内共享推理服务"
+      "本地部署 OpenAI 兼容推理服务",
+      "为 Claude Code 提供本地模型后端",
+      "Mac 上多模型加载与自动切换",
+      "长上下文对话缓存复用加速",
+      "多 Mac 分布式推理实验"
     ],
-    "quickStart": "brew tap jundot/omlx https://github.com/jundot/omlx\nbrew install jundot/omlx/omlx --with-custom-kernel\nomlx start\nomlx serve --model-dir ~/models",
+    "quickStart": "brew tap jundot/omlx https://github.com/jundot/omlx\nbrew install jundot/omlx/omlx\nomlx serve --model-dir ~/models",
     "categories": [
       "人工智能",
       "自托管服务"
     ],
     "tags": [
-      "LLM推理",
-      "Apple Silicon",
-      "macOS",
-      "本地部署",
+      "大语言模型",
+      "本地推理",
+      "苹果芯片",
       "OpenAI兼容",
-      "MLX"
+      "KV缓存",
+      "菜单栏应用"
     ],
-    "translatedAt": "2026-11-24T04:22:49.577Z"
+    "translatedAt": "2026-12-01T09:02:13.470Z"
   },
   "twpayne/chezmoi": {
     "positioning": "跨多台机器安全地管理 dotfiles 的命令行工具",
@@ -3612,14 +3613,14 @@
     "translatedAt": "2026-11-23T00:24:43.747Z"
   },
   "raojiacui/prompt-lens": {
-    "positioning": "反推AI视频提示词，自动拆镜并生成同款视频",
-    "summary": "PromptLens 是一个 AI 视频创作工作流工具，可将参考视频或图片自动拆解为镜头级画面分析与可编辑的复刻提示词。基于 FFmpeg 与 PySceneDetect 实现自动拆镜，逐镜头解读构图、运镜与光线色彩，支持 AI 改写与版本记录。同时提供音频分析与台词提取，分析出的提示词可直接用于文生视频、图生视频与视频编辑生成。",
+    "positioning": "反推AI视频提示词，从参考视频复刻生成你的创作",
+    "summary": "PromptLens V2 将参考视频或图片整理成可编辑的画面分析与复刻提示词，自动检测镜头切换，逐镜头解读主体、构图、运镜、光线等要素。支持按文字要求 AI 改写提示词并保留版本记录，还能将提示词直接用于文生视频、图生视频、参考视频生成和视频编辑，形成创作闭环。",
     "scenarios": [
-      "拆解爆款视频镜头语言",
-      "反推AI视频生成提示词",
-      "短视频同款二创改写",
-      "提取视频台词与音频文案",
-      "自动拆镜生成分镜脚本"
+      "反推爆款视频提示词",
+      "短视频做同款复刻",
+      "逐镜头学习镜头语言",
+      "提取视频台词文案",
+      "二次创作生成新视频"
     ],
     "quickStart": "pnpm install\nCopy-Item .env.example .env.local\nnode --env-file=.env.local node_modules/drizzle-kit/bin.cjs migrate\npnpm dev --port 3001",
     "categories": [
@@ -3628,13 +3629,12 @@
     ],
     "tags": [
       "视频分析",
-      "提示词工程",
-      "自动拆镜",
+      "提示词反推",
       "AI视频生成",
-      "短视频创作",
-      "FFmpeg"
+      "自动拆镜",
+      "视频创作"
     ],
-    "translatedAt": "2026-11-21T23:53:23.755Z"
+    "translatedAt": "2026-12-01T09:02:13.463Z"
   },
   "SimonAKing/Gwitter": {
     "positioning": "把 GitHub Issues 变成个人微博客平台",
@@ -3789,28 +3789,28 @@
   },
   "FrizzleM/SideInstaller": {
     "positioning": "免电脑在 iPhone 上直接安装 SideStore 的侧载工具",
-    "summary": "SideInstaller 是一款开源 iOS 应用，可在 iPhone 上直接完成 SideStore 和 LiveContainer 的配对、签名与安装，全程无需连接电脑。它完全在本地运行，Apple 账号凭据不上传、无服务器无统计，代码可审计。还支持通过快捷指令实现位置伪装、侧载应用刷新和一键安装 IPA 等操作。",
+    "summary": "SideInstaller 是一款开源 iOS 应用，可在手机本地完成配对、签名与安装，把 SideStore 和 LiveContainer 直接装到设备里，全程无需电脑。Apple 账号凭据只在本地使用，不上传服务器、无任何数据收集，代码完全可审计。还提供快捷指令动作，支持位置伪装、批量刷新应用签名等扩展操作。",
     "scenarios": [
-      "没有电脑时安装侧载工具",
-      "iPhone 上免电脑侧载 IPA",
-      "快捷指令伪装设备位置",
-      "刷新和管理侧载应用签名",
-      "从网页一键安装 IPA 文件"
+      "无电脑环境下侧载 iOS 应用",
+      "安装 SideStore 等侧载工具",
+      "快捷指令伪装 GPS 位置",
+      "批量刷新应用签名续期",
+      "本地处理凭据保护隐私"
     ],
-    "quickStart": "curl -fsSLO https://raw.githubusercontent.com/FrizzleM/siboot/main/rootshell/bin/siboot-pair.wasm\nifconfig en0 > ifconfig.txt\n./siboot-pair.wasm\nwget -qO- https://raw.githubusercontent.com/FrizzleM/siboot/main/minis/install.sh | sh",
+    "quickStart": "sh -c \"$(curl -fsSL https://raw.githubusercontent.com/FrizzleM/siboot/main/rootshell/install.sh)\"",
     "categories": [
       "移动开发",
       "效率工具"
     ],
     "tags": [
-      "iOS",
-      "侧载",
+      "iOS侧载",
       "SideStore",
+      "免电脑安装",
+      "快捷指令",
       "Swift",
-      "免电脑",
-      "快捷指令"
+      "开源"
     ],
-    "translatedAt": "2026-11-24T04:22:35.133Z"
+    "translatedAt": "2026-12-01T09:02:15.903Z"
   },
   "rokartur/BetterCmdTab": {
     "positioning": "免费开源的 macOS ⌘Tab 窗口切换器",
@@ -3863,14 +3863,14 @@
     "translatedAt": "2026-11-15T23:28:17.231Z"
   },
   "shanraisshan/claude-code-best-practice": {
-    "positioning": "Claude Code 最佳实践知识库，助你进阶智能体工程",
-    "summary": "系统整理 Claude Code 的子代理、命令、技能、钩子、MCP、记忆等核心概念的用法与实现示例，并收录 Claude Code 创始人 Boris Cherny 及社区总结的 84 条实用技巧。同时汇总主流开发工作流、跨模型协作方案与 Skills/子代理资源合集，可作为从氛围编程进阶到智能体工程的学习手册。",
+    "positioning": "Claude Code 最佳实践库，从氛围编程到智能体工程",
+    "summary": "系统梳理 Claude Code 的核心概念（Subagents、Commands、Skills、Hooks、MCP、记忆与设置等），并收录官方团队与社区实战心得。仓库提供 Command → Agent → Skill 编排工作流、十余种主流开发工作流对比、跨模型协作方案，以及来自 Boris Cherny 等人的 84 条使用技巧，是 Claude Code 用户的进阶学习资料。",
     "scenarios": [
-      "学习 Claude Code 核心概念",
-      "优化 CLAUDE.md 与项目配置",
-      "搭建团队 AI 编码工作流",
-      "探索多模型协作开发",
-      "查找社区 Skills 与子代理"
+      "系统学习 Claude Code 概念",
+      "优化 CLAUDE.md 项目记忆配置",
+      "搭建命令-智能体-技能工作流",
+      "提升提示词与上下文管理",
+      "配置 Claude 与其他模型协作"
     ],
     "quickStart": "claude\n/weather-orchestrator",
     "categories": [
@@ -3881,10 +3881,11 @@
       "Claude Code",
       "AI编程",
       "最佳实践",
-      "智能体工作流",
-      "提示工程"
+      "智能体工程",
+      "提示词",
+      "开发工作流"
     ],
-    "translatedAt": "2026-11-24T04:22:54.959Z"
+    "translatedAt": "2026-12-01T09:02:36.340Z"
   },
   "dominostars/playtranslate": {
     "positioning": "安卓屏幕实时翻译应用，玩游戏看漫画边玩边学外语",
@@ -4014,18 +4015,19 @@
     "translatedAt": "2026-10-27T23:03:48.559Z"
   },
   "caezium/burrow": {
-    "positioning": "开源免费的 Mac 系统清理监控工具，支持 AI 代理",
-    "summary": "Burrow 是一款开源免费的原生 Mac 应用，集垃圾清理、开发缓存清除、应用卸载与残留移除、重复文件查找、磁盘可视化和实时系统监控于一体，菜单栏即可随时查看系统状态。它内置本地 SQLite 指标历史库（最长保留一年）和 MCP 服务器，可让 Claude Code、Cursor 等 AI 代理查询和维护你的机器，所有敏感操作均需确认并留有审计记录。",
+    "positioning": "开源免费的 Mac 系统管家，清理监控一体并支持 AI 代理",
+    "summary": "Burrow 是一款开源免费的 macOS 原生应用，集垃圾清理、开发产物清除、应用卸载、磁盘可视化分析、安全维护与实时系统监控于一体，所有危险操作均需预览确认。它还内置 MCP 服务器，可让 Claude Code、Cursor 等 AI 代理查询和照看你的 Mac。另有 Windows 预览版。",
     "scenarios": [
-      "清理系统垃圾与开发缓存",
-      "卸载应用并清除残留文件",
+      "清理系统缓存与垃圾文件",
+      "卸载应用并移除残留",
       "可视化分析磁盘空间占用",
-      "实时监控 CPU 内存等指标",
-      "让 AI 代理托管系统维护"
+      "实时监控 CPU 内存等状态",
+      "让 AI 代理协助管理 Mac"
     ],
     "quickStart": "brew install --cask caezium/tap/burrow",
     "categories": [
-      "效率工具"
+      "效率工具",
+      "人工智能"
     ],
     "tags": [
       "macOS",
@@ -4033,10 +4035,9 @@
       "磁盘分析",
       "系统监控",
       "MCP",
-      "AI代理"
+      "应用卸载"
     ],
-    "sourceHash": "d49212fd6ffc4700a608012408454c8b1b42391f1f0707a33c1495c2a9b2b4bd",
-    "translatedAt": "2026-11-15T23:28:24.012Z"
+    "translatedAt": "2026-12-01T09:02:18.533Z"
   },
   "ChatLab/ChatLab": {
     "positioning": "本地优先的 AI 聊天记录分析与可视化工具",
@@ -4193,28 +4194,29 @@
     "translatedAt": "2026-11-21T00:55:06.350Z"
   },
   "hicccc77/WeFlow": {
-    "positioning": "本地运行的微信聊天记录导出与年度报告工具",
-    "summary": "WeFlow 是一款本地化的微信聊天记录导出与年度报告应用，可将聊天数据进行分析并生成可视化报告。数据在本地处理，兼顾隐私安全，适合回顾一年来与好友的聊天足迹。",
+    "positioning": "全本地的微信聊天记录导出与年度报告生成工具",
+    "summary": "WeFlow 是一款面向 Windows x64 的桌面应用，支持微信聊天记录浏览与导出，可整理图片、语音、视频、表情等媒体内容，并生成个人年度报告和双人互动统计报告。所有解析、检索、统计与导出均在本地完成，不上传聊天数据与隐私信息。",
     "scenarios": [
       "导出备份微信聊天记录",
-      "生成个人聊天年度报告",
-      "统计聊天数据与好友互动",
-      "回顾与好友的聊天历程",
-      "本地分析聊天内容趋势"
+      "生成个人年度聊天报告",
+      "查看双人互动统计分析",
+      "本地整理聊天媒体文件",
+      "隐私敏感的数据统计分析"
     ],
-    "quickStart": "见 README",
+    "quickStart": "前往 GitHub Releases 下载最新的 WeFlow-Lite-*-x64.zip\n解压到本地目录后运行 WeFlow-Lite.exe\n首次使用保持电脑版微信登录，按界面引导连接账号并获取图片密钥\n系统要求：Windows 10 / Windows 11（64 位）\n\n本地开发：\ncorepack pnpm install --frozen-lockfile\npython -m pip install grpcio-tools==1.80.0\nnpm run contracts:ts\nnpm run dev",
     "categories": [
       "数据可视化",
       "效率工具"
     ],
     "tags": [
       "微信",
-      "聊天记录",
+      "聊天记录导出",
       "年度报告",
       "数据分析",
-      "数据可视化"
+      "本地运行",
+      "桌面应用"
     ],
-    "translatedAt": "2026-11-21T23:53:26.270Z"
+    "translatedAt": "2026-12-01T09:02:29.324Z"
   },
   "k8sgpt-ai/k8sgpt": {
     "positioning": "AI 驱动的 Kubernetes 集群诊断工具，用自然语言解释集群问题",
@@ -4500,29 +4502,29 @@
     "translatedAt": "2026-11-29T00:45:45.809Z"
   },
   "BigPizzaV3/CodexPlusPlus": {
-    "positioning": "Codex 等 AI 编程 Agent 的统一管理与增强工具",
-    "summary": "Codex++ 是用 Rust 和 Tauri 构建的桌面应用，统一管理 Codex、Claude Code、Grok 等 AI 编程 Agent，提供会话管理、界面增强、多开与用量统计等能力。它内置本地网关，让 50 多个 Agent 共用一份供应商池，支持多 Key 轮换、按模型路由和出错自动切换上游。项目采用「万物皆拓展」架构，界面、命令、工具、请求都能由拓展接管，甚至可以在 Codex 对话中让 Agent 直接写出拓展。",
+    "positioning": "AI 编程 Agent 统一管理与增强工具，内置本地模型网关",
+    "summary": "Codex++ 是基于 Rust 与 Tauri 构建的 AI 编程 Agent 统一管理应用，覆盖 Codex、Claude Code、Claude Desktop、Grok 等 50 多个客户端。它采用「万物皆拓展」架构，界面、命令、钩子与模型请求都能由拓展接管，还支持在对话中用自然语言让 Agent 自动生成拓展。内置本地网关让各 Agent 共用一份供应商列表，支持多账号多 Key 轮换、按模型路由与故障自动切换，并提供会话管理与用量统计。",
     "scenarios": [
-      "多个 AI Agent 共用供应商池",
-      "多供应商路由与故障自动切换",
-      "Codex 界面与输入体验增强",
-      "会话统一管理与用量统计",
-      "在对话中定制界面拓展"
+      "统一管理多个 AI 编程 Agent",
+      "多家供应商聚合路由与故障切换",
+      "多账号多 Key 自动轮换",
+      "对话生成界面与功能拓展",
+      "统计费用、Token 与请求日志"
     ],
-    "quickStart": "见 README（从 GitHub Releases 下载安装包后按图形界面配置）",
+    "quickStart": "见 README",
     "categories": [
       "人工智能",
       "效率工具"
     ],
     "tags": [
-      "AI智能体",
-      "Codex",
+      "AI 编程",
+      "Agent 管理",
+      "拓展生态",
       "本地网关",
-      "供应商池",
-      "会话管理",
-      "拓展系统"
+      "多模型路由",
+      "用量统计"
     ],
-    "translatedAt": "2026-11-24T04:22:58.602Z"
+    "translatedAt": "2026-12-01T09:02:32.385Z"
   },
   "tradecatlabs/vibe-coding-cn": {
     "positioning": "中文 Vibe Coding 提示词与工作流工具箱",
@@ -5281,28 +5283,27 @@
   },
   "wechaty/wechaty": {
     "positioning": "对话式 RPA SDK，一套代码多平台运行聊天机器人",
-    "summary": "Wechaty 是面向聊天机器人开发者的对话式 RPA SDK，通过可插拔的 Puppet 提供商，让同一套机器人代码运行在微信、WhatsApp 等消息平台上。项目以 monorepo 形式提供 SDK 核心、gRPC 协议、抽象 Puppet 接口与 Mock 测试组件，形成完整的机器人开发工具链，并支持 Docker 部署。",
+    "summary": "Wechaty 是面向聊天机器人开发者的对话式 RPA SDK，基于 TypeScript 构建。通过可替换的 Puppet 提供者，同一套机器人代码可以运行在微信、WhatsApp 等多个消息平台上。项目以 monorepo 形式组织，附带 gRPC 协议、mock 测试等配套工具包，并有活跃的 Discord 社区支持。",
     "scenarios": [
-      "微信/WhatsApp 自动回复机器人",
-      "群管理与消息通知自动化",
-      "客服问答与用户运营机器人",
-      "聊天平台 RPA 流程自动化",
-      "机器人原型快速验证开发"
+      "微信群自动回复与客服",
+      "社群运营自动化管理",
+      "多平台聊天机器人开发",
+      "消息监听与自动化处理",
+      "机器人原型快速验证"
     ],
     "quickStart": "npm install wechaty",
     "categories": [
-      "后端框架",
+      "人工智能",
       "效率工具"
     ],
     "tags": [
+      "微信机器人",
       "聊天机器人",
-      "微信",
-      "WhatsApp",
       "RPA",
       "TypeScript",
-      "自动化"
+      "消息自动化"
     ],
-    "translatedAt": "2026-11-24T04:22:55.580Z"
+    "translatedAt": "2026-12-01T09:02:29.318Z"
   },
   "PlayerYK/dmcheck": {
     "positioning": "基于 WHOIS 与 RDAP 的免费域名可用性批量查询工具",
@@ -5808,14 +5809,14 @@
     "translatedAt": "2026-10-21T17:44:26.855Z"
   },
   "jamiepine/voicebox": {
-    "positioning": "本地运行的开源AI语音工作室，声音克隆、听写、合成一站式",
-    "summary": "Voicebox 是一款本地优先的开源 AI 语音工作室，可视为 ElevenLabs 与 WisprFlow 的开源替代方案，集成 8 个 TTS 引擎，支持 23 种语言的声音克隆与语音生成。它提供全局热键听写、Whisper 语音转文字、音效后处理和多轨故事编辑器，所有模型与数据均在本地运行，保障隐私。内置 REST API 与 MCP 服务器，可让 Claude Code、Cursor 等 AI 智能体用你克隆的声音说话。",
+    "positioning": "本地优先的开源 AI 语音工作室，克隆声音并语音输入",
+    "summary": "Voicebox 是一款本地优先的开源 AI 语音工作室，可视为 ElevenLabs 与 WisprFlow 的合并替代品。它集成 9 种 TTS 引擎，支持从几秒音频零样本克隆声音、用 23 种语言生成语音，并通过全局热键将语音听写输入到任意应用。内置 MCP 服务器与 OpenAI 兼容 API，可让 Claude Code、Cursor 等智能体用你克隆的声音发声，所有数据与模型均保留在本地。",
     "scenarios": [
-      "有声书与播客配音制作",
-      "视频与游戏角色配音",
-      "系统级语音听写输入",
-      "为AI智能体添加语音输出",
-      "无障碍语音辅助"
+      "有声书与播客内容制作",
+      "为 AI 编程智能体添加语音",
+      "全局语音听写转文字",
+      "游戏角色对话与配音",
+      "语音辅助与无障碍应用"
     ],
     "quickStart": "docker compose up\ngit clone https://github.com/jamiepine/voicebox.git\ncd voicebox\njust setup\njust dev",
     "categories": [
@@ -5823,15 +5824,14 @@
       "效率工具"
     ],
     "tags": [
-      "语音克隆",
       "语音合成",
+      "声音克隆",
       "语音识别",
-      "本地部署",
-      "MCP",
-      "开源"
+      "本地运行",
+      "TTS",
+      "桌面应用"
     ],
-    "sourceHash": "9326e80bdaf443709b31161aa68149b9445a373d02d51927aae636afde6b14d4",
-    "translatedAt": "2026-10-21T17:44:29.434Z"
+    "translatedAt": "2026-12-01T09:02:30.856Z"
   },
   "linshenkx/prompt-optimizer": {
     "positioning": "AI 提示词优化工具，一键优化提示词提升 AI 输出质量",
@@ -6763,28 +6763,29 @@
     "translatedAt": "2026-11-30T01:30:56.813Z"
   },
   "code-yeongyu/oh-my-openagent": {
-    "positioning": "终端 AI 智能体编排工具，一个关键词驱动多智能体协作完成任务",
-    "summary": "OmO 是一个终端 AI 编排工具，输入 omo 命令即可让智能体完成研究、写代码、做文档等工作。输入 mass ulw 关键词后，任务会自动拆解为智能体图，各部分并行运行在最合适的模型上并逐一校验。内置基于 git 仓库的记忆系统、按需加载的技能库，支持混合使用 Claude、ChatGPT、Kimi、GLM 等订阅模型。",
+    "positioning": "终端 AI 编排代理，一条命令调度多模型完成任务",
+    "summary": "OmO 是一个终端 AI 代理工具，输入 ultrawork (ulw) 关键词即可让代理先读代码库、规划、逐步验证直到完成工作。输入 mass ulw 可将任务拆解成多代理执行图，各部分并行运行在最合适的模型上。内置基于 git 仓库的记忆系统避免重复解释需求，支持 Claude、ChatGPT、Kimi、GLM 等订阅登录，技能按需加载。",
     "scenarios": [
-      "跨上万信息源的深度研究",
-      "大规模代码迁移与重构",
-      "搭建机器学习流水线",
-      "前后端与代码生成开发",
-      "整理资料制作演示文稿"
+      "上万来源的深度调研",
+      "全栈开发与代码重构",
+      "复杂任务多代理并行执行",
+      "大规模代码库迁移改造",
+      "搭建机器学习流水线"
     ],
-    "quickStart": "curl -fsSL https://get.omo.dev/install.sh | bash\nomo\n# 或使用 npm 安装：\nnpm i -g omo-ai\n# Windows PowerShell：\nirm https://get.omo.dev/install.ps1 | iex",
+    "quickStart": "curl -fsSL https://get.omo.dev/install.sh | bash\nomo",
     "categories": [
       "人工智能",
       "CLI工具"
     ],
     "tags": [
-      "AI智能体",
-      "多智能体编排",
-      "多模型协作",
+      "AI代理",
+      "多模型编排",
+      "自动编程",
       "终端工具",
-      "记忆系统"
+      "记忆系统",
+      "任务拆解"
     ],
-    "translatedAt": "2026-11-21T00:55:02.830Z"
+    "translatedAt": "2026-12-01T09:02:34.616Z"
   },
   "siderolabs/talos": {
     "positioning": "为 Kubernetes 打造的现代化安全 Linux 操作系统",
@@ -6813,39 +6814,39 @@
     "translatedAt": "2026-11-15T23:28:59.520Z"
   },
   "opsre/AutoOps": {
-    "positioning": "一站式运维平台，打通资产、告警、日志与工单处置",
-    "summary": "AutoOps 以 CMDB 资产为入口，将监控告警、日志检索、终端、SQL 审核、任务调度和发布工单整合在同一工作台，支持多云主机与 Kubernetes 多集群管理，并内置 AIOps 运维助手。收到告警后可沿资产关系定位根因，按权限进入终端处置，通过 Docker Compose 一条命令即可部署整套服务。",
+    "positioning": "以CMDB资产为入口，串联监控日志与工单的一站式运维平台",
+    "summary": "AutoOps 是面向主机、多云与 Kubernetes 管理的一站式运维平台，以 CMDB 资产为入口，将监控告警、日志、终端、SQL 审核、任务调度和发布工单整合在同一工作台。收到告警后可从资产定位根因，按权限进入终端、运行任务或提交变更工单，减少跨系统排障断点。平台支持一条命令完成 Docker 部署，内置统一监控大屏、主机巡检与 AI 运维助手。",
     "scenarios": [
-      "多云主机与容器统一运维",
-      "告警排障与根因定位",
-      "数据库 SQL 审核与变更",
-      "主机巡检与会话审计",
-      "发布工单审批与对接 Jenkins"
+      "告警排查与根因定位",
+      "主机与多云资产管理",
+      "Kubernetes 多集群运维",
+      "SQL 审核与数据库工单",
+      "日志采集检索与分析"
     ],
-    "quickStart": "git clone https://github.com/opsre/AutoOps.git\ncd AutoOps/docker\nbash devops-start.sh v6.0 192.168.1.100 8080\ndocker compose ps",
+    "quickStart": "git clone https://github.com/opsre/AutoOps.git\ncd AutoOps/docker\n./devops-start.sh v6.1 192.168.1.100 8080\ndocker compose ps",
     "categories": [
-      "自托管服务",
-      "DevOps运维"
+      "DevOps运维",
+      "自托管服务"
     ],
     "tags": [
       "运维平台",
       "CMDB",
       "监控告警",
+      "日志分析",
       "Kubernetes",
-      "日志检索",
-      "AIOps"
+      "工单系统"
     ],
-    "translatedAt": "2026-11-24T04:22:59.759Z"
+    "translatedAt": "2026-12-01T09:02:40.502Z"
   },
   "selkies-project/selkies": {
-    "positioning": "GPU 加速的低延迟 HTML5 远程桌面串流平台",
-    "summary": "Selkies 是开源的低延迟 Linux 远程桌面串流平台，支持 GPU/CPU 加速，可自托管于容器、Kubernetes 或云/HPC 环境，Full HD 下可达 60 帧。HTML5 客户端兼容主流浏览器，支持双向剪贴板、手柄输入与麦克风摄像头转发，项目由 Google 工程师发起，适合 AI 研究、HPC 管理与云游戏等场景。",
+    "positioning": "开源低延迟 GPU 加速网页远程桌面流媒体平台",
+    "summary": "Selkies 是 Linux 原生的 GPU/CPU 加速远程桌面流媒体平台，可部署在自托管环境、容器、Kubernetes 或云端/HPC。默认通过 WebSocket 串流（可选 WebRTC），Full HD 分辨率下可达 60fps 以上，HTML5 客户端支持剪贴板、麦克风、摄像头与手柄的双向转发。",
     "scenarios": [
-      "Jupyter/Kubernetes 远程桌面接入",
-      "SLURM/HPC 集群可视化",
-      "Linux 云游戏低延迟串流",
-      "无特权容器桌面自托管",
-      "机器人与自动驾驶仿真交互"
+      "Linux 云游戏与游戏串流",
+      "Kubernetes 与 HPC 远程桌面",
+      "Jupyter 远程运行 GPU 应用",
+      "容器化开发环境远程访问",
+      "AI 仿真与机器人远程调试"
     ],
     "quickStart": "docker run --name selkies -it -d --rm --shm-size=2g -p 8080:8080 \\\n    ghcr.io/selkies-project/selkies/desktop:latest-ubuntu26.04\npip install selkies",
     "categories": [
@@ -6854,13 +6855,13 @@
     ],
     "tags": [
       "远程桌面",
+      "云游戏",
       "WebRTC",
       "GPU加速",
-      "容器",
-      "Kubernetes",
-      "云游戏"
+      "Docker",
+      "Kubernetes"
     ],
-    "translatedAt": "2026-11-19T01:21:17.510Z"
+    "translatedAt": "2026-12-01T09:02:36.326Z"
   },
   "Maciek-roboblog/Claude-Code-Usage-Monitor": {
     "positioning": "终端实时监控 Claude Code 用量，预测限额耗尽时间",
@@ -7440,29 +7441,29 @@
     "translatedAt": "2026-11-20T01:23:47.292Z"
   },
   "murtaza-nasir/speakr": {
-    "positioning": "自托管的 AI 音频转写与智能笔记平台",
-    "summary": "Speakr 是一个自托管的音频转写与笔记应用，支持 WhisperX、OpenAI 等多种转写引擎，并提供说话人分离、声纹识别和自定义热词。它可将录音自动生成摘要、提取行动项，支持跨全部录音的语义搜索与 AI 问答，数据完全保留在自己的服务器上。此外还提供多用户与 SSO 单点登录、REST API、Webhook 及移动端 PWA 支持。",
+    "positioning": "自托管的 AI 音频转录与智能笔记平台",
+    "summary": "Speakr 是一个自托管的 Web 应用，可将录音转录为可搜索、可共享的结构化笔记，支持说话人识别、自动摘要、单条录音问答和跨库语义搜索。它完全运行在自己的基础设施上，内置多用户、OIDC 单点登录、分组共享、保留策略和 REST API，适合注重隐私的团队与个人使用。",
     "scenarios": [
       "会议录音转写与纪要生成",
-      "讲座课程学习笔记整理",
-      "播客视频字幕制作",
-      "团队录音知识库检索问答",
-      "家庭语音记忆长期归档"
+      "讲座访谈转录整理",
+      "个人语音笔记库管理",
+      "跨录音语义搜索问答",
+      "团队协作共享录音知识"
     ],
-    "quickStart": "mkdir speakr && cd speakr\nwget https://raw.githubusercontent.com/murtaza-nasir/speakr/master/config/docker-compose.example.yml -O docker-compose.yml\nwget https://raw.githubusercontent.com/murtaza-nasir/speakr/master/config/env.transcription.example -O .env\nnano .env\ndocker compose up -d",
+    "quickStart": "mkdir speakr && cd speakr\nwget https://raw.githubusercontent.com/murtaza-nasir/speakr/master/config/docker-compose.example.yml -O docker-compose.yml\nwget https://raw.githubusercontent.com/murtaza-nasir/speakr/master/config/env.transcription.example -O .env\nnano .env\ndocker compose up -d\n# Access at http://localhost:8899",
     "categories": [
       "自托管服务",
       "人工智能"
     ],
     "tags": [
-      "语音转写",
-      "说话人分离",
+      "音频转录",
+      "语音识别",
       "AI笔记",
-      "自托管",
-      "Docker",
-      "隐私优先"
+      "说话人识别",
+      "会议纪要",
+      "自托管"
     ],
-    "translatedAt": "2026-11-24T04:23:02.106Z"
+    "translatedAt": "2026-12-01T09:02:36.333Z"
   },
   "Talisik/Downlodr": {
     "positioning": "支持 1800+ 平台的桌面视频下载管理器",
@@ -10122,27 +10123,27 @@
     "translatedAt": "2026-10-21T17:51:03.814Z"
   },
   "rooktwo/rectg": {
-    "positioning": "按主题分类的 Telegram 中文频道与群组导航目录",
-    "summary": "rectg 是一个 Telegram 中文资源目录，按新闻快讯、数码科技、开发运维、学习阅读等主题整理大量公开频道与群组，附人数规模和内容简介。网页版支持按名称、拼音和 Telegram 地址搜索，可收藏感兴趣的资源，并通过 GitHub 接受社区提交收录。",
+    "positioning": "Telegram 中文频道群组目录，按主题检索与收藏",
+    "summary": "rectg 是一份精选的 Telegram 中文资源目录，收录新闻快讯、数码科技、开发运维、信息安全、网盘资源、影视音乐等二十余个主题的公开频道与群组，并标注人数和内容简介。网页版支持按名称、拼音和 Telegram 地址搜索，可收藏感兴趣的资源，也支持通过 issues 提交收录。",
     "scenarios": [
-      "按主题发现中文频道群组",
-      "搜索频道名称与拼音",
-      "收藏感兴趣的频道资源",
-      "提交推荐自己的频道"
+      "按兴趣主题找频道群组",
+      "发现优质中文 Telegram 资源",
+      "快速定位官方或开发者频道",
+      "搜索收藏感兴趣的频道"
     ],
     "quickStart": "见 README",
     "categories": [
-      "其他",
-      "效率工具"
+      "学习资源",
+      "其他"
     ],
     "tags": [
       "Telegram",
-      "导航目录",
+      "资源目录",
+      "导航站",
       "频道推荐",
-      "资源聚合",
       "中文资源"
     ],
-    "translatedAt": "2026-11-24T04:23:23.939Z"
+    "translatedAt": "2026-12-01T09:03:07.700Z"
   },
   "lollipopkit/flutter_server_box": {
     "positioning": "跨平台服务器状态监控与远程管理工具箱",
@@ -12137,14 +12138,14 @@
     "translatedAt": "2026-11-12T01:43:30.934Z"
   },
   "DIYgod/RSSHub": {
-    "positioning": "万物皆可 RSS 的开源信息聚合生成网络",
-    "summary": "RSSHub 是全球最大的 RSS 网络，由超过 5000 个全球实例组成，可将微博、B站、知乎、Twitter、YouTube 等各类网站内容转换为标准 RSS 订阅源。项目由活跃的开源社区驱动，持续新增路由与功能，支持多种部署方式，还可搭配 RSSHub Radar、Folo 等生态工具快速发现和订阅内容。",
+    "positioning": "万物皆可 RSS 的开源内容聚合生成器",
+    "summary": "RSSHub 是全球最大的 RSS 网络，由 5000 多个实例组成，可将微博、B站、Twitter、YouTube、播客等数百种网站内容转换为 RSS 订阅源。社区活跃，持续新增路由与功能，配套 Radar、RSSBud 等周边工具生态完善。",
     "scenarios": [
-      "订阅微博、B站等社媒动态",
-      "为无 RSS 的网站生成订阅源",
-      "自托管部署个人 RSS 服务",
-      "搭配 RSS 阅读器集中阅读",
-      "监控网站与话题内容更新"
+      "聚合社交媒体动态更新",
+      "追踪视频与播客平台内容",
+      "监控论坛社区新帖",
+      "自建 RSS 服务供阅读器订阅",
+      "替代已关停的第三方订阅源"
     ],
     "quickStart": "见 README",
     "categories": [
@@ -12152,14 +12153,13 @@
       "效率工具"
     ],
     "tags": [
-      "RSS订阅",
-      "信息聚合",
+      "RSS",
+      "内容聚合",
       "自托管",
       "社交媒体",
       "TypeScript"
     ],
-    "sourceHash": "0ff85ef8cb1034f5b2e7151b99dc2070806381c5ddc36ebf872168c1acc2f135",
-    "translatedAt": "2026-11-15T23:31:03.085Z"
+    "translatedAt": "2026-12-01T09:03:07.657Z"
   },
   "zas023/JdBuyer": {
     "positioning": "京东缺货商品库存监听与自动下单助手",
@@ -12214,28 +12214,28 @@
   },
   "tw93/Pake": {
     "positioning": "一条命令把任意网页打包成轻量桌面应用",
-    "summary": "Pake 是基于 Rust Tauri 的开源工具，一条命令即可将任意网站打包为 macOS、Windows、Linux 桌面应用。安装包通常小于 10 MB，比 Electron 小约 20 倍，支持快捷键、沉浸式窗口、样式定制与去广告。除 CLI 外还提供桌面应用和在线构建，无需配置环境即可使用。",
+    "summary": "Pake 是基于 Rust 与 Tauri 的开源命令行工具，可将任意网站一键打包为 macOS、Windows 和 Linux 桌面应用。它使用系统 WebView 而非捆绑 Chromium，安装包通常小于 10MB，比 Electron 小近 20 倍。支持快捷键、沉浸式无边框窗口、样式定制、去广告等特性，还提供桌面版和 GitHub Actions 在线构建，新手无需命令行也能使用。",
     "scenarios": [
-      "把 ChatGPT 等网页装成桌面应用",
-      "为常用网站定制独立客户端",
-      "替代笨重的 Electron 应用",
-      "打包本地前端构建产物",
-      "无环境在线生成安装包"
+      "把 ChatGPT、DeepSeek 等网页装进桌面客户端",
+      "为常用 Web 应用创建独立窗口",
+      "替代 Electron 制作轻量级应用",
+      "本地构建产物快速打包为桌面程序",
+      "向 Notion、flomo 等工具贡献原生体验"
     ],
-    "quickStart": "pnpm install -g pake-cli\npake https://github.com --name GitHub",
+    "quickStart": "pnpm install -g pake-cli\npake https://github.com --name GitHub\npake https://weekly.tw93.fun --name Weekly --icon https://cdn.tw93.fun/pake/weekly.icns --width 1200 --height 800 --hide-title-bar",
     "categories": [
-      "效率工具",
-      "CLI工具"
+      "CLI工具",
+      "效率工具"
     ],
     "tags": [
-      "网页转应用",
-      "桌面应用",
-      "Tauri",
       "Rust",
+      "Tauri",
+      "网页转桌面应用",
       "Electron替代",
-      "跨平台"
+      "跨平台",
+      "轻量级"
     ],
-    "translatedAt": "2026-11-24T04:23:19.502Z"
+    "translatedAt": "2026-12-01T09:03:07.669Z"
   },
   "sonnylazuardi/chat-ai-desktop": {
     "positioning": "基于 Tauri 的 ChatGPT 菜单栏桌面客户端",
@@ -12462,28 +12462,27 @@
     "translatedAt": "2026-10-21T17:54:10.386Z"
   },
   "cubxxw/awesome-cs-cloudnative-blockchain": {
-    "positioning": "面向菜鸟的程序员的成长手册，涵盖CS、云原生、区块链与Go学习资源",
-    "summary": "一份持续更新的计算机学习知识库，涵盖 Go 语言从基础到进阶、Docker/Kubernetes 云原生、区块链与 Web3、Linux/Git 等开发必备技术。内容以系统化笔记与路线图形式组织，配有在线文档站点（CubDoc）便于阅读，适合自学者按路线循序渐进。",
+    "positioning": "面向初学者的计算机、云原生与区块链中文学习手册",
+    "summary": "一份中文开发者成长手册，系统整理 Go 语言、Docker/Kubernetes 云原生、区块链与 Web3、计算机基础（操作系统、网络、算法）等学习笔记与成长路线。内容包含作者原创笔记与读书笔记，并提供 CubDoc 在线文档站与 Gitee 加速镜像，便于系统学习与查阅。",
     "scenarios": [
-      "系统自学 Golang 从入门到进阶",
-      "学习 Docker 与 Kubernetes 云原生",
-      "入门区块链与 Web3 开发",
-      "夯实 Linux、Git 等工程师基本功",
-      "参考学习路线并参与开源贡献"
+      "Go 语言从基础到进阶学习",
+      "Docker 与 Kubernetes 入门",
+      "区块链与 Web3 开发入门",
+      "计算机基础课程自学复习",
+      "规划后端工程师成长路线"
     ],
     "quickStart": "git clone https://ghproxy.com/https://github.com/cubxxw/Block_Chain.git 菜鸟的成长手册",
     "categories": [
       "学习资源"
     ],
     "tags": [
-      "学习笔记",
-      "Golang",
+      "Go语言",
       "云原生",
       "区块链",
-      "Kubernetes",
-      "Docker"
+      "学习路线",
+      "计算机基础"
     ],
-    "translatedAt": "2026-11-24T04:23:29.816Z"
+    "translatedAt": "2026-12-01T09:03:07.680Z"
   },
   "wzshiming/bridge": {
     "positioning": "支持多协议、多级代理链的 TCP 代理工具",
@@ -12784,16 +12783,16 @@
     "translatedAt": "2026-11-20T01:24:31.456Z"
   },
   "qier222/YesPlayMusic": {
-    "positioning": "高颜值跨平台桌面音乐播放器，音乐源由插件提供",
-    "summary": "YesPlayMusic 3.0 是用 Flutter 重写的桌面音乐播放器，支持 macOS、Windows 和 Linux。它不内置任何在线音乐服务，开箱即可播放本地音乐（FLAC、MP3 等），在线曲库、歌词、评论等功能由运行在沙箱中的插件提供，官方支持 Emby、Jellyfin、Plex、Subsonic 等媒体服务器。界面提供唱片架式音乐库、3D Coverflow 和封面取色主题，还内置 MCP 接口，可让 Claude 等 AI 助手搜歌和控制播放。",
+    "positioning": "高颜值跨平台桌面音乐播放器，通过插件接入多种音源",
+    "summary": "YesPlayMusic 是用 Flutter 重写的桌面音乐播放器，支持 macOS、Windows 和 Linux。它本身不内置在线音乐服务，开箱即可播放本地音乐，Emby、Jellyfin、Plex、Navidrome、WebDAV 等音源通过沙箱插件接入。界面有唱片架、3D Coverflow、封面取色等设计，支持无缝播放、均衡器、歌词翻译，并内置 MCP 服务器让 AI 助手帮忙搜歌和管理播放队列。",
     "scenarios": [
-      "播放本地 FLAC 等无损音乐",
-      "对接 Emby/Jellyfin 媒体服务器",
-      "播放 Navidrome 自建音乐库",
-      "让 AI 助手控制音乐播放",
-      "跨平台桌面听歌管理歌单"
+      "管理并播放本地无损音乐",
+      "接入 Navidrome 等自建曲库",
+      "NAS 与 WebDAV 音乐串流",
+      "让 AI 助手帮你搜歌点歌",
+      "桌面沉浸式听歌看歌词"
     ],
-    "quickStart": "从 Releases 页面下载对应系统安装包；从源码构建：\ngit clone https://github.com/qier222/YesPlayMusic.git\ncd YesPlayMusic\nflutter pub get\nflutter run -d macos      # 或 windows / linux",
+    "quickStart": "git clone https://github.com/qier222/YesPlayMusic.git\ncd YesPlayMusic\nflutter pub get\nflutter run -d macos      # or windows / linux",
     "categories": [
       "游戏娱乐"
     ],
@@ -12801,11 +12800,11 @@
       "音乐播放器",
       "桌面应用",
       "Flutter",
-      "媒体服务器",
+      "自托管音乐",
       "歌词",
-      "插件生态"
+      "MCP"
     ],
-    "translatedAt": "2026-11-24T04:23:42.709Z"
+    "translatedAt": "2026-12-01T09:03:07.675Z"
   },
   "huiyadanli/RevokeMsgPatcher": {
     "positioning": "Windows 下微信/QQ/TIM 防撤回补丁工具",
@@ -14413,27 +14412,27 @@
     "translatedAt": "2026-10-21T17:56:54.677Z"
   },
   "serhii-londar/open-source-mac-os-apps": {
-    "positioning": "macOS开源应用精选清单，收录1400+款应用",
-    "summary": "按49个分类精心整理macOS原生与跨平台开源应用，涵盖音频、备份、浏览器、开发、效率、安全、系统监控等领域。项目持续更新，目标是帮助用户发现免费开源应用并鼓励参与贡献，另设Telegram频道推送新增与热门应用。",
+    "positioning": "macOS 开源应用精选清单，收录 1472 款免费软件",
+    "summary": "本仓库是 macOS 开源应用的精选清单（Awesome List），按音频、备份、浏览器、开发、效率、安全等 53 个类别整理了 1472 款原生与跨平台应用。每款应用附 GitHub 链接与简要说明，方便按需查找付费软件的免费替代品。项目持续更新，支持在线网站浏览与社区投稿。",
     "scenarios": [
-      "寻找免费替代付费的Mac软件",
-      "开发者挑选Mac开发工具",
-      "了解macOS开源生态现状",
-      "为开源应用寻找贡献机会",
-      "发现热门macOS新品应用"
+      "寻找 macOS 免费开源软件",
+      "为付费软件找开源替代",
+      "挑选 Mac 效率工具",
+      "发现可参与的开源应用"
     ],
     "quickStart": "见 README",
     "categories": [
-      "学习资源"
+      "学习资源",
+      "效率工具"
     ],
     "tags": [
       "macOS",
       "开源应用",
-      "Awesome清单",
-      "应用推荐",
-      "资源导航"
+      "精选清单",
+      "效率工具",
+      "软件目录"
     ],
-    "translatedAt": "2026-11-24T04:23:46.509Z"
+    "translatedAt": "2026-12-01T09:03:30.571Z"
   },
   "jaywcjlove/mysql-tutorial": {
     "positioning": "面向初学者的开源MySQL数据库入门教程",
@@ -15429,16 +15428,16 @@
     "translatedAt": "2026-11-20T01:23:28.253Z"
   },
   "sqlpxc/airhand": {
-    "positioning": "高性能低延迟远程桌面：硬件编解码、QUIC 传输、中继自托管",
-    "summary": "Airhand 是一款开源远程桌面，通过 GPU 硬件编解码（AV1/HEVC/H.264）实现最高 120 fps，基于 QUIC + BBR 传输，网络变慢时跳到最新帧避免卡顿累积。支持 Windows、macOS、Linux、Android、iOS 和浏览器，会话端到端加密，中继服务器可用 Docker Compose 一键自托管，还支持 NAT 直连打洞、隐私模式、锁屏/UAC 控制和虚拟显示器。",
+    "positioning": "自托管低延迟远程桌面，硬件编解码 QUIC 传输",
+    "summary": "Airhand 是一款高性能低延迟远程桌面，屏幕在 GPU 上硬编码（AV1/HEVC/H.264）后经 QUIC 传输，最高 120 fps，网络变慢时直接跳到最新帧，鼠标指针本地渲染不卡顿。需自部署中继服务器，Docker Compose 一条命令完成，会话端到端加密，凭 6 位控制码连接。支持 Windows、macOS、Linux、Android、iOS 及浏览器控制台。",
     "scenarios": [
-      "远程办公与电脑运维管理",
-      "手机或浏览器操控电脑",
-      "锁屏与 UAC 界面远程管理",
-      "隐私模式下处理敏感内容",
-      "电视大屏远程观看画面"
+      "远程办公与服务器运维",
+      "手机或平板远程控制电脑",
+      "隐私模式下无痕远程操作",
+      "多显示器多主机集中管理",
+      "浏览器免安装远程接入"
     ],
-    "quickStart": "git clone https://github.com/sqlpxc/airhand.git\ncd airhand\ndocker compose up -d\ndocker compose logs airhand | grep fingerprint\n\ncd web\nAIRHAND_SERVER=relay.example.com:4433 AIRHAND_SERVER_FP=<fingerprint> docker compose up -d",
+    "quickStart": "git clone https://github.com/sqlpxc/airhand.git\ncd airhand\ndocker compose up -d\ndocker compose logs airhand | grep fingerprint",
     "categories": [
       "自托管服务",
       "效率工具"
@@ -15447,11 +15446,11 @@
       "远程桌面",
       "QUIC",
       "硬件编解码",
-      "端到端加密",
+      "低延迟",
       "自托管",
-      "Rust"
+      "端到端加密"
     ],
-    "translatedAt": "2026-11-24T04:22:38.181Z"
+    "translatedAt": "2026-12-01T09:02:02.459Z"
   },
   "geo-fer/deja": {
     "positioning": "基于历史学习的 zsh 智能行内命令预测补全工具",
