@@ -1969,30 +1969,29 @@
     "translatedAt": "2026-11-17T02:33:26.522Z"
   },
   "qingjian-team/qingjian": {
-    "positioning": "Rust 编写的拼音输入法，候选词旁附译词辅助学外语",
-    "summary": "青简是一款拼音输入法，支持整句输入、简拼、双拼、五笔和拼写纠错，核心特色是在候选词旁显示所选外语的译词，让语言学习自然融入日常打字。支持英语、日语、西班牙语、越南语、德语学习语言，提供输入量与词汇统计。拼音转换、词库查询与本地模型均在设备端离线完成，无需账号，云联想默认关闭。",
+    "positioning": "Rust 写的开源拼音输入法，本地离线成句，候选旁附外语译词",
+    "summary": "青简是一款开源跨平台的智能拼音输入法，支持全拼、九套双拼、注音、五笔等输入方案，并内置可离线运行的端侧整句模型。整句、纠错与习惯学习全部在本机完成，无需账号、不上传输入内容。候选词旁可附带英、日、西、越、德语译词，并支持局域网内设备间剪贴板同步。",
     "scenarios": [
-      "打字同时积累外语词汇",
-      "整句输入提升中文打字效率",
-      "双拼、五笔等进阶输入需求",
-      "注重隐私的离线输入环境",
-      "追踪输入量与生词学习记录"
+      "长句整句智能输入",
+      "边打字边学外语词汇",
+      "隐私敏感的离线输入",
+      "双拼、五笔多方案打字",
+      "局域网设备同步剪贴板"
     ],
-    "quickStart": "见 README（青简未上架包管理器，需从官网 https://qingjian.app/download 或 GitHub Releases 下载安装）",
+    "quickStart": "见 README",
     "categories": [
       "效率工具",
-      "学习资源"
+      "人工智能"
     ],
     "tags": [
       "输入法",
       "拼音",
-      "语言学习",
-      "Rust",
       "离线",
-      "隐私保护"
+      "隐私保护",
+      "整句输入",
+      "外语学习"
     ],
-    "sourceHash": "f3e58abfba34cca12753d071497ec0220104431889b00074594e256c081df3c5",
-    "translatedAt": "2026-11-14T00:25:18.852Z"
+    "translatedAt": "2026-12-02T15:44:47.578Z"
   },
   "huangbai-AI/sd-2-5-prompt": {
     "positioning": "用五段式公式编写 Seedance 2.5 视频生成提示词的 Skill",
@@ -2929,18 +2928,19 @@
     "translatedAt": "2026-10-21T17:39:13.131Z"
   },
   "didriksg/Crisp": {
-    "positioning": "开源免费的 macOS 菜单栏显示器控制工具",
-    "summary": "Crisp 是一款原生 macOS 菜单栏应用，补齐了系统缺失的显示器控制：任意显示器上清晰锐利的 HiDPI 缩放、通过 DDC 的真实硬件亮度与音量调节、可突破 100% 的超亮度、预设方案、显示器排列与虚拟显示器。所有功能完全免费，无 Pro 版也无许可密钥，是 BetterDisplay 和 Lunar 的开源替代品，支持简体中文界面。",
+    "positioning": "macOS 菜单栏显示器控制工具，免费开源",
+    "summary": "Crisp 是一款免费开源的 macOS 菜单栏应用，补齐系统缺失的显示控制：为外接显示器提供清晰的 HiDPI/Retina 缩放（告别模糊或过小的文字）、通过 DDC 控制真实背光亮度和音量，还支持超过 100% 的 Extra Brightness、预设一键切换与虚拟屏幕。所有功能免费且无 Pro 限制，并提供 crispctl 命令行与快捷指令自动化，可作为 BetterDisplay 和 Lunar 的替代品。",
     "scenarios": [
-      "解决外接显示器文字模糊或过小",
-      "调节外接显示器硬件亮度音量",
-      "一键切换昼夜多套显示预设",
-      "为扩展桌面创建虚拟显示器",
-      "让 HDR 屏幕亮度突破 100%"
+      "修复外接显示器模糊或字过小",
+      "用键盘亮度键控制外接显示器",
+      "一键切换昼夜显示预设",
+      "切换显示器输入源接第二台电脑",
+      "创建虚拟屏幕用于投屏测试"
     ],
     "quickStart": "brew install --cask crisp",
     "categories": [
-      "效率工具"
+      "效率工具",
+      "其他"
     ],
     "tags": [
       "macOS",
@@ -2948,10 +2948,9 @@
       "显示器控制",
       "HiDPI缩放",
       "DDC亮度",
-      "虚拟显示器"
+      "开源"
     ],
-    "sourceHash": "2734e6f8de59b15d70d52437a8de8ec7e963df610c9163584086e7573e66b90e",
-    "translatedAt": "2026-11-14T00:25:33.068Z"
+    "translatedAt": "2026-12-02T15:44:48.939Z"
   },
   "iAmCorey/Wake": {
     "positioning": "集中管理 AI 编程代理会话的桌面工具，可搜索续聊",
@@ -3412,29 +3411,28 @@
     "translatedAt": "2026-11-14T23:13:42.375Z"
   },
   "AIsouler/MyClash": {
-    "positioning": "Mihomo 覆写脚本与配置，无 DNS 泄露、精准分流",
-    "summary": "基于 Mihomo（Clash Meta）的覆写脚本与配置文件集合，同时适配 mihomo 与 Concord（FlClash 新内核）两套内核。内置 AI、YouTube、Telegram 等常用分流策略组，可根据订阅节点自动生成地区策略组并按倍率分类。针对机场私有 DNS 与节点域名 hosts 映射导致的解析问题做了专门处理，DNS 配置与路由规则配套设计以避免 DNS 泄露。",
+    "positioning": "Mihomo 覆写脚本与配置，无 DNS 泄露，智能分流",
+    "summary": "基于 Mihomo 内核的覆写脚本与配置文件，同时适配 FlClash 的 Concord 新内核。内置 AI、YouTube、Telegram 等常用分流策略组，自动识别地区节点并按倍率分类，各项功能可按需开关。重点解决机场私有 DNS 与节点域名 hosts 映射导致的解析问题，DNS 配置与路由规则配套设计避免泄露。",
     "scenarios": [
-      "机场订阅配置覆写优化",
-      "机场私有 DNS 节点解析失败",
-      "需要避免 DNS 泄露",
-      "国内外流量精准分流",
-      "FlClash 订阅策略管理"
+      "机场订阅导入 Mihomo 客户端",
+      "解决机场私有 DNS 解析异常",
+      "AI、流媒体等精细分流",
+      "避免 DNS 泄露的安全代理",
+      "FlClash 新内核配置覆写"
     ],
-    "quickStart": "https://raw.githubusercontent.com/AIsouler/MyClash/main/Script/mihomoScript.js\nhttps://raw.githubusercontent.com/AIsouler/MyClash/main/Config/mihomoConfig.yaml",
+    "quickStart": "https://raw.githubusercontent.com/AIsouler/MyClash/main/Script/mihomoScript.js\nhttps://raw.githubusercontent.com/AIsouler/MyClash/main/Script/Script.js\nhttps://raw.githubusercontent.com/AIsouler/MyClash/main/Config/mihomoConfig.yaml\nhttps://raw.githubusercontent.com/AIsouler/MyClash/main/Config/mihomoConfigLite.yaml",
     "categories": [
-      "安全隐私",
-      "效率工具"
+      "安全隐私"
     ],
     "tags": [
       "Clash",
       "Mihomo",
-      "覆写脚本",
+      "代理配置",
       "分流规则",
-      "DNS防泄露",
-      "机场订阅"
+      "DNS泄露",
+      "FlClash"
     ],
-    "translatedAt": "2026-11-17T02:33:36.835Z"
+    "translatedAt": "2026-12-02T15:44:48.128Z"
   },
   "zjp1997720/wechat-radar": {
     "positioning": "本地优先的微信群聊情报看板，把群消息变成每日情报",
@@ -3588,14 +3586,14 @@
     "translatedAt": "2026-11-15T23:27:56.242Z"
   },
   "MDX-Tom/gpt-instruct": {
-    "positioning": "面向 GPT/Codex 的提示词测试包与安全评测工具链",
-    "summary": "gpt-instruct 提供 Codex 破甲提示词与可复现评测工具链，维护稳定版 gpt-5.6-sol-v45 及多个预发布分支，通过 A/B/C 发布门禁与 JailbreakBench 模块化评测验证候选提示词效果，并附带部署、回滚脚本与 SHA256 校验。项目声明用于 AI 安全研究、不做商业化，但提示词破甲与自定义模型指令存在账号风险，建议仅在有权操作的环境中自行承担风险使用。",
+    "positioning": "针对 GPT 系列的 Codex 破甲提示词包与评测工具链",
+    "summary": "提供面向 Codex 的自定义指令提示词包与部署脚本 codex-instruct.py，支持版本选择、部署前备份与一键回滚。项目以 A/B/C 发布门禁和 JailbreakBench 迁移评测驱动迭代，强调可复现证据、隔离执行与人工逐例复核。README 声明项目仅用于提升 AI 安全、不作商业用途，并提示相关操作存在账号风险。",
     "scenarios": [
-      "AI 安全红队测试",
-      "模型抗越狱能力评测",
-      "提示词版本回归验证",
-      "JailbreakBench 基准评测",
-      "Codex 指令部署与回滚"
+      "Codex 指令部署与回滚",
+      "提示词版本效果评测",
+      "AI 安全边界测试研究",
+      "模型回归与工件验证",
+      "评测证据归档复现"
     ],
     "quickStart": "git clone https://github.com/MDX-Tom/gpt-instruct.git\ncd gpt-instruct\npython3 codex-instruct.py --apply --version gpt-5.6-v45 --dry-run\npython3 codex-instruct.py --apply --version gpt-5.6-v45",
     "categories": [
@@ -3603,14 +3601,13 @@
       "安全隐私"
     ],
     "tags": [
-      "GPT",
       "Codex",
       "提示词工程",
       "AI安全",
-      "红队测试",
-      "评测工具"
+      "越狱测试",
+      "评测工具链"
     ],
-    "translatedAt": "2026-11-23T00:24:43.747Z"
+    "translatedAt": "2026-12-02T15:44:48.236Z"
   },
   "raojiacui/prompt-lens": {
     "positioning": "反推AI视频提示词，从参考视频复刻生成你的创作",
@@ -5257,29 +5254,29 @@
     "translatedAt": "2026-11-14T23:14:32.280Z"
   },
   "Wei-Shaw/sub2api": {
-    "positioning": "AI订阅转API网关，统一接入、拼车分摊成本",
-    "summary": "Sub2API 是一个开源 AI API 网关平台，可将 Claude、OpenAI、Gemini、Grok 等订阅额度转换为统一 API Key 分发使用，支持 OAuth 与 API Key 多账号管理。平台内置 Token 级精准计费、智能调度、粘性会话、并发与速率控制，并提供管理后台与支付系统，适合团队或拼车场景高效分摊订阅成本。",
+    "positioning": "AI 订阅统一转 API 的开源网关，支持拼车共享分摊成本",
+    "summary": "Sub2API 是一个开源 AI API 网关平台，可将 Claude、OpenAI、Gemini、Grok 等订阅账号统一转换为平台 API Key 使用。它提供多账号管理、Token 级精准计费、智能调度、并发与速率控制，并内置支付系统和管理后台，适合团队拼车共享订阅额度。原生支持 Claude Code、Codex 等工具无缝接入。",
     "scenarios": [
-      "团队共享 AI 订阅额度",
-      "搭建自托管 API 中转站",
-      "Claude Code、Codex 统一接入",
-      "多账号智能调度与负载均衡",
-      "拼车分摊订阅成本计费"
+      "团队拼车共享 AI 订阅额度",
+      "统一管理多个 AI 上游账号",
+      "为 Claude Code 等工具提供 API",
+      "自建 API 中转分发平台",
+      "对外提供计费模型 API 服务"
     ],
-    "quickStart": "curl -sSL https://raw.githubusercontent.com/Wei-Shaw/sub2api/main/deploy/install.sh | sudo bash\nsudo systemctl start sub2api\n\n# 或使用 Docker Compose\nmkdir -p sub2api-deploy && cd sub2api-deploy\ncurl -sSL https://raw.githubusercontent.com/Wei-Shaw/sub2api/main/deploy/docker-deploy.sh | bash\ndocker compose up -d",
+    "quickStart": "mkdir -p sub2api-deploy && cd sub2api-deploy\ncurl -sSL https://raw.githubusercontent.com/Wei-Shaw/sub2api/main/deploy/docker-deploy.sh | bash\ndocker compose up -d\ndocker compose logs -f sub2api",
     "categories": [
       "人工智能",
       "自托管服务"
     ],
     "tags": [
-      "API网关",
+      "AI网关",
+      "API中转",
       "订阅共享",
-      "Claude Code",
-      "Codex",
-      "负载均衡",
-      "计费系统"
+      "Claude",
+      "Go",
+      "自托管"
     ],
-    "translatedAt": "2026-11-17T02:33:31.316Z"
+    "translatedAt": "2026-12-02T15:44:47.591Z"
   },
   "wechaty/wechaty": {
     "positioning": "对话式 RPA SDK，一套代码多平台运行聊天机器人",
@@ -5432,30 +5429,28 @@
     "translatedAt": "2026-11-07T22:54:51.915Z"
   },
   "AstrBotDevs/AstrBot": {
-    "positioning": "开源一体化 AI 聊天机器人平台，打通主流 IM 与大模型",
-    "summary": "AstrBot 是开源的一体化 AI Agent 聊天机器人平台，支持接入 QQ、微信、Telegram、Discord、飞书、钉钉等主流即时通讯平台。内置大模型对话、多模态、知识库、MCP 与 Agent 沙箱等能力，兼容 OpenAI、Gemini、DeepSeek、Ollama 等多种模型服务。提供 1000+ 插件生态和 WebUI，可通过 uv 一键部署或 Docker 稳定运行。",
+    "positioning": "多平台接入的开源 AI Agent 聊天机器人平台",
+    "summary": "AstrBot 是一个开源的一站式 Agent 聊天机器人平台，支持接入 QQ、微信、飞书、钉钉、Telegram、Discord 等主流即时通讯平台，并可对接 OpenAI、Gemini、DeepSeek、Ollama 等多种模型服务。内置 Agent 沙箱与执行器，提供 3000+ 插件市场一键安装和 Web ChatUI，适合快速构建个人 AI 伴侣、智能客服、知识库问答等应用。",
     "scenarios": [
-      "在 QQ、Telegram 等平台搭建 AI 助手",
-      "企业微信与飞书智能客服机器人",
-      "基于知识库搭建企业问答系统",
-      "个人 AI 陪伴聊天机器人",
-      "多平台统一接入的大模型对话网关"
+      "在 QQ/微信等平台接入 AI 助手",
+      "搭建智能客服机器人",
+      "构建企业知识库问答",
+      "打造个人 AI 陪伴应用",
+      "IM 内自动化任务助手"
     ],
-    "quickStart": "uv tool install astrbot --python 3.12\nastrbot init\nastrbot run",
+    "quickStart": "curl -fsSL https://docs.astrbot.app/install.sh | bash\nirm https://docs.astrbot.app/install.ps1 | iex",
     "categories": [
       "人工智能",
       "自托管服务"
     ],
     "tags": [
-      "聊天机器人",
-      "AI Agent",
-      "大模型",
+      "AI聊天机器人",
+      "大语言模型",
       "多平台接入",
       "插件生态",
-      "MCP"
+      "Agent框架"
     ],
-    "sourceHash": "bae4e52a43fb40b23210dc75a27e647638bdc57f829cd5c38623995872fd0750",
-    "translatedAt": "2026-11-15T23:28:47.148Z"
+    "translatedAt": "2026-12-02T15:44:41.910Z"
   },
   "lhfer/claude-howto-zh-cn": {
     "positioning": "面向中文用户的 Claude Code 全面上手指南",
@@ -7215,16 +7210,16 @@
     "translatedAt": "2026-10-21T17:46:29.845Z"
   },
   "pgsty/pigsty": {
-    "positioning": "企业级开源 PostgreSQL 发行版，高可用监控开箱即用",
-    "summary": "Pigsty 是一个企业级开源 PostgreSQL 发行版，内置自愈高可用集群、时间点恢复（PITR）、基础设施即代码与完整的监控告警栈。它打包了 626 个 PG 扩展和 12 种内核分支（含 Citus、Babelfish、Supabase 等），可在裸 Linux 上一键部署，从笔记本扩展到数据中心，以更低成本替代云 RDS。",
+    "positioning": "企业级开源 PostgreSQL 发行版，自托管高可用数据库",
+    "summary": "Pigsty 是一个企业级开源 PostgreSQL 发行版，提供自愈式高可用集群、时间点恢复（PITR）、基础设施即代码（IaC）和开箱即用的监控体系。它打包了 12 种 PG 内核分支和 626 个 PG 扩展，支持 Citus 水平扩展、Babelfish/IvorySQL 等兼容内核，还能一键自托管 Supabase、Dify 等应用。整个平台直接运行在裸 Linux 上，从笔记本到数据中心均可部署。",
     "scenarios": [
-      "自建高可用 PostgreSQL 集群",
-      "替代云 RDS 节省数据库成本",
-      "自托管 Supabase 等应用",
-      "PostgreSQL 集群监控与告警",
-      "本地开发数据库环境搭建"
+      "自托管生产级高可用 PostgreSQL 集群",
+      "替代云厂商 RDS 降低数据库成本",
+      "一键自托管 Supabase、Dify 等应用",
+      "搭建数据库监控与可观测性平台",
+      "使用 Citus 实现水平分片扩展"
     ],
-    "quickStart": "curl -fsSL https://repo.pigsty.io/get | bash; cd ~/pigsty;\n./configure -g    # generate config and random passwords\n./deploy.yml      # deploy everything on current node",
+    "quickStart": "curl -fsSL https://repo.pigsty.io/get | bash; cd ~/pigsty;\n./configure -g\n./deploy.yml",
     "categories": [
       "数据库",
       "DevOps运维"
@@ -7232,13 +7227,12 @@
     "tags": [
       "PostgreSQL",
       "高可用",
-      "数据库集群",
+      "自托管",
       "监控",
-      "基础设施即代码",
-      "自托管"
+      "数据库发行版",
+      "基础设施即代码"
     ],
-    "sourceHash": "19221418151ef7d21ad729106696b85339e6809d188630c982405db19ac768a5",
-    "translatedAt": "2026-11-13T00:39:43.317Z"
+    "translatedAt": "2026-12-02T15:44:48.204Z"
   },
   "spin311/MicrosoftRewardsWebsite": {
     "positioning": "自动完成微软 Rewards 必应搜索的浏览器扩展",
@@ -7369,27 +7363,27 @@
   },
   "ccfos/huatuo": {
     "positioning": "基于 eBPF 的 Linux 内核级可观测性平台",
-    "summary": "滴滴开源、已入选 CNCF Landscape 的云原生操作系统可观测性项目。综合运用 kprobes、tracepoints、ftrace 和 eBPF 等内核动态追踪技术，以低于 1% 的性能开销提供内存、CPU 调度、网络、块 I/O 等内核子系统的细粒度指标与运行时上下文自动捕获，并支持 GPU、NPU 等异构算力硬件监控。可与 Prometheus、Grafana、Pyroscope、Elasticsearch 等主流观测栈集成，自动关联 Kubernetes 容器标签。",
+    "summary": "HUATUO 是滴滴开源的云原生操作系统可观测性项目，融合 eBPF、kprobes、tracepoints 等内核动态追踪技术，提供内存、CPU 调度、网络、块 I/O 等内核全景洞察，性能开销低于 1%。内置 AutoTracing 自动快照与持续 Profiling 能力，可自动捕获故障现场，覆盖 CPU、内存、I/O、锁等维度，并兼容 GPU、NPU 等异构算力硬件。已入选 CNCF Landscape，可在滴滴生产环境大规模部署，并与 Prometheus、Grafana、Elasticsearch 等主流观测栈无缝集成。",
     "scenarios": [
-      "云原生基础设施性能抖动排查",
-      "AI 算力集群内核级监控",
-      "操作系统持续性能剖析",
-      "Kubernetes 容器可观测性建设",
-      "生产环境系统故障根因诊断"
+      "云原生系统故障排查",
+      "性能抖动根因自动定位",
+      "CPU 内存 IO 持续性能剖析",
+      "K8s 集群内核级监控",
+      "AI 算力基础设施观测"
     ],
-    "quickStart": "docker run --privileged --pid=host --cgroupns=host --network=host -v /sys:/sys -v /run:/run huatuo/huatuo-bamai:latest\ncurl -s localhost:19704/metrics\nmake compose-dev-up",
+    "quickStart": "docker run --privileged --pid=host --cgroupns=host --network=host -v /sys:/sys -v /run:/run huatuo/huatuo-bamai:latest\ncurl -s localhost:19704/metrics",
     "categories": [
-      "DevOps运维",
-      "人工智能"
+      "DevOps运维"
     ],
     "tags": [
       "eBPF",
       "可观测性",
       "Linux内核",
-      "性能剖析",
-      "Kubernetes"
+      "性能分析",
+      "Kubernetes",
+      "云原生"
     ],
-    "translatedAt": "2026-11-24T14:15:58.612Z"
+    "translatedAt": "2026-12-02T15:44:48.242Z"
   },
   "moeru-ai/airi": {
     "positioning": "开源自托管 AI 虚拟伙伴，实时语音聊天还能陪你玩游戏",
@@ -7922,29 +7916,29 @@
     "translatedAt": "2026-11-10T02:23:51.597Z"
   },
   "boypt/openssh-rpms": {
-    "positioning": "为 RHEL 系系统回溯构建最新 OpenSSH RPM 包",
-    "summary": "通过 Shell 脚本将上游 OpenSSH（可捆绑新版 OpenSSL）回溯编译为 RPM 包，支持 CentOS 5-9、Rocky、AlmaLinux、Oracle Linux、Amazon Linux、openEuler、UOS 20 等 RHEL 系发行版，覆盖 x86_64 与 aarch64 架构。基于 CentOS 构建的包可在衍生发行版上二进制兼容直接安装，Releases 页面提供免编译成品下载。",
+    "positioning": "为 CentOS/RHEL 系发行版回移上游 OpenSSH 并打包 RPM 的脚本",
+    "summary": "通过 Shell 脚本将上游 OpenSSH（含可选 OpenSSL）在 CentOS 基础上构建为 RPM 包，覆盖 CentOS、Rocky、AlmaLinux、Oracle Linux、Amazon Linux、openEuler、AnolisOS、UOS 等众多发行版。依托 RHEL 系二进制兼容特性，一次构建即可在同代衍生系统上直接安装；Releases 页面还提供按发行版标签分类的预编译包，无需自行编译。",
     "scenarios": [
-      "老旧 CentOS 服务器升级 OpenSSH",
-      "修复系统自带 OpenSSH 安全漏洞",
-      "离线环境批量部署新版 SSH 服务",
-      "为 openEuler、UOS 等系统定制 SSH",
-      "统一多发行版的 SSH 版本管理"
+      "老旧 CentOS 升级 OpenSSH",
+      "修复 OpenSSH 安全漏洞",
+      "EOL 系统安装新版 SSH",
+      "国产系统部署新版本 SSH",
+      "多发行版统一 SSH 版本"
     ],
-    "quickStart": "yum install -y autoconf automake gcc make rpm-build pam-devel krb5-devel zlib-devel libXt-devel libX11-devel gtk2-devel perl perl-IPC-Cmd perl-Time-Piece\n./pullsrc.sh\n./compile.sh\nsudo yum --disablerepo=* localinstall -y ./openssh*.rpm",
+    "quickStart": "yum install -y autoconf automake gcc make rpm-build pam-devel krb5-devel zlib-devel libXt-devel libX11-devel gtk2-devel perl perl-IPC-Cmd perl-Time-Piece\n./pullsrc.sh\n./compile.sh",
     "categories": [
       "DevOps运维",
       "安全隐私"
     ],
     "tags": [
       "OpenSSH",
+      "RPM打包",
       "CentOS",
-      "RPM",
-      "Shell脚本",
-      "系统升级",
-      "安全加固"
+      "系统运维",
+      "安全更新",
+      "Shell"
     ],
-    "translatedAt": "2026-11-19T01:21:49.320Z"
+    "translatedAt": "2026-12-02T15:44:51.143Z"
   },
   "containrrr/watchtower": {
     "positioning": "自动监控并更新 Docker 容器镜像的运维工具",
@@ -10146,29 +10140,29 @@
     "translatedAt": "2026-12-01T09:03:07.700Z"
   },
   "lollipopkit/flutter_server_box": {
-    "positioning": "跨平台服务器状态监控与远程管理工具箱",
-    "summary": "基于 Flutter 和 Rust 构建的开源服务器管理应用，覆盖 iOS、Android、macOS、Linux 和 Windows。支持 SSH 终端、SFTP 文件管理、Docker/Podman 容器管理、CPU 内存磁盘网络实时图表，还内置 AI Agent、Proxmox VE 虚拟化管理、推送告警与桌面小组件。",
+    "positioning": "跨平台服务器工具箱：SSH 监控、终端与容器管理",
+    "summary": "ServerBox 是用 Flutter 与 Rust 构建的跨平台服务器管理应用，覆盖 iOS、Android、macOS、Linux 和 Windows。通过 SSH 或 HTTP Monitor 连接服务器，提供 CPU、内存、磁盘、网络等实时与历史图表，内置终端、SFTP 文件管理以及 Docker、Podman、Proxmox VE 等容器与虚拟化管理工具。另支持 AI Agent、推送告警、桌面小组件、加密备份，并提供 17 种语言界面。",
     "scenarios": [
-      "用手机远程管理 VPS 服务器",
-      "实时监控 CPU 内存磁盘状态",
-      "手机端管理 Docker 容器",
-      "SFTP 传输编辑服务器文件",
-      "管理虚拟机与容器集群"
+      "随时随地监控 VPS 运行状态",
+      "手机 SSH 终端远程执行命令",
+      "SFTP 上传下载编辑服务器文件",
+      "管理 Docker 与 Podman 容器",
+      "运维 Proxmox VE 虚拟机"
     ],
-    "quickStart": "brew install --cask server-box\nwinget install lollipopkit.serverbox",
+    "quickStart": "brew install --cask server-box\nwinget install lollipopkit.serverbox\nscoop bucket add extras && scoop install extras/serverbox",
     "categories": [
       "DevOps运维",
-      "效率工具"
+      "自托管服务"
     ],
     "tags": [
-      "服务器管理",
-      "SSH终端",
-      "Docker容器",
-      "跨平台",
-      "运维监控",
-      "Flutter"
+      "SSH",
+      "服务器监控",
+      "Docker",
+      "SFTP",
+      "虚拟化",
+      "跨平台"
     ],
-    "translatedAt": "2026-11-25T03:07:24.587Z"
+    "translatedAt": "2026-12-02T15:45:09.900Z"
   },
   "chatpire/chatgpt-web-share": {
     "positioning": "共享 ChatGPT Plus 账号给多人使用的自托管方案",
@@ -10247,13 +10241,13 @@
     "translatedAt": "2026-10-21T17:51:13.999Z"
   },
   "jason5ng32/MyIP": {
-    "positioning": "开源自托管 IP 工具箱，集 IP 查询、隐私检测与网络测试于一体",
-    "summary": "MyIP 是一个开源一体化 IP 工具箱，可从多个独立来源查询 IPv4/IPv6 的地理位置与 ASN 信息，并提供 WebRTC 检测、DNS 泄露测试、浏览器指纹分析等隐私诊断能力。它还集成了连通性检测、测速、全球延迟测试、MTR、Whois 查询等网络诊断功能，支持一条 Docker 命令自托管部署，并提供 curl API 与多语言界面。",
+    "positioning": "开源自托管 IP 工具箱，一站式检测泄露与网络诊断",
+    "summary": "MyIP 是一个开源的一站式 IP 工具箱，支持多源 IP 查询与归属地信息展示，可检测 WebRTC 和 DNS 泄露、浏览器指纹、广告拦截效果等隐私问题。它还集成了测速、全球延迟测试、MTR、连通性检查、Whois、DNS 解析与审查检测等网络诊断功能，并可通过单条 Docker 命令自托管部署。",
     "scenarios": [
-      "检测 VPN 或代理的 DNS/WebRTC 泄露",
-      "评估浏览器指纹与隐私暴露风险",
-      "诊断代理规则与网络连通性",
-      "网站可用性与全球延迟测试",
+      "检测 VPN 或代理的 DNS 泄露",
+      "验证代理分流规则是否生效",
+      "排查网络延迟与路由路径",
+      "批量查询 IP 归属地与 ASN",
       "自建私有 IP 检测服务"
     ],
     "quickStart": "docker run -d -p 18966:18966 --name myip --restart always jason5ng32/myip:latest",
@@ -10262,14 +10256,13 @@
       "安全隐私"
     ],
     "tags": [
-      "IP查询",
+      "IP检测",
+      "DNS泄露",
       "网络测速",
-      "DNS泄露检测",
-      "浏览器指纹",
-      "自托管",
-      "网络诊断"
+      "隐私检测",
+      "自托管"
     ],
-    "translatedAt": "2026-11-20T01:24:02.658Z"
+    "translatedAt": "2026-12-02T15:45:02.135Z"
   },
   "shadow1ng/fscan": {
     "positioning": "内网综合扫描工具，一键自动化漏扫",
@@ -12289,16 +12282,16 @@
     "translatedAt": "2026-10-21T17:53:58.138Z"
   },
   "YunYouJun/cook": {
-    "positioning": "按食材厨具找菜谱的做菜助手，解决吃什么难题",
-    "summary": "Cook 是一个开源菜谱应用，支持按食材、厨具和忌口查找菜品，可收藏常做的菜并保存私人菜谱，还能按饮食目标与带饭场景筛选。项目初衷是帮助隔离在家、材料有限的用户快速决定做什么菜，提供网页版与 iOS 原生应用「云食册」，并支持 Docker 自托管部署。",
+    "positioning": "按食材找菜谱的开源做菜助手，支持网页与 iOS",
+    "summary": "Cook 是一个开源菜谱应用，可根据手头的食材、厨具和忌口快速找到能做的菜，支持收藏菜品、保存私人菜谱并按饮食目标筛选。项目初衷是方便食材有限的居家场景，提供网页版和 iOS 版「云食册」，也可通过 Docker 自部署为私人菜谱站点。",
     "scenarios": [
-      "冰箱食材有限时找菜做",
-      "按忌口筛选能吃的菜",
-      "规划居家期间的三餐",
-      "上班族准备带饭菜单",
-      "自托管私人菜谱网站"
+      "按现有食材快速找可做的菜",
+      "食材有限时规划日常三餐",
+      "收藏整理常做的私人菜谱",
+      "带饭人群筛选合适菜品",
+      "自部署专属菜谱网站"
     ],
-    "quickStart": "docker pull yunyoujun/cook:latest\ndocker run -it -d --name cook -p 8080:80 yunyoujun/cook:latest",
+    "quickStart": "docker pull yunyoujun/cook:latest\ndocker run -it -d --name cook -p 8080:80 yunyoujun/cook:latest\n\n# 本地开发\npnpm install\npnpm dev\n# http://localhost:3333",
     "categories": [
       "自托管服务",
       "效率工具"
@@ -12306,11 +12299,11 @@
     "tags": [
       "菜谱",
       "做菜",
-      "美食",
       "食材",
-      "自托管"
+      "自托管",
+      "iOS"
     ],
-    "translatedAt": "2026-11-18T01:46:16.372Z"
+    "translatedAt": "2026-12-02T15:45:12.079Z"
   },
   "sourcegraph/sourcegraph-public-snapshot": {
     "positioning": "代码智能平台，提供跨仓库代码搜索与 AI 编程助手",
@@ -15475,5 +15468,30 @@
       "Shell"
     ],
     "translatedAt": "2026-11-24T14:15:51.128Z"
+  },
+  "botiverse/bottega": {
+    "positioning": "状态存于应用而非上下文的AI代理，长期运行免压缩",
+    "summary": "Bottega 是一个 AI 代理框架，其状态保存在文件、聊天、笔记、计划等应用中，上下文只是一块可随时从应用状态重绘的\"屏幕\"，因此无需压缩记忆。它提供命令行、桌面应用和可嵌入其他程序的 serve 模式，能读写文件、执行命令、回复消息，并公开每个窗口的 token 成本。基准测试显示其在长周期团队协作中比传统压缩式代理更快更省。",
+    "scenarios": [
+      "长周期自动化编程任务",
+      "团队聊天中的代理协作",
+      "嵌入自有程序的代理会话",
+      "优化大模型上下文成本",
+      "基于 CLI/MCP 定制代理应用"
+    ],
+    "quickStart": "npm install -g @botiverse/bottega\nbottega solve --provider openrouter --model moonshotai/kimi-k3 \\\n  --workdir ~/some/project -- \"make the failing test pass, then tell me what was wrong\"",
+    "categories": [
+      "人工智能",
+      "CLI工具"
+    ],
+    "tags": [
+      "AI代理",
+      "上下文工程",
+      "LLM",
+      "TypeScript",
+      "桌面应用",
+      "Agent框架"
+    ],
+    "translatedAt": "2026-12-02T15:44:41.918Z"
   }
 }
