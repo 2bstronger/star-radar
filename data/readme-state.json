@@ -486,7 +486,8 @@
     "drduh/macOS-Security-and-Privacy-Guide": {
       "active": true,
       "starredAt": "2026-07-16T01:57:53Z",
-      "fingerprint": "blob:b282dedce1f0d1635f2c811951ec95080bc35a6a"
+      "fingerprint": "blob:36963362d8962394228b0e5a0edc1e3af488c120",
+      "lastAttemptAt": "2026-12-03T20:16:11.630Z"
     },
     "manaflow-ai/cmux": {
       "active": true,
@@ -739,8 +740,8 @@
     "Fokkyp/SoftwareCopyright-Skill": {
       "active": true,
       "starredAt": "2026-05-12T03:11:41Z",
-      "newPending": false,
-      "fingerprint": "blob:12f44d39f45f6abc9e76fbc6580f7630f20dfbfc"
+      "fingerprint": "blob:d54ccc1a672adbdb4d225da3ea592fee6180f22b",
+      "lastAttemptAt": "2026-12-03T20:16:13.928Z"
     },
     "handsomestWei/patent-disclosure-skill": {
       "active": true,
@@ -811,8 +812,8 @@
     "VoltAgent/awesome-design-md": {
       "active": true,
       "starredAt": "2026-04-21T07:33:44Z",
-      "newPending": false,
-      "fingerprint": "blob:dbaa687886f117cc665a08502ead71099af783ae"
+      "fingerprint": "blob:46205588e9a0d5d5099e963fb9002878b26d4cf3",
+      "lastAttemptAt": "2026-12-03T20:16:14.658Z"
     },
     "XTLS/BBS": {
       "active": true,
@@ -953,8 +954,8 @@
     "lintsinghua/DeepAudit": {
       "active": true,
       "starredAt": "2026-03-20T03:00:01Z",
-      "fingerprint": "blob:31f6e77d1e953423bc9fb59cd931531f1fc0fdb6",
-      "lastAttemptAt": "2026-11-26T02:20:37.876Z"
+      "fingerprint": "blob:c9d85a40b5a6e73fdd8d7412e0b5160f7146a8a4",
+      "lastAttemptAt": "2026-12-03T20:16:16.093Z"
     },
     "AlexsJones/llmfit": {
       "active": true,
@@ -1011,8 +1012,8 @@
     "github/gh-aw": {
       "active": true,
       "starredAt": "2026-02-19T16:19:19Z",
-      "fingerprint": "blob:df214d5fa2dccaf196a244585167c9c21298d030",
-      "lastAttemptAt": "2026-11-26T02:20:38.193Z"
+      "fingerprint": "blob:533a6c60dd5dcf02d195497b3eadcf08f3b97cad",
+      "lastAttemptAt": "2026-12-03T20:16:16.838Z"
     },
     "google/langextract": {
       "active": true,
@@ -1040,8 +1041,8 @@
     "linshenkx/prompt-optimizer": {
       "active": true,
       "starredAt": "2026-02-13T07:53:55Z",
-      "fingerprint": "blob:a8f1b677464221dea997579d50b8c19b415b248a",
-      "lastAttemptAt": "2026-11-26T02:20:38.317Z"
+      "fingerprint": "blob:74aa2ce13cf54ce06dc05d766c4ff368e09b233b",
+      "lastAttemptAt": "2026-12-03T20:16:17.477Z"
     },
     "SwanHubX/SwanLab": {
       "active": true,
@@ -1051,8 +1052,8 @@
     "rustfs/rustfs": {
       "active": true,
       "starredAt": "2026-02-13T07:45:03Z",
-      "newPending": false,
-      "fingerprint": "blob:bb8a552a26bc5ead19d53f68b8c01c4968c116c9"
+      "fingerprint": "blob:8ce204e37eb585c5cb7b2672f3f85947476a6224",
+      "lastAttemptAt": "2026-12-03T20:16:17.731Z"
     },
     "hanshuaikang/NBping": {
       "active": true,
@@ -1362,8 +1363,8 @@
     "spin311/MicrosoftRewardsWebsite": {
       "active": true,
       "starredAt": "2025-08-02T22:51:33Z",
-      "newPending": false,
-      "fingerprint": "blob:857328f675ab7924e5e8e2a875a03c821c20d273"
+      "fingerprint": "blob:9f12dcd5aa4f54198b824a7f36f59d676051d056",
+      "lastAttemptAt": "2026-12-03T20:16:27.754Z"
     },
     "SwaggyMacro/LottieViewConvert": {
       "active": true,
@@ -1403,7 +1404,8 @@
     "pipecat-ai/pipecat": {
       "active": true,
       "starredAt": "2025-06-09T08:56:16Z",
-      "fingerprint": "blob:b147c7e209ef204efc4a82f7e92a9c1908350d99"
+      "fingerprint": "blob:4245ee6de56ffaec9f2d5d09be02e5d45586e24f",
+      "lastAttemptAt": "2026-12-03T20:16:27.968Z"
     },
     "JefferyHcool/BiliNote": {
       "active": true,
@@ -1523,7 +1525,8 @@
     "JOYCEQL/magic-resume": {
       "active": true,
       "starredAt": "2025-03-12T01:25:33Z",
-      "fingerprint": "blob:3239a34c3c10c8857fa3843c920408e440f0a5e4"
+      "fingerprint": "blob:b09a06d88d1bb5e0838693d61230de6fdc86b3ee",
+      "lastAttemptAt": "2026-12-03T20:16:29.214Z"
     },
     "WEIFENG2333/VideoCaptioner": {
       "active": true,
@@ -2791,8 +2794,8 @@
     "yihong0618/bilingual_book_maker": {
       "active": true,
       "starredAt": "2023-03-10T10:29:54Z",
-      "newPending": false,
-      "fingerprint": "blob:019b70c63a1bcdefb02a07653877b92c353acbcf"
+      "fingerprint": "blob:7c1403fb663cf36c14b9b67b574b9845be38e0bd",
+      "lastAttemptAt": "2026-12-03T20:16:39.622Z"
     },
     "chenfei-wu/TaskMatrix": {
       "active": true,
@@ -3652,6 +3655,18 @@
       "starredAt": "2026-12-01T12:22:16Z",
       "lastAttemptAt": "2026-12-02T15:44:11.600Z",
       "fingerprint": "blob:c83b0e9b38cd308ec86f7a43102bf366603ea4a7"
+    },
+    "Mintplex-Labs/anything-llm": {
+      "active": true,
+      "starredAt": "2026-12-03T06:52:35Z",
+      "lastAttemptAt": "2026-12-03T20:16:07.633Z",
+      "fingerprint": "blob:381da2fd7a9894c6e64e6f961ebd38a5636958a3"
+    },
+    "D1ngtalk/iap2loc": {
+      "active": true,
+      "starredAt": "2026-12-03T02:44:33Z",
+      "lastAttemptAt": "2026-12-03T20:16:07.626Z",
+      "fingerprint": "blob:024c88d2e9ea4089f99ae9378b52d517f5bc29fb"
     }
   }
 }

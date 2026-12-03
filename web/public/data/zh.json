@@ -3511,14 +3511,14 @@
     "translatedAt": "2026-11-14T23:13:33.582Z"
   },
   "drduh/macOS-Security-and-Privacy-Guide": {
-    "positioning": "macOS 安全与隐私加固的社区实践指南",
-    "summary": "这是一个持续维护的 macOS 安全与隐私加固指南，从威胁建模入手，覆盖磁盘加密、防火墙、DNS、浏览器、VPN、备份到监控审计等完整环节。内容以可复制的命令和配置为主，兼顾新手与资深用户，适合作为个人或组织的 Mac 安全基线参考。",
+    "positioning": "社区维护的 macOS 安全与隐私强化实用指南",
+    "summary": "一份详尽的 macOS 安全与隐私加固手册，涵盖威胁建模、FileVault 加密、防火墙、DNS、浏览器隐私、VPN、SSH、系统监控与备份等主题。内容以 Apple silicon 为主要平台，提供大量可直接执行的命令和配置示例，兼顾新手与有经验的用户。",
     "scenarios": [
-      "新 Mac 初始安全配置",
-      "个人设备隐私加固自查",
-      "组织 Mac 安全基线参考",
-      "安全意识学习与实践",
-      "网络与 DNS 隐私防护"
+      "新 Mac 开箱安全配置",
+      "个人隐私保护加固",
+      "企业终端安全基线参考",
+      "信息安全与隐私学习",
+      "系统管理员检查清单"
     ],
     "quickStart": "见 README",
     "categories": [
@@ -3529,10 +3529,10 @@
       "macOS",
       "安全加固",
       "隐私保护",
-      "安全指南",
-      "威胁建模"
+      "信息安全",
+      "检查清单"
     ],
-    "translatedAt": "2026-11-21T00:54:43.374Z"
+    "translatedAt": "2026-12-03T20:16:25.320Z"
   },
   "wavetermdev/waveterm": {
     "positioning": "开源 AI 集成跨平台终端，支持持久 SSH 与远程文件预览",
@@ -4678,28 +4678,27 @@
     "translatedAt": "2026-11-11T00:11:10.868Z"
   },
   "Fokkyp/SoftwareCopyright-Skill": {
-    "positioning": "免费开源的软著申请材料生成器，自动产出全套申请文档",
-    "summary": "这是一个面向 coding agent 的 Skill，通过阅读本地真实项目源码，自动生成软件著作权申请全套材料，包括申请表信息、操作手册和前 30 页/后 30 页代码材料 DOCX。代码材料只从已有项目抽取、禁止 AI 编造源码，生成过程在关键节点让开发者确认，材料全部留在本地。完全开源免费，替代付费软著代办服务。",
+    "positioning": "阅读本地项目自动生成软著申请材料的开源 Skill",
+    "summary": "这是一个面向支持本地 Skill 机制的 coding agent 的技能包，通过阅读真实项目源码，自动生成软件著作权申请全套材料，包括申请表信息、操作手册 DOCX 和前 30 页/后 30 页代码材料。代码材料只从真实源码抽取、禁止 AI 编造，关键节点均由开发者确认，全部资料在本地生成。项目完全开源免费，可替代付费软著代办服务。",
     "scenarios": [
-      "为自研软件申请软著登记",
-      "替代付费软著代办服务",
-      "从真实源码抽取鉴别材料",
-      "生成操作手册与申请表信息",
-      "官网填报前对照整理字段"
+      "开发者自行申请软件著作权",
+      "替代付费软著材料代办服务",
+      "整理操作手册与代码鉴别材料",
+      "保持申请表与代码材料信息一致",
+      "在本地可控环境生成申请文档"
     ],
-    "quickStart": "git clone https://github.com/Fokkyp/SoftwareCopyright-Skill.git\ncd SoftwareCopyright-Skill\nAGENT_SKILLS_DIR=\"<你的 coding agent 软件要求的 skill 目录>\"\nmkdir -p \"$AGENT_SKILLS_DIR\"\ncp -R software-copyright-materials \"$AGENT_SKILLS_DIR/\"\ncurl -fsSL https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/main/install.sh | bash",
+    "quickStart": "git clone https://github.com/Fokkyp/SoftwareCopyright-Skill.git\ncd SoftwareCopyright-Skill\nAGENT_SKILLS_DIR=\"<你的 coding agent 软件要求的 skill 目录>\"\nmkdir -p \"$AGENT_SKILLS_DIR\"\ncp -R software-copyright-materials \"$AGENT_SKILLS_DIR/\"\ncurl -fsSL https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/main/install.sh | bash\nofficecli --version",
     "categories": [
       "效率工具"
     ],
     "tags": [
-      "软著申请",
+      "软件著作权",
       "文档生成",
-      "Coding Agent",
-      "DOCX",
-      "免费开源"
+      "代码助手",
+      "开源免费",
+      "Python"
     ],
-    "sourceHash": "b67343518bafe5366f556da1e3b18809db6bbb7c0237569883f010e041178744",
-    "translatedAt": "2026-10-23T22:29:10.180Z"
+    "translatedAt": "2026-12-03T20:16:28.965Z"
   },
   "tinyhumansai/openhuman": {
     "positioning": "开源 AI 代理框架，$10 服务器可跑 500 个代理",
@@ -5079,29 +5078,28 @@
     "translatedAt": "2026-11-14T00:26:22.130Z"
   },
   "VoltAgent/awesome-design-md": {
-    "positioning": "精选 DESIGN.md 设计系统文档集，让 AI 智能体生成风格一致的 UI",
-    "summary": "收录 84 份从知名网站（如 Stripe、Apple、Tesla、Linear 等）提取的 DESIGN.md 设计系统文档，遵循 Google Stitch 提出的 DESIGN.md 格式，涵盖配色令牌、字体规范、组件样式、布局原则等九大板块。将文件放入项目根目录，AI 编程智能体即可生成与目标品牌视觉语言一致的界面，无需 Figma 导出或特殊工具。",
+    "positioning": "收录 134 份知名品牌设计系统文档，让 AI 生成风格一致的 UI",
+    "summary": "该项目从真实网站提取并分析 DESIGN.md 设计系统文档，覆盖 AI 平台、开发者工具、金融、电商、汽车等多个领域。每个文件包含色彩、字体、组件、布局、阴影及设计禁忌等规范，并附可直接使用的代理提示词。将文档放入项目根目录后，AI 编码代理即可生成与目标设计语言一致的界面。",
     "scenarios": [
-      "用 AI 智能体快速生成落地页",
-      "保持 AI 生成 UI 风格一致",
-      "学习知名品牌设计系统规范",
-      "复刻特定品牌视觉风格",
-      "为 Vibe Coding 提供设计参考"
+      "AI 编码时保持视觉风格一致",
+      "快速搭建品牌风格落地页",
+      "学习知名产品设计规范",
+      "为原型生成指定风格 UI",
+      "提取设计令牌与组件样式"
     ],
     "quickStart": "见 README",
     "categories": [
       "设计资源",
-      "学习资源"
+      "人工智能"
     ],
     "tags": [
       "设计系统",
+      "AI 编程",
       "设计令牌",
-      "AI 智能体",
-      "UI 生成",
-      "Vibe Coding"
+      "界面生成",
+      "灵感素材"
     ],
-    "sourceHash": "d85151f2761b421e54ecdb188984366374ff97e2e9f370b9576b313d9beedada",
-    "translatedAt": "2026-10-28T23:25:06.865Z"
+    "translatedAt": "2026-12-03T20:16:26.693Z"
   },
   "OpenBMB/ChatDev": {
     "positioning": "零代码多智能体编排平台，配置即搭建 LLM 协作系统",
@@ -5605,28 +5603,29 @@
     "translatedAt": "2026-10-21T17:44:10.069Z"
   },
   "lintsinghua/DeepAudit": {
-    "positioning": "多智能体协作的 AI 代码审计平台，自动挖掘并验证漏洞",
-    "summary": "DeepAudit 是基于 Multi-Agent 协作架构的代码安全审计平台，由编排、侦察、分析、验证四类智能体模拟安全专家工作流，实现深度漏洞挖掘与自动化沙箱 PoC 验证，有效降低传统 SAST 的误报。支持 Ollama 本地私有部署、多家 LLM 平台及 API 中转，可一键导出 PDF/Markdown/JSON 审计报告。其闭源版本已在 17 个开源项目中累计获得 49 个 CVE 编号。",
+    "positioning": "多智能体 AI 代码安全审计平台，自动挖掘并验证漏洞",
+    "summary": "DeepAudit 通过 6 阶段对抗式多智能体引擎对代码仓库进行深度安全审计，结合确定性代码索引与自动化沙箱 PoC 验证来降低误报。支持 20+ 大模型接入与 Ollama 私有部署，一键 Docker 部署，可导出 Markdown/JSON/HTML/PDF 报告。在 OWASP 基准测试中得分 93%，已被用于发现 55 个 CVE 漏洞。",
     "scenarios": [
-      "项目上线前安全审计",
-      "开源项目漏洞挖掘研究",
-      "外包代码交付验收检查",
-      "安全教学与攻防演练",
-      "代码片段快速安全分析"
+      "开源项目漏洞挖掘与审计",
+      "企业代码上线前安全检查",
+      "安全研究人员辅助挖洞",
+      "私有代码库本地化审计",
+      "DevSecOps 代码质量审查"
     ],
-    "quickStart": "curl -fsSL https://raw.githubusercontent.com/lintsinghua/DeepAudit/v3.0.0/docker-compose.prod.yml | docker compose -f - up -d\n\ngit clone https://github.com/lintsinghua/DeepAudit.git && cd DeepAudit\ncp backend/env.example backend/.env\ndocker compose up -d",
+    "quickStart": "curl -fsSL https://raw.githubusercontent.com/lintsinghua/DeepAudit/master/docker-compose.prod.yml | docker compose -f - up -d\ncurl -fsSL https://raw.githubusercontent.com/lintsinghua/DeepAudit/master/docker-compose.prod.cn.yml | docker compose -f - up -d",
     "categories": [
-      "人工智能",
-      "安全隐私"
+      "安全隐私",
+      "人工智能"
     ],
     "tags": [
       "代码审计",
       "漏洞挖掘",
-      "AI智能体",
-      "沙箱验证",
-      "安全扫描"
+      "多智能体",
+      "安全扫描",
+      "LLM",
+      "私有部署"
     ],
-    "translatedAt": "2026-11-26T02:21:50.826Z"
+    "translatedAt": "2026-12-03T20:16:26.962Z"
   },
   "ghostwright/ghost-os": {
     "positioning": "让 AI 代理操控 Mac 上任意应用的 MCP 工具",
@@ -5757,28 +5756,28 @@
     "translatedAt": "2026-10-21T17:44:18.514Z"
   },
   "github/gh-aw": {
-    "positioning": "用 Markdown 定义 AI 代理工作流并在 GitHub Actions 安全运行",
-    "summary": "gh-aw 是 GitHub 官方的 CLI 扩展，开发者用 Markdown 加 YAML frontmatter 即可声明 AI 驱动的仓库自动化流程，编译为标准 GitHub Actions 工作流执行。内置支持 GitHub Copilot、Claude Code、OpenAI Codex、Google Gemini 等 AI 引擎，代理任务默认只读沙箱运行，写操作通过安全输出机制以最小权限应用。它是对现有 CI/CD 的补充，适合需要推理判断的任务而非替代确定性构建。",
+    "positioning": "用 Markdown 编写 AI 代理工作流，在 GitHub Actions 安全运行",
+    "summary": "gh-aw 是 GitHub 官方的 CLI 扩展，开发者用带 YAML frontmatter 的 Markdown 定义 AI 驱动的仓库自动化，经编译后以标准 GitHub Actions 工作流运行。内置支持 Copilot、Claude Code、Codex、Gemini 等多种 AI 引擎。代理任务默认只读且沙箱隔离，写操作通过带权限控制的 safe-outputs 作业安全落地，与现有 CI/CD 互补而非替代。",
     "scenarios": [
-      "Issue 自动分诊分类",
-      "Pull Request 智能审查",
+      "Issue 自动分诊归类",
+      "Pull Request 智能评审",
       "CI 失败原因调查分析",
-      "文档维护与自动更新",
+      "仓库文档自动维护",
       "依赖分析与仓库报告"
     ],
     "quickStart": "gh extension install github/gh-aw",
     "categories": [
-      "DevOps运维",
-      "人工智能"
+      "人工智能",
+      "DevOps运维"
     ],
     "tags": [
-      "AI代理",
+      "AI自动化",
       "GitHub Actions",
-      "工作流自动化",
+      "智能代理",
       "CI/CD",
       "CLI扩展"
     ],
-    "translatedAt": "2026-11-26T02:21:05.039Z"
+    "translatedAt": "2026-12-03T20:16:34.613Z"
   },
   "hzpt-inet-club/english-note": {
     "positioning": "面向程序员从零开始的英语语法开源学习笔记",
@@ -5829,14 +5828,14 @@
     "translatedAt": "2026-12-01T09:02:30.856Z"
   },
   "linshenkx/prompt-optimizer": {
-    "positioning": "AI 提示词优化工具，一键优化提示词提升 AI 输出质量",
-    "summary": "Prompt Optimizer 是一款开源 AI 提示词优化工具，支持一键优化、多轮迭代、模型竞技场对比与评估，并提供变量模板和多轮对话测试。它集成 OpenAI、Gemini、DeepSeek 等主流模型，还支持文生图优化和 MCP 协议接入 Claude Desktop 等应用。可通过网页、桌面应用、Chrome 扩展和 Docker 四种方式使用，数据默认本地存储。",
+    "positioning": "AI 提示词优化工具，一键优化提示词提升输出质量",
+    "summary": "提示词优化工具，支持一键智能优化、变量模板、多模型竞技场对比和效果评估，覆盖文本、文生图与视频提示词场景。提供网页版、桌面客户端、Chrome 扩展和 Docker 部署四种使用方式，并可通过 MCP 服务接入 Claude Desktop、Cursor 等工具。数据默认本地存储，模型请求直连所配置的服务。",
     "scenarios": [
-      "优化提示词提升 AI 输出质量",
-      "多模型对比测试提示词效果",
-      "沉淀管理可复用提示词资产",
-      "文生图提示词生成与优化",
-      "通过 MCP 接入 AI 桌面应用"
+      "优化日常 AI 对话提示词",
+      "编写文生图与视频提示词",
+      "多模型同任务对比测试",
+      "团队私有化部署提示词工具",
+      "接入 Claude、Cursor 优化提示词"
     ],
     "quickStart": "docker run -d -p 8081:80 --restart unless-stopped --name prompt-optimizer linshen/prompt-optimizer",
     "categories": [
@@ -5846,12 +5845,12 @@
     "tags": [
       "提示词优化",
       "提示词工程",
-      "AI工具",
-      "LLM",
+      "多模型支持",
       "MCP",
-      "多模型"
+      "Chrome扩展",
+      "自部署"
     ],
-    "translatedAt": "2026-11-26T02:21:15.793Z"
+    "translatedAt": "2026-12-03T20:16:27.663Z"
   },
   "ResearAI/AutoFigure-Edit": {
     "positioning": "将论文方法文本自动转为可编辑SVG科研插图的AI工具",
@@ -6030,30 +6029,29 @@
     "translatedAt": "2026-11-15T23:28:44.573Z"
   },
   "rustfs/rustfs": {
-    "positioning": "Rust 编写的高性能 S3 兼容分布式对象存储",
-    "summary": "RustFS 是用 Rust 构建的高性能分布式对象存储系统，广泛兼容 S3 API，并支持 MinIO 磁盘格式迁移与共存。它采用宽松的 Apache 2.0 许可证，针对数据湖、AI 和大数据工作负载优化，支持分布式部署、服务端加密、生命周期管理和 Web 控制台等功能。",
+    "positioning": "Rust 编写的 S3 兼容高性能分布式对象存储",
+    "summary": "RustFS 是用 Rust 构建的开源分布式对象存储系统，兼容 S3 API，可与 MinIO、Ceph 等平台迁移共存。它采用 Apache 2.0 宽松许可，支持版本控制、服务端加密、纠删码、分布式部署和 Web 控制台，并针对数据湖、AI 与大数据工作负载优化。",
     "scenarios": [
-      "AI 与大数据数据湖存储",
-      "替代 MinIO 的私有化部署",
-      "Kubernetes 云原生对象存储",
-      "边缘与物联网网关存储",
-      "多云环境对象存储迁移"
+      "AI 训练与数据湖存储",
+      "替代 MinIO 的私有化对象存储",
+      "大数据场景高吞吐存储",
+      "Kubernetes 云原生部署",
+      "边缘与 IoT 设备存储网关"
     ],
     "quickStart": "curl -O https://rustfs.com/install_rustfs.sh && bash install_rustfs.sh\nmkdir -p data logs\nchown -R 10001:10001 data logs\ndocker run -d -p 9000:9000 -p 9001:9001 -v $(pwd)/data:/data -v $(pwd)/logs:/logs rustfs/rustfs:latest",
     "categories": [
-      "数据库",
-      "自托管服务"
+      "自托管服务",
+      "数据库"
     ],
     "tags": [
       "对象存储",
       "S3兼容",
-      "Rust",
       "分布式存储",
-      "数据湖",
-      "云原生"
+      "Rust",
+      "大数据",
+      "AI存储"
     ],
-    "sourceHash": "1952f550df1af90d2bc66f8e8d336803d331651e8a0abd257542f99e51083e43",
-    "translatedAt": "2026-11-15T23:28:47.531Z"
+    "translatedAt": "2026-12-03T20:16:26.945Z"
   },
   "subframe7536/maple-font": {
     "positioning": "圆润连字等宽编程字体，中英文 2:1 完美对齐",
@@ -7235,29 +7233,27 @@
     "translatedAt": "2026-12-02T15:44:48.204Z"
   },
   "spin311/MicrosoftRewardsWebsite": {
-    "positioning": "自动完成微软 Rewards 必应搜索的浏览器扩展",
-    "summary": "一款开源的 Chrome/Firefox 浏览器扩展，可自动执行每日 Microsoft Rewards 必应搜索，打开随机搜索标签页并在加载后关闭。支持每日自动运行、自定义搜索数量与间隔时长，基于 WXT + React 构建并附带 Flutter 安卓应用。需注意微软条款禁止自动化搜索，使用存在账号被限制的风险。",
+    "positioning": "自动完成微软 Rewards 每日 Bing 搜索任务的开源浏览器扩展",
+    "summary": "一款支持 Chrome 和 Firefox 的浏览器扩展，自动打开 Bing 标签页完成 Microsoft Rewards 每日搜索任务以赚取积分。支持浏览器启动时自动运行，可自定义搜索数量与间隔时间，另提供配套的 Flutter 安卓应用。基于 WXT 和 React 构建，MIT 协议开源。",
     "scenarios": [
-      "每日自动赚取必应积分",
-      "批量打开关闭搜索标签页",
-      "Chrome 与 Firefox 双端使用",
-      "学习浏览器扩展开发",
-      "安卓端积分任务辅助"
+      "每日自动完成 Rewards 搜索任务",
+      "长期攒积分兑换礼品卡",
+      "浏览器启动即自动执行搜索",
+      "自定义搜索数量与节奏"
     ],
-    "quickStart": "cd wxt\nnpm install\nnpm run dev\nnpm run build",
+    "quickStart": "cd wxt\nnpm install\nnpm run dev",
     "categories": [
-      "效率工具",
-      "前端开发"
+      "效率工具"
     ],
     "tags": [
-      "浏览器插件",
-      "微软Rewards",
-      "必应搜索",
+      "浏览器扩展",
+      "微软积分",
+      "Bing搜索",
       "自动化",
-      "Chrome扩展"
+      "Chrome",
+      "Firefox"
     ],
-    "sourceHash": "6f15cba63729d8ec8665d7e77b9aa48a64a5b9e7d9e5d5f96597e95b5cba1ea6",
-    "translatedAt": "2026-11-14T23:15:07.573Z"
+    "translatedAt": "2026-12-03T20:16:40.978Z"
   },
   "clemcer/LoggiFly": {
     "positioning": "监控 Docker 容器日志关键词并实时推送通知的轻量工具",
@@ -7412,27 +7408,27 @@
   },
   "pipecat-ai/pipecat": {
     "positioning": "开源 Python 框架，构建实时语音与多模态 AI 智能体",
-    "summary": "Pipecat 是由 Daily 维护的开源 Python 框架，用于构建实时语音和多模态对话智能体。它通过可组合的管道编排语音识别、LLM、语音合成等服务，支持单智能体与多智能体协作（任务交接、并行分发、分布式部署），并借助 WebRTC/WebSocket 实现超低延迟交互。集成数十家 AI 服务商，配套 JavaScript、React、Swift、Kotlin 等多平台客户端 SDK，以及 CLI 脚手架和调试工具。",
+    "summary": "Pipecat 是由 Daily 维护的开源 Python 框架，用于构建实时语音和多模态对话智能体。它支持语音识别、文本转语音、LLM 等数十种 AI 服务的即插即用编排，通过 WebRTC/WebSocket 实现超低延迟交互。既可构建单一语音助手，也能搭建支持任务移交、并行分发和分布式部署的多智能体系统。",
     "scenarios": [
-      "构建语音助手与客服机器人",
-      "电话呼入呼出智能坐席",
-      "多模态实时对话应用",
-      "多智能体协作系统",
-      "AI 陪伴与互动叙事应用"
+      "构建语音助手与电话客服机器人",
+      "搭建多智能体协作系统",
+      "开发语音视频多模态交互应用",
+      "客户接待与业务引导流程",
+      "交互式故事与创意生成工具"
     ],
-    "quickStart": "curl -LsSf https://astral.sh/uv/install.sh | sh\nuv tool install \"pipecat-ai[cli]\"\npipecat init\nuv add pipecat-ai",
+    "quickStart": "curl -LsSf https://astral.sh/uv/install.sh | sh\nuv tool install \"pipecat-ai[cli]\"\npipecat init\nuv add pipecat-ai\npip install pipecat-ai",
     "categories": [
-      "人工智能",
-      "后端框架"
+      "人工智能"
     ],
     "tags": [
-      "语音AI",
-      "智能体框架",
-      "实时通信",
-      "多模态",
-      "Python"
+      "语音智能体",
+      "多模态AI",
+      "Python框架",
+      "实时交互",
+      "语音助手",
+      "多智能体"
     ],
-    "translatedAt": "2026-11-20T01:23:47.292Z"
+    "translatedAt": "2026-12-03T20:16:37.287Z"
   },
   "murtaza-nasir/speakr": {
     "positioning": "自托管的 AI 音频转录与智能笔记平台",
@@ -7966,29 +7962,28 @@
     "translatedAt": "2026-10-21T17:47:54.934Z"
   },
   "JOYCEQL/magic-resume": {
-    "positioning": "免费开源的 AI 在线简历编辑器，实时预览可自部署",
-    "summary": "Magic Resume 是基于 TanStack Start 与 Framer Motion 构建的现代化在线简历编辑器，集成 DeepSeek、豆包等模型的 AI 辅助写作。支持实时预览、自定义主题、暗色模式、导出 PDF 以及导入 PDF/Markdown，内容本地存储并自动保存，可通过 Docker 自部署。项目采用 Apache 2.0 许可证但附加非商用限制，仅可个人使用。",
+    "positioning": "免费开源的在线 AI 简历编辑器，支持实时预览与自定义主题",
+    "summary": "Magic Resume 是一款现代化在线简历编辑器，基于 TanStack Start 与 Framer Motion 构建，支持实时预览、自动保存、自定义主题和暗色模式。集成 AI 辅助写作并可自定义模型（如 DeepSeek、豆包等），支持导出 PDF、导入 PDF 与 Markdown，还可通过 Docker 自托管部署。",
     "scenarios": [
-      "快速制作求职简历",
+      "求职者快速制作专业简历",
       "AI 辅助润色简历内容",
-      "自部署私人简历编辑器",
-      "导入已有 PDF 简历再编辑",
-      "多主题导出 PDF 投递"
+      "导入旧简历自动排版美化",
+      "导出 PDF 投递求职",
+      "自托管搭建个人简历服务"
     ],
-    "quickStart": "git clone git@github.com:JOYCEQL/magic-resume.git\ncd magic-resume\npnpm install\npnpm dev\ndocker compose up -d",
+    "quickStart": "git clone git@github.com:JOYCEQL/magic-resume.git\ncd magic-resume\npnpm install\npnpm dev",
     "categories": [
       "效率工具",
       "自托管服务"
     ],
     "tags": [
-      "简历制作",
-      "AI写作",
-      "在线编辑器",
+      "简历编辑器",
+      "AI辅助写作",
+      "实时预览",
       "PDF导出",
-      "自部署",
-      "TypeScript"
+      "自托管"
     ],
-    "translatedAt": "2026-11-19T01:21:26.111Z"
+    "translatedAt": "2026-12-03T20:16:37.569Z"
   },
   "passteque/gluetun": {
     "positioning": "轻量级 Docker VPN 客户端容器，一站接入多家 VPN 服务商",
@@ -11592,29 +11587,29 @@
     "translatedAt": "2026-10-21T17:52:59.775Z"
   },
   "yihong0618/bilingual_book_maker": {
-    "positioning": "AI 驱动的电子书翻译工具，一键生成双语对照版 EPUB",
-    "summary": "bilingual_book_maker 是一款基于 AI 的翻译工具，可将 epub/txt/md/srt/pdf 文件制作成双语版本。它支持 OpenAI、Claude、Gemini 等多种大模型接口，以及 Google、DeepL、彩云等翻译服务，并提供会话模式保持译名一致、PDF 转双语 EPUB、断点续译等特性。",
+    "positioning": "用 AI 翻译制作双语电子书的命令行工具",
+    "summary": "基于大语言模型的翻译工具，可将 epub、txt、md、srt、pdf 文件制作成双语版本。支持 OpenAI、Claude、Gemini、DeepL、谷歌等十余种翻译服务，会话模式让全书译名和风格保持一致，还能将 PDF 转为带目录的双语 EPUB。",
     "scenarios": [
-      "翻译公版外文电子书",
-      "制作双语对照版 EPUB",
-      "翻译 SRT 字幕文件",
-      "将 PDF 论文转双语 EPUB",
-      "批量翻译 Markdown 文档"
+      "外文书籍双语对照阅读",
+      "字幕文件批量翻译",
+      "PDF 论文转双语 EPUB",
+      "公版书多语言版本制作",
+      "技术文档与 Markdown 翻译"
     ],
-    "quickStart": "pip install -r requirements.txt      # or: pip install -U bbook_maker\ncp bbm_providers.example.json bbm_providers.json\npython3 make_book.py --book_name test_books/animal_farm.epub --provider openai --test --use_context session",
+    "quickStart": "pip install -U bbook_maker\npython3 make_book.py --book_name test_books/animal_farm.epub --provider openai --test --use_context session\ndocker pull ghcr.io/yihong0618/bilingual_book_maker:latest",
     "categories": [
       "人工智能",
       "效率工具"
     ],
     "tags": [
-      "AI 翻译",
+      "AI翻译",
       "电子书",
       "双语阅读",
       "EPUB",
-      "ChatGPT"
+      "ChatGPT",
+      "命令行工具"
     ],
-    "sourceHash": "b5bef4f520972e32a13f941e825f0c11a56b65eaa1feec1219878f841d6ea6aa",
-    "translatedAt": "2026-10-30T23:09:56.935Z"
+    "translatedAt": "2026-12-03T20:16:49.560Z"
   },
   "Chanzhaoyu/chatgpt-web": {
     "positioning": "基于 Express 和 Vue3 的自托管 ChatGPT 网页应用",
@@ -15493,5 +15488,54 @@
       "Agent框架"
     ],
     "translatedAt": "2026-12-02T15:44:41.918Z"
+  },
+  "Mintplex-Labs/anything-llm": {
+    "positioning": "本地优先的一站式 AI 应用，文档问答与智能体私有部署",
+    "summary": "AnythingLLM 是一个开源的全能 AI 应用，可连接本地或云端大模型，接入私有文档实现 RAG 问答、AI 智能体工作流和定时任务。它内置本地模型引擎（基于 llama.cpp）、向量数据库与多用户权限管理，支持桌面客户端和 Docker 云部署，开箱即用无需繁琐配置。同时兼容 OpenAI、Anthropic、Ollama 等主流模型服务，并提供可嵌入网站的聊天组件。",
+    "scenarios": [
+      "企业内部知识库问答",
+      "本地隐私文档对话",
+      "团队共享多用户 AI 助手",
+      "无代码构建 AI 智能体",
+      "网站嵌入客服聊天组件"
+    ],
+    "quickStart": "yarn setup\nyarn dev:server\nyarn dev:frontend\nyarn dev:collector",
+    "categories": [
+      "人工智能",
+      "自托管服务"
+    ],
+    "tags": [
+      "本地大模型",
+      "RAG检索",
+      "AI智能体",
+      "知识库问答",
+      "私有化部署",
+      "向量数据库"
+    ],
+    "translatedAt": "2026-12-03T20:16:23.516Z"
+  },
+  "D1ngtalk/iap2loc": {
+    "positioning": "跨平台 iOS 虚拟定位客户端，经蓝牙 iAP2 协议下发坐标",
+    "summary": "通过蓝牙 iAP2 协议向 iOS 设备下发 NMEA 定位信息，支持 Windows 10/11、macOS（ARM64/x64）与 Android 8.0+，覆盖 iOS 12 至 27 版本。提供本地 Web 控制台，支持地图选点、路径模式（GPX 导入、匀速或计时回放）、坐标随机化与多设备管理。需配合合法取得的 MFi 配件身份完成认证，仅在自有设备上用于协议研究与合规测试。",
+    "scenarios": [
+      "应用开发中的定位测试",
+      "地图类功能联调验证",
+      "GPS 轨迹与路径模拟",
+      "iAP2 协议研究与学习",
+      "多设备定位统一管理"
+    ],
+    "quickStart": "./iap2loc devices\n./iap2loc serve --port 8737\n./iap2loc run --transport bt --mac AA:BB:CC:DD:EE:FF --lat 31.2304 --lon 121.4737",
+    "categories": [
+      "移动开发",
+      "测试工具"
+    ],
+    "tags": [
+      "iOS",
+      "虚拟定位",
+      "蓝牙",
+      "iAP2",
+      "NMEA"
+    ],
+    "translatedAt": "2026-12-03T20:16:24.960Z"
   }
 }
