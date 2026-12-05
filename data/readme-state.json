@@ -10,8 +10,8 @@
     "harshsinghsv/swiftdl": {
       "active": true,
       "starredAt": "2026-11-11T10:46:09Z",
-      "fingerprint": "blob:15abe8e04c8103f150afe351ae58c669cc67ff3c",
-      "lastAttemptAt": "2026-11-27T02:20:51.696Z"
+      "fingerprint": "blob:f4a69b678e55f43723220ad05ce74f040227b52e",
+      "lastAttemptAt": "2026-12-05T01:58:30.949Z"
     },
     "hummingbot/hummingbot": {
       "active": true,
@@ -558,7 +558,8 @@
     "hanliang97/MatrixMedia": {
       "active": true,
       "starredAt": "2026-07-07T07:32:56Z",
-      "fingerprint": "blob:c68a04a60b42481a93395d2920d7e4d9f1926ba6"
+      "fingerprint": "blob:216051676170ad525c1fe4ed27dc262bd32f7a27",
+      "lastAttemptAt": "2026-12-05T01:58:33.893Z"
     },
     "shanraisshan/claude-code-best-practice": {
       "active": true,
@@ -592,8 +593,8 @@
     "AIEraDev/Clypra": {
       "active": true,
       "starredAt": "2026-06-17T07:37:27Z",
-      "newPending": false,
-      "fingerprint": "blob:b84e685554d0cf34cc08b1f7a1c29063bd6259b6"
+      "fingerprint": "blob:7c828460715654db283a14d55be1f7830d41b216",
+      "lastAttemptAt": "2026-12-05T01:58:34.219Z"
     },
     "SkyBlue997/enableMacosAI": {
       "active": true,
@@ -699,7 +700,8 @@
     "jipika/WaifuX": {
       "active": true,
       "starredAt": "2026-05-24T01:44:45Z",
-      "fingerprint": "blob:deac07c16003cab117e5b9f6831132da91c7636b"
+      "fingerprint": "blob:68ebdde2805303fcf0965ea236e9e882502d0e63",
+      "lastAttemptAt": "2026-12-05T01:58:35.000Z"
     },
     "himomohi/AirTranslate": {
       "active": true,
@@ -776,8 +778,8 @@
     "YaoFANGUK/video-subtitle-remover": {
       "active": true,
       "starredAt": "2026-04-25T21:28:14Z",
-      "newPending": false,
-      "fingerprint": "blob:5a7fa20e810bdd03d0eaa0929553dc7c1dc1358c"
+      "fingerprint": "blob:aae1aaabe80d6519839339e38f351b6a8e444c13",
+      "lastAttemptAt": "2026-12-05T01:58:35.742Z"
     },
     "browser-use/browser-harness": {
       "active": true,
@@ -1257,8 +1259,8 @@
     "nickrunning/wechat-selkies": {
       "active": true,
       "starredAt": "2025-10-28T06:51:55Z",
-      "fingerprint": "blob:4a2a5a9bf707b9f1e73775f0ccacbd3a1c68b6be",
-      "lastAttemptAt": "2026-11-27T02:20:58.200Z"
+      "fingerprint": "blob:04bc1290456c9a30b2b4d0001bd5876357340652",
+      "lastAttemptAt": "2026-12-05T01:58:40.557Z"
     },
     "agent-infra/sandbox": {
       "active": true,
@@ -1298,8 +1300,8 @@
     "hesreallyhim/awesome-claude-code": {
       "active": true,
       "starredAt": "2025-09-08T09:32:10Z",
-      "newPending": false,
-      "fingerprint": "blob:d031a20828cd54d9da855f70123fd285170e6844"
+      "fingerprint": "blob:40432613e1f106ff7e35beb5fc3deea3b1cfe704",
+      "lastAttemptAt": "2026-12-05T01:58:41.057Z"
     },
     "winfunc/opcode": {
       "active": true,
@@ -1457,7 +1459,8 @@
     "boypt/openssh-deb": {
       "active": true,
       "starredAt": "2025-04-08T03:32:36Z",
-      "fingerprint": "blob:86df18f033d5221b74d95476b71cbf3b42df939b"
+      "fingerprint": "blob:d90fd095df5fe70e5b7234259e361c0b7f61bbd1",
+      "lastAttemptAt": "2026-12-05T01:58:43.711Z"
     },
     "boypt/openssh-rpms": {
       "active": true,
@@ -1811,7 +1814,8 @@
     "bin456789/reinstall": {
       "active": true,
       "starredAt": "2024-07-25T09:35:34Z",
-      "fingerprint": "blob:90f29df0efeacdd0fafc6360a9329610c1c11c64"
+      "fingerprint": "blob:9b62f675a3afb2f47b00432c43a8c7fb3b521e4a",
+      "lastAttemptAt": "2026-12-05T01:58:47.362Z"
     },
     "PKUFlyingPig/cs-self-learning": {
       "active": true,
@@ -1984,8 +1988,8 @@
     "TriliumNext/Trilium": {
       "active": true,
       "starredAt": "2024-01-27T14:29:34Z",
-      "newPending": false,
-      "fingerprint": "blob:e686e04e62c5659dd7e5c19120ee9e5fc1aed87d"
+      "fingerprint": "blob:866c9096c4e9128be0156f60aa36035a316c1a91",
+      "lastAttemptAt": "2026-12-05T01:58:48.690Z"
     },
     "clash-verge-rev/clash-verge-rev": {
       "active": true,
@@ -2435,8 +2439,8 @@
     "The-Vibe-Company/quivr": {
       "active": true,
       "starredAt": "2023-07-13T06:43:38Z",
-      "fingerprint": "blob:2e2a676575992a02f39b51449e5de72857554460",
-      "lastAttemptAt": "2026-11-27T02:21:06.816Z"
+      "fingerprint": "blob:e7fca892aacc0a933a8169a55cbe35562631c564",
+      "lastAttemptAt": "2026-12-05T01:58:52.187Z"
     },
     "alacritty/alacritty": {
       "active": true,
@@ -3061,8 +3065,8 @@
     "ziishaned/learn-regex": {
       "active": true,
       "starredAt": "2022-09-06T16:50:58Z",
-      "fingerprint": "blob:a11814542e48b190af79786b946fae695e8033b1",
-      "lastAttemptAt": "2026-11-27T02:21:11.452Z"
+      "fingerprint": "blob:af0003678a333e4adcb6bdf517399c915dc8a8ed",
+      "lastAttemptAt": "2026-12-05T01:58:56.031Z"
     },
     "xiaobaiTech/golangFamily": {
       "active": true,
@@ -3274,8 +3278,8 @@
     "ccfos/nightingale": {
       "active": true,
       "starredAt": "2022-04-07T07:28:53Z",
-      "fingerprint": "blob:1f7460a570bb86caa73c8f6090fd2d57a4ba5e1b",
-      "lastAttemptAt": "2026-11-25T03:07:15.310Z"
+      "fingerprint": "blob:4f900f61ba6a21d54b4e70f9816304e803a40fd1",
+      "lastAttemptAt": "2026-12-05T01:58:57.351Z"
     },
     "labring/laf": {
       "active": true,
@@ -3667,6 +3671,12 @@
       "starredAt": "2026-12-03T02:44:33Z",
       "lastAttemptAt": "2026-12-03T20:16:07.626Z",
       "fingerprint": "blob:024c88d2e9ea4089f99ae9378b52d517f5bc29fb"
+    },
+    "linjiejim/ohmwork": {
+      "active": true,
+      "starredAt": "2026-12-04T08:04:28Z",
+      "lastAttemptAt": "2026-12-05T01:58:30.754Z",
+      "fingerprint": "blob:5cbbb026e3f3339348981f1b1c973c88cd44e23a"
     }
   }
 }

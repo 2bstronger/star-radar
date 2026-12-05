@@ -1420,29 +1420,29 @@
     "translatedAt": "2026-11-29T00:46:01.262Z"
   },
   "The-Vibe-Company/quivr": {
-    "positioning": "开源内容流检索引擎，支持混合搜索与主题监控",
-    "summary": "Quivr 是一个开源引擎，将持续到达的内容流（文章、邮件、RSS、PDF 等）转化为可搜索、可监控的数据，通过 HTTP API 提供服务。它支持关键词与语义混合搜索、主题告警和文档版本管理，文件解析、嵌入模型、告警规则等环节均可用任意语言的插件替换。所有已确认文档持久存储且可随时重建索引，适合作为 AI 应用的 RAG 检索后端。",
+    "positioning": "开源内容流搜索引擎，将文档转为可检索知识与告警",
+    "summary": "Quivr 是一个开源引擎，可持续将输入的文档和图片转化为搜索内容与监控告警。它提供持久化摄取、混合检索和告警规则，内容可通过 HTTP API 或源连接器接入，插件系统支持多种文件格式、模型与业务规则扩展。",
     "scenarios": [
-      "舆情监控与主题追踪",
-      "企业知识库语义搜索",
-      "AI 应用的 RAG 检索后端",
-      "新闻邮件 RSS 内容聚合",
-      "文档版本管理与审计"
+      "搭建文档知识库检索",
+      "持续监控内容流并告警",
+      "为 RAG 应用提供后端",
+      "企业内部资料搜索",
+      "新入库文档自动审查"
     ],
-    "quickStart": "git clone https://github.com/The-Vibe-Company/quivr.git && cd quivr\nmake dev\neval \"$(make -s env)\"",
+    "quickStart": "git clone https://github.com/The-Vibe-Company/quivr.git\ncd quivr\nmake dev\neval \"$(make -s env)\"",
     "categories": [
-      "自托管服务",
-      "人工智能"
+      "人工智能",
+      "自托管服务"
     ],
     "tags": [
       "RAG",
-      "语义搜索",
-      "内容监控",
-      "自托管",
-      "PostgreSQL",
-      "插件化"
+      "混合检索",
+      "LLM",
+      "向量搜索",
+      "监控告警",
+      "自托管"
     ],
-    "translatedAt": "2026-11-27T02:21:15.064Z"
+    "translatedAt": "2026-12-05T01:58:59.205Z"
   },
   "immich-app/immich": {
     "positioning": "高性能自托管照片视频管理方案，Google 相册替代品",
@@ -3936,29 +3936,28 @@
     "translatedAt": "2026-11-29T00:45:42.453Z"
   },
   "hanliang97/MatrixMedia": {
-    "positioning": "视频矩阵工具，一键批量发布视频到抖音等多平台",
-    "summary": "MatrixMedia（矩媒）是基于 Electron 的自媒体矩阵发布工具，支持将视频批量发布到抖音、快手、哔哩哔哩、小红书、视频号等 8 个平台。提供图形界面、CLI 命令行与本地 HTTP API 三种使用方式，并内置 MCP Server，可被 Claude Desktop、Cursor 等 AI 工具与智能体编排框架直接调用，实现自动化发布流程。",
+    "positioning": "多平台视频矩阵批量发布工具，支持GUI、CLI与AI编排",
+    "summary": "基于 Electron 的自媒体矩阵工具，可向抖音、快手、小红书、哔哩哔哩、视频号等 8 个平台批量发布视频。提供 GUI、CLI、HTTP API 与 MCP 四种接入方式，支持登录态检测、发布记录查询、数据统计与评论互动，便于脚本和 AI 智能体编排调用。",
     "scenarios": [
       "自媒体多账号矩阵运营",
-      "短视频批量多平台分发",
-      "脚本化定时发布视频",
-      "AI 智能体自动化发布",
-      "批量查询账号与作品数据"
+      "批量分发视频到多平台",
+      "AI 智能体自动发布内容",
+      "定时发布与发布台账管理",
+      "评论区批量回复互动"
     ],
-    "quickStart": "yarn\nyarn dev\nmatrixmedia cli login -p dy --phone 13800138000\nmatrixmedia cli publish -p dy --phone 13800138000 -f /path/to/video.mp4 -t \"标题\" --description \"视频简介\" --tags \"#跑步 #新手\"",
+    "quickStart": "yarn\nyarn dev\nyarn build",
     "categories": [
       "效率工具",
       "CLI工具"
     ],
     "tags": [
-      "自媒体矩阵",
+      "自媒体",
+      "视频矩阵",
       "批量发布",
       "Electron",
-      "自动化",
-      "命令行",
-      "智能体编排"
+      "自动化"
     ],
-    "translatedAt": "2026-11-21T23:53:25.619Z"
+    "translatedAt": "2026-12-05T01:58:46.947Z"
   },
   "luongnv89/claude-howto": {
     "positioning": "可视化、实例驱动的 Claude Code 系统学习指南",
@@ -4090,29 +4089,26 @@
   },
   "AIEraDev/Clypra": {
     "positioning": "基于 Rust 与 GPU 加速的免费开源视频编辑器",
-    "summary": "Clypra 是用 Rust、Tauri v2 和 React 19 构建的硬件加速视频编辑器，帧解码延迟低于 10ms，提供帧级精确的多轨道时间线。支持 GPU 硬解（VideoToolbox/D3D11VA/VAAPI）、音频波形、文字合成与多格式导入导出，覆盖 macOS、Windows、Linux 及移动端。MIT 协议下完全免费，无水印、无订阅、无功能限制。",
+    "summary": "Clypra 是一款 MIT 协议下完全免费的桌面视频编辑器，基于 Rust、Tauri v2 与 React 19 构建。它通过 VideoToolbox、D3D11VA、VAAPI 等硬件解码实现低于 10ms 的帧解码延迟，配合 GPU 原生渲染提供帧级精准的多轨时间线。支持 MP4、MOV、ProRes/H.264 等多格式导入导出，无水印、无订阅、无功能限制。",
     "scenarios": [
-      "短视频与自媒体剪辑",
-      "多轨道视频精剪合成",
-      "无水印高质量视频导出",
-      "跨平台桌面视频制作",
-      "剪辑应用开发学习参考"
+      "短视频与 vlog 剪辑",
+      "多轨时间线精细剪辑",
+      "高清视频多格式导出",
+      "字幕文字特效与合成",
+      "跨平台桌面视频制作"
     ],
-    "quickStart": "brew install AIEraDev/tap/clypra\n\n# 开发模式\ngit clone https://github.com/AIEraDev/clypra.git\ncd clypra\nnpm install\ncp .env.example .env\nnpm run tauri dev",
+    "quickStart": "brew install AIEraDev/tap/clypra\ngit clone https://github.com/AIEraDev/clypra.git\ncd clypra\nnpm ci\nnpm run tauri dev",
     "categories": [
-      "设计资源",
-      "效率工具"
+      "设计资源"
     ],
     "tags": [
-      "视频编辑",
-      "Rust",
-      "Tauri",
+      "视频剪辑",
       "GPU加速",
+      "开源免费",
       "跨平台",
-      "开源软件"
+      "Tauri"
     ],
-    "sourceHash": "5929f02c1519e8bb1e5465db430cb2851e7bd09ddaf4dd71f4d2dddfa4dd35b8",
-    "translatedAt": "2026-11-15T23:28:28.303Z"
+    "translatedAt": "2026-12-05T01:58:50.204Z"
   },
   "SkyBlue997/enableMacosAI": {
     "positioning": "国行 Mac 一键解锁 Apple 智能（端侧+云端）的内核扩展工具",
@@ -4376,27 +4372,29 @@
     "translatedAt": "2026-11-30T01:30:50.614Z"
   },
   "jipika/WaifuX": {
-    "positioning": "macOS 开源 ACG 一站式应用，聚合壁纸与动漫",
-    "summary": "WaifuX 是一款 macOS 原生开源应用，聚合 Wallhaven、4K Wall 等静态壁纸源与 MotionBGs 动态壁纸源，并内置动漫视频多源解析，支持一键设置桌面、多显示器独立壁纸与收藏管理。基于 SwiftUI 构建，实验性兼容 Wallpaper Engine 动态壁纸渲染（仅限 Apple Silicon），提供中英日多语言界面。",
+    "positioning": "macOS 开源 ACG 一站式应用：壁纸、动漫与图标定制",
+    "summary": "WaifuX 是一款 macOS 原生的 ACG 主题应用，聚合 Wallhaven、4K Wall、MotionBGs 等多数据源，支持静态与动态壁纸一键设置及多显示器独立配置。内置动漫视频多源解析与图标工坊，可在线搜索并批量更换应用图标，还实验性兼容 Wallpaper Engine 动态壁纸渲染。",
     "scenarios": [
-      "浏览并一键设置 4K 二次元壁纸",
-      "为 Mac 桌面添加动态壁纸",
-      "多显示器分别设置不同壁纸",
-      "聚合多源在线追番观影",
-      "统一管理本地壁纸收藏"
+      "为 Mac 设置 4K 动漫壁纸",
+      "多显示器分别配置不同壁纸",
+      "追番观影一站式管理",
+      "批量自定义 macOS 应用图标",
+      "播放 Wallpaper Engine 动态壁纸"
     ],
     "quickStart": "brew tap jipika/waifux\nbrew install --cask waifux",
     "categories": [
-      "游戏娱乐"
+      "游戏娱乐",
+      "效率工具"
     ],
     "tags": [
       "macOS",
       "动态壁纸",
-      "二次元",
-      "动漫视频",
+      "动漫",
+      "图标定制",
+      "Wallpaper Engine",
       "SwiftUI"
     ],
-    "translatedAt": "2026-11-19T01:20:55.528Z"
+    "translatedAt": "2026-12-05T01:58:44.821Z"
   },
   "byoungd/up": {
     "positioning": "AI时代中英双语终身学习指南，写给普通人的进阶之书",
@@ -4826,30 +4824,28 @@
     "translatedAt": "2026-11-30T01:30:53.677Z"
   },
   "YaoFANGUK/video-subtitle-remover": {
-    "positioning": "基于AI本地去除视频硬字幕与文本水印的开源工具",
-    "summary": "VSR 是一款基于 AI 的视频/图片处理工具，可无损分辨率去除硬字幕和文本水印，并用算法对去除区域进行智能填充。支持自定义字幕位置或全视频自动去除，全程本地运行，无需申请第三方 API。提供 GUI 和命令行两种使用方式，支持 NVIDIA、AMD/Intel 显卡及 CPU 多种运行模式。",
+    "positioning": "基于AI的本地视频硬字幕与文本水印去除工具",
+    "summary": "Video-subtitle-remover (VSR) 利用AI算法对视频中的硬字幕及图片中的文本水印区域进行智能填充，无损分辨率输出处理后的文件。全程本地运行，无需申请第三方API，支持STTN、LAMA、ProPainter等多种修复算法，并提供GUI与CLI两种使用方式。",
     "scenarios": [
-      "去除视频中的硬编码字幕",
-      "批量去除图片文本水印",
-      "视频素材二次创作预处理",
-      "本地离线处理隐私视频",
-      "配合字幕提取工具重新压制字幕"
+      "二次创作视频去硬字幕",
+      "批量去除图片文字水印",
+      "翻译前清理原视频字幕",
+      "指定区域精准去字幕",
+      "老视频画面文本清理"
     ],
-    "quickStart": "docker run -it --name vsr --gpus all eritpchy/video-subtitle-remover:1.4.0-cuda11.8 python backend/main.py -i test/test.mp4 -o test/test_no_sub.mp4\ndocker run -it --name vsr --gpus all eritpchy/video-subtitle-remover:1.4.0-cpu python backend/main.py -i test/test.mp4 -o test/test_no_sub.mp4\npython gui.py",
+    "quickStart": "docker run -it --name vsr --gpus all eritpchy/video-subtitle-remover:1.4.0-cuda11.8 python backend/main.py -i test/test.mp4 -o test/test_no_sub.mp4\ndocker cp vsr:/vsr/test/test_no_sub.mp4 ./\npip install -r requirements.txt\npython gui.py",
     "categories": [
       "人工智能",
       "效率工具"
     ],
     "tags": [
-      "字幕去除",
+      "视频去字幕",
       "水印去除",
-      "视频处理",
-      "图像修复",
       "深度学习",
+      "图像修复",
       "Python"
     ],
-    "sourceHash": "69d3ad001f531dc25c740bd3dddc95c7167a4dfe9d3870e5d037ed7ba894eb07",
-    "translatedAt": "2026-10-21T17:42:53.164Z"
+    "translatedAt": "2026-12-05T01:58:45.204Z"
   },
   "kao0312/zai-proxy": {
     "positioning": "将 Z.ai 网页聊天转为 OpenAI 兼容 API 的 Go 代理服务",
@@ -6883,16 +6879,16 @@
     "translatedAt": "2026-10-21T17:46:01.011Z"
   },
   "nickrunning/wechat-selkies": {
-    "positioning": "基于 Selkies 的网页版微信/QQ，可由 AI Agent 操作",
-    "summary": "该项目将官方微信/QQ Linux 客户端封装进 Docker 容器，通过 Selkies WebRTC 技术实现浏览器直接使用，无需本地安装客户端，支持本地中文输入法、数据持久化以及 AMD64/ARM64 双架构。同时提供 API 供 AI Agent 读取和发送微信消息，并附带可安装的 Agent Skill。适合服务器部署、远程办公等场景。",
+    "positioning": "Docker容器化的网页版微信/QQ，浏览器直接使用，支持AI操作",
+    "summary": "将官方微信/QQ Linux客户端封装在Docker容器中，通过Selkies WebRTC技术实现在浏览器中直接使用，无需本地安装客户端。支持本地中文输入法、文件传输、配置与聊天记录持久化，兼容AMD64和ARM64架构。内置API接口，AI Agent可通过安装Skill技能包操作微信收发消息。",
     "scenarios": [
-      "服务器上自托管微信/QQ",
-      "远程办公访问聊天客户端",
-      "NAS 浏览器中使用微信",
-      "AI Agent 自动读写微信消息",
-      "非 Linux 桌面运行微信"
+      "服务器部署网页版微信/QQ",
+      "远程办公访问微信",
+      "AI Agent自动操作微信",
+      "NAS容器化部署微信",
+      "ARM64设备使用微信"
     ],
-    "quickStart": "docker run -it --env-file .env -p 3001:3001 -v ./config:/config nickrunning/wechat-selkies:latest\ndocker compose up -d",
+    "quickStart": "docker run -it --env-file .env -p 3001:3001 -v ./config:/config ghcr.io/nickrunning/wechat-selkies:latest\ndocker run -it --env-file .env -p 3001:3001 -v ./config:/config nickrunning/wechat-selkies:latest\ndocker compose up -d",
     "categories": [
       "自托管服务",
       "效率工具"
@@ -6901,11 +6897,11 @@
       "微信",
       "QQ",
       "Docker",
-      "远程桌面",
+      "WebRTC",
       "AI Agent",
-      "浏览器访问"
+      "网页版"
     ],
-    "translatedAt": "2026-11-27T02:21:14.315Z"
+    "translatedAt": "2026-12-05T01:58:49.376Z"
   },
   "loks666/get_jobs": {
     "positioning": "AI 驱动的多平台自动投简历求职工具",
@@ -7035,30 +7031,29 @@
     "translatedAt": "2026-11-21T23:53:42.246Z"
   },
   "hesreallyhim/awesome-claude-code": {
-    "positioning": "Claude Code 精选资源合集，AI 编程生态一站导航",
-    "summary": "这是一个人工维护的 Claude Code 优质资源精选清单（Awesome List），收录官方文档、Agent Skills、插件、状态栏工具、安全防护、多智能体编排等各生态项目，每条资源附有维护者点评。内容按场景分类组织，兼顾新手入门与资深用户进阶，入选标准强调代码质量、安全性与原创性。",
+    "positioning": "Claude Code 精选资源大全：技能、插件与工作流导航",
+    "summary": "由社区精心策划的 Claude Code 资源合集，收录了 Anthropic 官方文档、智能体技能、编排框架、状态栏工具、安全护栏、可观测性面板等数百个高质量项目。内容按文档学习、智能体编排、安全、测试、设计等主题分类，每条均附维护状态与评价，兼顾新手入门与进阶玩家。",
     "scenarios": [
-      "寻找 Claude Code 插件与技能",
-      "入门学习 AI 编程工作流",
-      "参考 Agent 编排与最佳实践",
-      "挑选状态栏与监控工具",
-      "了解 AI 代码安全防护方案"
+      "寻找 Claude Code 技能与插件",
+      "学习智能体工作流最佳实践",
+      "调研多智能体编排方案",
+      "了解 agent 安全与沙箱隔离",
+      "追踪 Claude Code 生态动态"
     ],
     "quickStart": "见 README",
     "categories": [
-      "学习资源",
-      "人工智能"
+      "人工智能",
+      "学习资源"
     ],
     "tags": [
       "Claude Code",
       "资源合集",
-      "AI编程",
-      "Agent技能",
-      "Awesome清单",
-      "开发者工具"
+      "AI智能体",
+      "编程助手",
+      "工作流",
+      "awesome列表"
     ],
-    "sourceHash": "8594df86ae950d0df1345d1c55aab7a306f5d195616baf6c7012a2f18a16c28c",
-    "translatedAt": "2026-11-15T23:29:20.459Z"
+    "translatedAt": "2026-12-05T01:58:52.559Z"
   },
   "SuperClaude-Org/SuperClaude_Framework": {
     "positioning": "增强 Claude Code 的配置框架，提供结构化开发命令与智能代理",
@@ -7816,14 +7811,14 @@
     "translatedAt": "2026-10-21T17:47:45.195Z"
   },
   "boypt/openssh-deb": {
-    "positioning": "为旧版 Debian/Ubuntu 回移植最新 OpenSSH，免整机升级获安全修复",
-    "summary": "项目从 Debian Sid 官方源码包重新构建 OpenSSH，为 Ubuntu 18.04-24.04 LTS 和 Debian 10-13 等旧版系统提供原生 .deb 安装包，保留 Debian 补丁、systemd 集成与打包规范。支持 CI 预编译包一键安装、源码编译和 Docker 构建，包版本带发行版代号后缀，可通过 apt 轻松回滚到系统默认版本。",
+    "positioning": "为旧版 Debian/Ubuntu 回移最新 OpenSSH 的 deb 打包工具",
+    "summary": "该项目基于 Debian Sid 的官方 OpenSSH 源码包，为 Ubuntu 18.04–24.04 和 Debian 10–13 重新构建最新版本的 .deb 安装包，保留 Debian 补丁与 systemd 集成，支持 amd64/arm64。提供 GitHub Actions 预编译包和一键安装脚本，内置 OpenSSL 静态链接、EOL 源切换等兼容处理，还支持 Docker 构建与版本回滚，适合在不升级整个系统的情况下修复 SSH 安全漏洞。",
     "scenarios": [
-      "旧版 LTS 服务器安全加固",
-      "无法整机升级的生产环境",
-      "统信、麒麟国产系统适配",
-      "运维批量更新 OpenSSH",
-      "需要新版 OpenSSH 特性"
+      "旧系统升级 OpenSSH 修复漏洞",
+      "服务器不便整版升级系统",
+      "长期支持版安全维护",
+      "麒麟、统信等国产系统适配",
+      "自建特定架构 deb 包"
     ],
     "quickStart": "sudo bash -c \"$(curl -L https://github.com/boypt/openssh-deb/raw/master/lazy_install.sh)\"\n./pullsrc.sh\n./install_deps.sh\n./compile.sh",
     "categories": [
@@ -7835,10 +7830,10 @@
       "Debian",
       "Ubuntu",
       "安全更新",
-      "软件包构建",
-      "系统运维"
+      "打包",
+      "Shell"
     ],
-    "translatedAt": "2026-11-17T02:34:10.463Z"
+    "translatedAt": "2026-12-05T01:58:53.007Z"
   },
   "GopeedLab/gopeed": {
     "positioning": "基于 Go 与 Flutter 的多协议高速下载器，全平台可用",
@@ -9234,16 +9229,16 @@
     "translatedAt": "2026-11-15T23:29:48.952Z"
   },
   "bin456789/reinstall": {
-    "positioning": "一键重装 VPS 系统的 Shell 脚本，支持 Linux 与 Windows 互装",
-    "summary": "该脚本可在 Linux 或 Windows 环境下一键将 VPS 重装为 20 种常见 Linux 发行版或 Windows 官方原版系统，支持任意方向互装。它自动配置 IP、适配低内存机器，支持 BIOS/EFI 引导与 ARM 服务器，还提供 DD 镜像、引导 Alpine Live OS、netboot.xyz 和 Talos 维护模式等功能。",
+    "positioning": "VPS 一键重装系统脚本，支持 Linux 与 Windows",
+    "summary": "Shell 编写的一键重装脚本，可将 VPS 重装为 20 种常见 Linux 发行版或 Windows 官方原版 ISO，也支持 DD Raw 镜像、引导到 Alpine Live OS、netboot.xyz 与 Talos。自动配置动静态 IP 和 VirtIO 等公有云驱动，专门适配低内存小鸡，通过分区表 ID 识别硬盘避免写错盘，支持 BIOS、EFI 引导与 ARM 服务器。",
     "scenarios": [
       "VPS 更换操作系统",
-      "Linux 与 Windows 互装",
-      "低内存小鸡重装系统",
-      "DD 镜像快速部署",
-      "引导维护系统救砖"
+      "Linux 与 Windows 互换",
+      "DD 自定义镜像到硬盘",
+      "低内存服务器安装系统",
+      "引导 Alpine 备份恢复硬盘"
     ],
-    "quickStart": "curl -O https://raw.githubusercontent.com/bin456789/reinstall/main/reinstall.sh || wget -O ${_##*/} $_\ncurl -O https://cnb.cool/bin456789/reinstall/-/git/raw/main/reinstall.sh || wget -O ${_##*/} $_\nbash reinstall.sh dd --img \"https://example.com/xxx.xz\"",
+    "quickStart": "curl -O https://raw.githubusercontent.com/bin456789/reinstall/main/reinstall.sh || wget -O ${_##*/} $_\nbash reinstall.sh debian 12",
     "categories": [
       "DevOps运维",
       "CLI工具"
@@ -9256,7 +9251,7 @@
       "Linux",
       "Windows"
     ],
-    "translatedAt": "2026-11-17T02:34:29.238Z"
+    "translatedAt": "2026-12-05T01:59:04.419Z"
   },
   "zhulu111/ComfyUI_Bxb": {
     "positioning": "一键将 ComfyUI 工作流转换为可支付变现的小程序",
@@ -9887,13 +9882,13 @@
   },
   "TriliumNext/Trilium": {
     "positioning": "开源层级笔记应用，专注构建大型个人知识库",
-    "summary": "Trilium Notes 是免费开源的跨平台层级笔记应用，支持任意深度的笔记树、富文本编辑、代码笔记、思维导图、关系图与地理地图等多种笔记类型。它可自托管同步服务器实现多端同步，提供脚本扩展、REST API、笔记加密与公开分享，性能可扩展至 10 万条以上笔记。本项目是原 Trilium 的社区延续版，可直接沿用现有数据库。",
+    "summary": "Trilium Notes 是免费开源的跨平台层级笔记应用，支持无限深度的笔记树、富文本编辑、代码笔记、思维导图、关系图谱和地理地图等多种笔记类型。数据本地优先存储，可自托管同步服务器实现多端同步，并提供笔记加密、公共分享、脚本扩展和 REST API 自动化，可流畅管理十万条以上笔记。桌面端之外还提供网页与移动端访问，支持 Evernote 和 Markdown 导入导出。",
     "scenarios": [
-      "搭建个人知识库与个人维基",
-      "自托管笔记服务器多端同步",
-      "技术文档与代码笔记管理",
-      "从 Evernote 或 Markdown 迁移",
-      "发布笔记为公开网页分享"
+      "搭建个人知识库",
+      "自托管多端笔记同步",
+      "网页内容剪藏与整理",
+      "公开发布分享个人笔记",
+      "加密保护隐私笔记"
     ],
     "quickStart": "见 README",
     "categories": [
@@ -9901,15 +9896,14 @@
       "自托管服务"
     ],
     "tags": [
-      "笔记应用",
-      "知识管理",
+      "笔记",
+      "知识库",
+      "个人Wiki",
       "自托管",
       "本地优先",
-      "Electron",
-      "知识图谱"
+      "多端同步"
     ],
-    "sourceHash": "574f5139034c6cee929698d1c50ce71c4b23bd56edd5e2277cfe3a2820cc34c1",
-    "translatedAt": "2026-11-15T23:30:09.903Z"
+    "translatedAt": "2026-12-05T01:59:04.075Z"
   },
   "wanghongenpin/proxypin": {
     "positioning": "开源免费的全平台 HTTP(S) 抓包调试工具",
@@ -12700,14 +12694,13 @@
     "translatedAt": "2026-10-21T17:54:30.224Z"
   },
   "ziishaned/learn-regex": {
-    "positioning": "通俗易懂的正则表达式入门教程",
-    "summary": "learn-regex 是一份广受欢迎的正则表达式学习指南，从基础匹配讲到元字符、捕获组、环视、标志位、贪婪与懒惰匹配及反向引用。每个示例都附有 regex101 在线测试链接，即学即练，并提供包括中文在内的十多种语言翻译版本。",
+    "positioning": "图文并茂的正则表达式免费教程，示例可在线验证",
+    "summary": "以图文方式系统讲解正则表达式，覆盖元字符、分组、环视断言、匹配标志、贪婪与懒惰匹配、反向引用及灾难性回溯等主题。每个示例都附 regex101 在线测试链接，方便边学边练，文末还配有练习题，并提供包括中文在内的 18 种语言翻译版本。",
     "scenarios": [
       "正则表达式零基础入门",
-      "表单校验规则编写参考",
-      "文本匹配替换日常速查",
-      "面试或复习知识点梳理",
-      "数据提取模式设计学习"
+      "正则语法快速查阅复习",
+      "编写校验规则前参考示例",
+      "准备技术面试刷正则练习"
     ],
     "quickStart": "见 README",
     "categories": [
@@ -12716,11 +12709,11 @@
     "tags": [
       "正则表达式",
       "教程",
-      "编程基础",
-      "文本处理",
-      "速查手册"
+      "编程学习",
+      "速查手册",
+      "免费资源"
     ],
-    "translatedAt": "2026-11-27T02:21:18.293Z"
+    "translatedAt": "2026-12-05T01:59:07.150Z"
   },
   "kingcos/JueJueZiGenerator": {
     "positioning": "网页版热梗文案生成器，一键生成绝绝子风格小作文",
@@ -13590,14 +13583,14 @@
     "translatedAt": "2026-10-21T17:55:44.201Z"
   },
   "ccfos/nightingale": {
-    "positioning": "自托管统一告警平台，支持多数据源并内置AI助手",
-    "summary": "Nightingale（夜莺）是开源自托管告警平台，将告警规则、事件处理和通知路由集中到一处，可直接查询 Prometheus、VictoriaMetrics、Elasticsearch、Loki、ClickHouse 等既有数据源，无需迁移现有采集与存储。内置 AI 助手可通过对话排查告警、生成规则与看板，并提供 MCP 服务器供外部智能体调用，同时支持业务分组权限与分布式规则评估。",
+    "positioning": "开源自托管监控告警平台，内置 AI 助手与 MCP 服务",
+    "summary": "Nightingale（夜莺）是开源自托管告警系统，可直接对接已有的 Prometheus、VictoriaMetrics、Elasticsearch、Loki、ClickHouse 等数据源，无需迁移数据或更换采集器。它将告警规则、事件处理和通知路由集中到一处，支持 Slack、PagerDuty 等多种通知渠道，并提供规则评估记录与通知送达追踪。项目还内置 AI 助手和 MCP 服务器，可通过对话排查告警、生成规则和仪表盘。",
     "scenarios": [
-      "统一管理多数据源告警规则",
-      "集中路由告警通知到多渠道",
-      "多团队分组权限告警治理",
-      "AI辅助排查告警根因",
-      "导入Prometheus规则平滑迁移"
+      "统一管理多数据源告警",
+      "替代 Alertmaster 集中告警路由",
+      "按业务组划分告警权限",
+      "AI 辅助排查告警根因",
+      "企业自建监控告警平台"
     ],
     "quickStart": "git clone https://github.com/ccfos/nightingale.git\ncd nightingale/docker/compose-bridge\ndocker compose up -d",
     "categories": [
@@ -13605,14 +13598,14 @@
       "自托管服务"
     ],
     "tags": [
-      "告警",
-      "监控",
+      "监控告警",
       "可观测性",
-      "AIOps",
+      "Prometheus",
+      "AI助手",
       "自托管",
-      "Prometheus"
+      "SRE"
     ],
-    "translatedAt": "2026-11-25T03:07:39.388Z"
+    "translatedAt": "2026-12-05T01:59:08.913Z"
   },
   "chai2010/advanced-go-programming-book": {
     "positioning": "《Go语言高级编程》开源图书，深入CGO与分布式等高阶主题",
@@ -15269,28 +15262,28 @@
     "translatedAt": "2026-11-07T22:53:42.711Z"
   },
   "harshsinghsv/swiftdl": {
-    "positioning": "开源多连接下载管理器，浏览器一键接管，断点续传极速下载",
-    "summary": "SwiftDL 是用 Rust + Tauri 构建的开源下载管理器，支持 Windows、macOS 和 Linux。它可将文件拆分到最多 32 个连接并行下载，动态分段重平衡，并直接写入最终文件、无需合并步骤。配合浏览器扩展可接管浏览器下载（保留登录态 Cookie），还支持视频站点与播放列表、种子/磁力链接、SHA-256 校验、队列限速以及 aria2 兼容的远程控制 API。",
+    "positioning": "开源多线程下载管理器，浏览器接管下载，断点续传不重来",
+    "summary": "SwiftDL 是用 Rust 和 Tauri 打造的跨平台下载管理器，可将单个文件拆分为最多 32 个连接同时下载，并直接写入最终文件，无需合并步骤。它每秒保存进度，崩溃或断网后可立即续传；配合浏览器扩展可接管浏览器下载（携带 Cookies），还支持视频网站下载、磁力链接、aria2 兼容 API 远程控制和手机二维码推送。安装包仅约 6 MB，无任何遥测，MIT 协议开源。",
     "scenarios": [
-      "大文件多连接加速下载",
-      "浏览器下载接管与增强",
-      "视频网站与播放列表下载",
-      "断网崩溃后续传下载",
-      "批量链接与镜像加速"
+      "大文件多线程加速下载",
+      "浏览器下载自动接管续传",
+      "视频网站视频与字幕保存",
+      "断网崩溃后恢复下载任务",
+      "手机远程推送下载链接"
     ],
-    "quickStart": "git clone https://github.com/harshsinghsv/swiftdl\ncd swiftdl\ncargo install tauri-cli --version \"^2\" --locked\ncd app/src-tauri && cargo tauri dev",
+    "quickStart": "git clone https://github.com/harshsinghsv/swiftdl\ncd swiftdl\ncargo install tauri-cli --version \"^2\" --locked\ncargo test --workspace\ncd app/src-tauri && cargo tauri dev",
     "categories": [
       "效率工具"
     ],
     "tags": [
       "下载管理器",
-      "多线程下载",
-      "断点续传",
-      "浏览器扩展",
       "Rust",
+      "Tauri",
+      "浏览器扩展",
+      "断点续传",
       "视频下载"
     ],
-    "translatedAt": "2026-11-27T02:21:05.713Z"
+    "translatedAt": "2026-12-05T01:58:41.975Z"
   },
   "hummingbot/hummingbot": {
     "positioning": "开源加密货币高频交易机器人框架，支持140+交易所",
@@ -15537,5 +15530,28 @@
       "NMEA"
     ],
     "translatedAt": "2026-12-03T20:16:24.960Z"
+  },
+  "linjiejim/ohmwork": {
+    "positioning": "交互式电子电路学堂，用能拖能调的仿真学电路",
+    "summary": "面向电子电路初学者的交互式在线课程，共 57 节课，从欧姆定律讲到射频与 PCB 设计，最后拆解 Arduino Uno、Raspberry Pi Pico、ESP32 三块真实开源开发板。每个概念配一个能拖动调节的小实验，参数一改，算式、曲线、波形同步变化，并辅以一分钟动画讲解和随堂小题。无需注册、手机可学，另附 12 个计算器、符号速查与术语表。",
+    "scenarios": [
+      "电子电路零基础系统入门",
+      "嵌入式开发前补电路基础",
+      "单片机硬件知识自学参考",
+      "课堂教学演示电路概念",
+      "随手查公式符号与计算器"
+    ],
+    "quickStart": "npm install\nnpm run dev    # http://localhost:5273",
+    "categories": [
+      "学习资源"
+    ],
+    "tags": [
+      "电子电路",
+      "交互式学习",
+      "仿真",
+      "硬件入门",
+      "开源课程"
+    ],
+    "translatedAt": "2026-12-05T01:58:44.327Z"
   }
 }
