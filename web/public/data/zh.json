@@ -1396,14 +1396,14 @@
     "translatedAt": "2026-11-24T04:23:23.176Z"
   },
   "xx025/carrot": {
-    "positioning": "AI 工具导航大全，按场景分类快速查找免费实用的 AI 资源",
-    "summary": "收录 AI 助手、智能搜索、Agent 自动化、模型 API、编程开发、图像音视频创作等数百个站点，按使用场景分为 12 个大类，方便查找和比较。每个站点标注免费额度、登录要求和网络条件等标记，帮助用户快速筛选合适的工具。",
+    "positioning": "AI 工具导航大全，按场景分类帮你快速找到好用资源",
+    "summary": "该项目以开源清单形式维护一份中文 AI 工具导航，收录智能助手、智能搜索、Agent、模型 API、开发工具、创作与办公应用等数百个站点，并按十余个使用场景分类整理。通过 🆕/⭐/😄/🔑/✈️ 等标记标注最近更新、推荐、免费、需登录、需国际网络等属性，便于快速筛选比较，可通过 ai55.cc 在线浏览。",
     "scenarios": [
-      "快速挑选合适的 AI 聊天助手",
-      "开发者查找模型 API 与算力服务",
-      "创作者寻找图像视频生成工具",
-      "对比免费 AI 工具使用额度",
-      "了解 AI 工具生态与资讯"
+      "寻找免费可用的 AI 聊天助手",
+      "按场景挑选创作与办公工具",
+      "开发者查找模型与 API 平台",
+      "对比国内外主流 AI 智能体",
+      "发现 AI 编程与自动化工具"
     ],
     "quickStart": "见 README",
     "categories": [
@@ -1411,13 +1411,13 @@
       "效率工具"
     ],
     "tags": [
-      "AI导航",
-      "工具合集",
+      "AI工具导航",
+      "资源合集",
       "ChatGPT",
-      "免费资源",
-      "智能助手"
+      "人工智能",
+      "效率工具"
     ],
-    "translatedAt": "2026-11-29T00:46:01.262Z"
+    "translatedAt": "2026-12-06T01:06:14.977Z"
   },
   "The-Vibe-Company/quivr": {
     "positioning": "开源内容流搜索引擎，将文档转为可检索知识与告警",
@@ -2448,29 +2448,28 @@
     "translatedAt": "2026-10-29T23:28:29.344Z"
   },
   "gauthierpiarrette/highball": {
-    "positioning": "苹果芯片 Mac 上运行 Windows 游戏的开源工具",
-    "summary": "Highball 是原生 macOS 应用（含 CLI），自动配置 Wine、DXMT、D3DMetal 和 DXVK，支持安装 Steam 或接入 Epic、GOG 游戏库。核心亮点是 CC0 开放兼容性数据库，提供逐游戏的渲染器结论、实测帧率和内核反作弊黑名单，让你在下载前就知道游戏能否运行。引擎由固定校验和的上游构建组装，补丁公开可复现，且不锁定单一 Wine 版本。",
+    "positioning": "在 Mac 上玩 Windows 游戏的开源 Wine 工具",
+    "summary": "Highball 是一款原生 macOS 应用（含 CLI），为 Apple Silicon Mac 自动配置 Wine、DXMT、D3DMetal 和 DXVK，一键安装 Steam 或接入 Epic、GOG 游戏库来运行 Windows 游戏。其核心特色是开放的 CC0 兼容性数据库：每款游戏都有经验证的渲染器结论、实际帧率和来源标注，并提前标记内核反作弊不可运行的游戏，下载前即可知道能不能玩。应用以 GPL-3.0 开源且无付费层，引擎由固定哈希校验的上游构建组装而成。",
     "scenarios": [
-      "在 Apple Silicon Mac 上玩 Windows 游戏",
-      "下载前查询游戏兼容性和实测帧率",
-      "统一管理 Steam、Epic、GOG 游戏库",
-      "命令行创建和管理 Wine 容器",
-      "为不同游戏切换图形渲染器"
+      "在 Mac 上玩 Windows 游戏",
+      "下载前查询游戏兼容性",
+      "接入 Epic 和 GOG 游戏库",
+      "避开反作弊锁死的游戏",
+      "命令行管理 Wine 环境"
     ],
-    "quickStart": "brew install --cask highball\ngit clone https://github.com/gauthierpiarrette/highball && cd highball\nswift build -c release",
+    "quickStart": "brew install --cask highball",
     "categories": [
-      "游戏娱乐"
+      "游戏娱乐",
+      "CLI工具"
     ],
     "tags": [
-      "Mac游戏",
       "Wine",
-      "Apple Silicon",
-      "兼容性数据库",
+      "苹果芯片",
+      "macOS 游戏",
       "Steam",
-      "图形转译"
+      "兼容性数据库"
     ],
-    "sourceHash": "647b689d1ef65b9453bf5747add809df5fc9556b325ab63b004f20427d4d21ad",
-    "translatedAt": "2026-11-14T23:13:29.921Z"
+    "translatedAt": "2026-12-06T01:06:20.751Z"
   },
   "Giammarco-Ferranti/deja": {
     "positioning": "zsh 智能命令预测补全工具，学习你的使用习惯",
@@ -2548,28 +2547,29 @@
     "translatedAt": "2026-12-01T09:02:06.761Z"
   },
   "hooosberg/AgentLimb": {
-    "positioning": "让任意 MCP 智能体驱动真实 Chrome 的本地控制扩展",
-    "summary": "AgentLimb 是一个 Chrome 扩展，为任何支持 MCP 协议的 AI 智能体提供真实浏览器控制能力。首次授权只需在侧边栏复制一条连接提示词，30 分钟内首个连接的 AI 自动获得信任，无需确认页面或配对码，全部通信 100% 本地完成。它支持后台标签页操作、多浏览器配置文件路由，内置 16 个浏览器工具，且零第三方依赖。",
+    "positioning": "本地 MCP 桥接，让 AI 代理操控真实 Chrome",
+    "summary": "AgentLimb 是 MIT 开源的 Chrome 扩展与 100% 本地 MCP 桥接器，让 Claude Code、Cursor、Codex 等任意 MCP 客户端操控你日常使用的 Chrome 浏览器，保留所有登录态和 Cookie。支持多标签页后台并发控制而不抢占前台焦点、多浏览器配置路由，以及无需系统文件对话框的原生后台上传。全程本地运行，无云端中继、无遥测，零 npm 运行时依赖。",
     "scenarios": [
-      "让 AI 智能体自动操作网页",
-      "AI 批量填表与页面信息读取",
-      "自动化浏览器调试与测试",
-      "多账号浏览器 AI 协同操作"
+      "AI 代理自动化网页操作",
+      "批量内容发布与表单填写",
+      "复用已登录会话执行任务",
+      "多账号多浏览器并行管理",
+      "网页调试与网络请求采集"
     ],
-    "quickStart": "node --version\nbash scripts/install.sh --client-name \"WorkBuddy\" --client-kind \"workbuddy\"\npowershell -ExecutionPolicy Bypass -File scripts/install.ps1 --client-name WorkBuddy --client-kind workbuddy\n# 然后在 chrome://extensions 开发者模式加载本扩展，并在侧边栏点击 Copy connection prompt 完成配对",
+    "quickStart": "node --version\nbash scripts/install.sh --client-name \"WorkBuddy\" --client-kind \"workbuddy\"\npowershell -ExecutionPolicy Bypass -File scripts/install.ps1 --client-name WorkBuddy --client-kind workbuddy\nnode bin/agentlimb.mjs status",
     "categories": [
       "人工智能",
       "效率工具"
     ],
     "tags": [
+      "浏览器自动化",
       "MCP",
       "Chrome扩展",
-      "浏览器自动化",
-      "AI智能体",
+      "AI代理",
       "本地优先",
-      "开发者工具"
+      "多标签页控制"
     ],
-    "translatedAt": "2026-11-29T00:45:49.856Z"
+    "translatedAt": "2026-12-06T01:05:52.727Z"
   },
   "34306/vphone-aio": {
     "positioning": "一键脚本在 Mac 上运行已越狱的 iOS 虚拟手机",
@@ -3535,29 +3535,29 @@
     "translatedAt": "2026-12-03T20:16:25.320Z"
   },
   "wavetermdev/waveterm": {
-    "positioning": "开源 AI 集成跨平台终端，支持持久 SSH 与远程文件预览",
-    "summary": "Wave Terminal 是一款支持 macOS、Linux 和 Windows 的开源终端，深度集成 AI 能力，可使用 OpenAI、Claude、Gemini 的 API 密钥，也可通过 Ollama、LM Studio 运行本地模型，无需注册账号。它支持断线自动重连的持久 SSH 会话，内置图形化编辑器和 Markdown、图片、PDF 等远程文件预览，并通过 wsh 命令系统实现本地与远程主机间的文件同步和工作区管理。",
+    "positioning": "AI 集成的开源跨平台终端，支持持久 SSH 远程工作流",
+    "summary": "Wave Terminal 是一款开源跨平台终端，内置 AI 助手，可接入 OpenAI、Claude、Gemini 等模型，也可通过 Ollama 运行本地模型，无需注册账号。它支持断线自动重连的持久 SSH 会话，可在终端内直接编辑和预览远程文件。拖拽式界面可自由组合终端块、编辑器、浏览器与 AI 面板，并借助 wsh 命令在本地与远程主机间同步文件。",
     "scenarios": [
-      "远程服务器运维与管理",
-      "终端内 AI 辅助调试分析",
-      "直接编辑和预览远程文件",
-      "多命令块并行监控工作区",
-      "本地大模型辅助开发"
+      "远程服务器开发与运维",
+      "终端内调用 AI 分析输出",
+      "本地与远程文件同步管理",
+      "多任务并行终端工作流",
+      "本地大模型辅助编程"
     ],
-    "quickStart": "见 README",
+    "quickStart": "见 README，可从 www.waveterm.dev/download 下载对应平台安装包",
     "categories": [
       "CLI工具",
-      "人工智能"
+      "效率工具"
     ],
     "tags": [
       "终端",
-      "AI集成",
+      "AI助手",
       "SSH",
       "跨平台",
-      "开发者工具"
+      "远程开发",
+      "开源"
     ],
-    "sourceHash": "fecf404523c302d7261465a3624891ddeacbe28819a14d787fbba79b022c23d3",
-    "translatedAt": "2026-11-14T23:13:46.856Z"
+    "translatedAt": "2026-12-06T01:05:59.535Z"
   },
   "manaflow-ai/cmux": {
     "positioning": "基于 Ghostty 的 macOS 终端，为 AI 编程代理提供标签管理通知",
@@ -3911,29 +3911,28 @@
     "translatedAt": "2026-11-13T00:38:10.992Z"
   },
   "BigDawnGhost/wenyi": {
-    "positioning": "AI 整书翻译工具，保障术语一致与全书连贯",
-    "summary": "Wenyi 是一款面向小说、社科专著等长篇文本的 AI 翻译工具，提供桌面端、CLI 和自托管 Web 三种形态。它通过章节摘要与全书梗概保持上下文连贯，自动提取并统一人名术语，支持润色、基于证据的全书审校和断点续翻。支持 EPUB、PDF、DOCX 等格式的输入输出，可保留原书排版样式并导出双语对照版本。",
+    "positioning": "整书语境的 AI 长文翻译工具，专译小说与专著",
+    "summary": "Wenyi 是一款面向小说、社科专著等长文本的 AI 翻译应用，提供桌面、CLI 和自托管 Web 三种使用形态。它通过章节摘要与全书梗概保持上下文连贯，自动收集人名术语并提示冲突，支持润色、全书审校、断点续译和双语版本导出。",
     "scenarios": [
-      "翻译小说等长篇文学作品",
-      "EPUB 电子书翻译保留排版",
-      "社科专著与叙事非虚构翻译",
-      "导出中英双语对照版本",
-      "长书翻译中断后续翻"
+      "翻译外文小说与文学作品",
+      "社科专著等长文翻译",
+      "PDF 电子书转译导出",
+      "自动化批量翻译书籍",
+      "译后审校与术语统一"
     ],
-    "quickStart": "uv tool install wenyi-cli\nwenyi models list\nexport DEEPSEEK_API_KEY=\"YOUR_DEEPSEEK_API_KEY\"\nwenyi translate book.epub",
+    "quickStart": "uv tool install wenyi-cli\nwenyi models list",
     "categories": [
       "人工智能",
       "效率工具"
     ],
     "tags": [
       "AI翻译",
-      "电子书翻译",
-      "术语一致性",
-      "EPUB",
-      "PDF翻译",
+      "书籍翻译",
+      "长文本",
+      "术语一致",
       "桌面应用"
     ],
-    "translatedAt": "2026-11-29T00:45:42.453Z"
+    "translatedAt": "2026-12-06T01:05:56.584Z"
   },
   "hanliang97/MatrixMedia": {
     "positioning": "多平台视频矩阵批量发布工具，支持GUI、CLI与AI编排",
@@ -4472,29 +4471,29 @@
     "translatedAt": "2026-11-30T01:30:48.601Z"
   },
   "colbymchenry/codegraph": {
-    "positioning": "为 AI 编程代理预索引代码知识图谱，本地运行大幅省 Token",
-    "summary": "CodeGraph 为 Claude Code、Cursor、Codex 等 AI 编程代理提供预构建的代码知识图谱，一次调用即返回相关符号源码、调用路径和影响范围，免去逐文件 grep 探索。基于 Rust 内核解析 20+ 种语言，文件变动时自动增量同步，全部数据留在本地 SQLite。官方基准测试显示平均减少约 62% Token、88% 工具调用。",
+    "positioning": "本地代码知识图谱，让AI代理一次调用获取精准上下文",
+    "summary": "CodeGraph 将代码库预构建为符号、调用边与依赖关系的知识图谱，通过 MCP 服务器供 Claude Code、Cursor、Codex 等 AI 编程代理查询，一次调用即返回相关源码、调用路径和影响范围。基于 Rust 内核解析 20 多种语言，文件变更时自动增量同步，全部数据存于本地 SQLite，不联网、无需 API 密钥。官方基准测试显示平均减少约 62% token、88% 工具调用，文件读取降为零。",
     "scenarios": [
-      "大型代码库的 AI 辅助开发",
-      "降低 AI 编程代理 Token 成本",
-      "分析调用链与代码变更影响",
-      "Monorepo 多服务代码探索",
-      "需数据不出本地的代码索引"
+      "大型代码库架构问题快速答疑",
+      "代码改动前的影响面分析",
+      "降低AI代理token与调用开销",
+      "CI中查找受变更影响的测试",
+      "追踪Web路由与处理函数关系"
     ],
-    "quickStart": "curl -fsSL https://raw.githubusercontent.com/colbymchenry/codegraph/main/install.sh | sh\n# 或 Windows PowerShell: irm https://raw.githubusercontent.com/colbymchenry/codegraph/main/install.ps1 | iex\n# 或 npm i -g @colbymchenry/codegraph\ncodegraph install\ncd your-project\ncodegraph init",
+    "quickStart": "curl -fsSL https://raw.githubusercontent.com/colbymchenry/codegraph/main/install.sh | sh\nnpm i -g @colbymchenry/codegraph\ncodegraph install\ncd your-project\ncodegraph init",
     "categories": [
       "人工智能",
       "效率工具"
     ],
     "tags": [
-      "AI编程",
-      "MCP",
-      "代码图谱",
-      "静态分析",
-      "本地索引",
-      "Claude Code"
+      "代码知识图谱",
+      "MCP服务器",
+      "AI编程代理",
+      "代码索引",
+      "影响分析",
+      "本地运行"
     ],
-    "translatedAt": "2026-11-29T00:45:45.809Z"
+    "translatedAt": "2026-12-06T01:06:00.038Z"
   },
   "BigPizzaV3/CodexPlusPlus": {
     "positioning": "AI 编程 Agent 统一管理与增强工具，内置本地模型网关",
@@ -4599,14 +4598,14 @@
     "translatedAt": "2026-10-27T23:04:13.172Z"
   },
   "yikart/AiToEarn": {
-    "positioning": "面向一人公司的 AI 内容创作、发布与变现智能体",
-    "summary": "AiToEarn 是一个 AI 内容营销智能体，覆盖内容创作、多平台分发、互动运营到变现结算的全链路。它支持一键发布到抖音、小红书、TikTok、YouTube 等 14+ 国内外主流平台，提供 CPS/CPE/CPM 三种变现模式，并可通过 MCP 协议接入 Claude、Cursor 等任意 AI 助手使用。",
+    "positioning": "AI 内容营销智能体，一站式内容创作、分发与变现平台",
+    "summary": "AiToEarn 是面向一人公司与内容创作者的 AI 营销智能体，围绕 Monetize、Publish、Engage、Create 四大能力构建完整变现链路。支持一键分发内容到抖音、小红书、快手、TikTok、YouTube 等 14+ 国内外主流平台，可通过 MCP 协议接入 Claude、Cursor 等 AI 助手，并支持 Docker 私有化部署。",
     "scenarios": [
-      "一键分发内容到多平台",
-      "AI 自动生成图文视频内容",
-      "自动回复评论与互动运营",
-      "接商家推广任务内容变现",
-      "矩阵账号批量生产内容"
+      "多平台一键分发内容",
+      "AI 批量生成图文视频素材",
+      "自动回复评论挖掘转化商机",
+      "AI 助手集成自动发布内容",
+      "私有化部署内容运营平台"
     ],
     "quickStart": "git clone https://github.com/yikart/AiToEarn.git\ncd AiToEarn\ndocker compose up -d",
     "categories": [
@@ -4617,11 +4616,11 @@
       "AI智能体",
       "内容营销",
       "多平台发布",
-      "小红书",
-      "抖音",
-      "MCP"
+      "自动化运营",
+      "MCP",
+      "自媒体变现"
     ],
-    "translatedAt": "2026-11-28T02:04:50.318Z"
+    "translatedAt": "2026-12-06T01:05:52.460Z"
   },
   "esengine/DeepSeek-Reasonix": {
     "positioning": "开源 AI 编程智能体，在终端读写代码并运行测试",
@@ -8333,54 +8332,54 @@
     "translatedAt": "2026-10-21T17:48:28.293Z"
   },
   "awesome-android-root/awesome-android-root": {
-    "positioning": "社区维护的安卓 Root 应用、模块与刷机知识库",
-    "summary": "Awesome Android Root 是一个人工精选的安卓 Root 知识库，收录 800+ 个 Root 应用及 Magisk、KernelSU、APatch、LSPosed（Xposed）模块，每条附源码链接、许可证和框架兼容徽标。项目还提供 Pixel、三星、小米、一加等主流机型的解锁 Bootloader 与刷 Root 分步教程，以及去广告、精简预装、Play Integrity 修复、救砖等实用指南。配套网站支持全站搜索并可作为 PWA 安装。",
+    "positioning": "Android Root 精选知识库，收录 800+ 应用模块与刷机指南",
+    "summary": "社区维护的 Android root 知识库，收录 800+ root 应用及 Magisk、KernelSU、APatch、LSPosed 模块，每条均标注来源、许可证和框架兼容徽章。配套提供主流机型的解锁与刷机教程、去广告、精简系统、Play Integrity 修复等常见问题的解决方案，并提供支持即时搜索的在线网站（可安装为 PWA）。",
     "scenarios": [
-      "挑选 Root 管理应用与模块",
-      "解锁 Bootloader 前查攻略",
-      "救砖与完整性校验排错",
-      "免 Root 实现类似功能",
-      "去广告与精简预装应用"
+      "Android 设备 root 入门学习",
+      "查找 Magisk/KernelSU 模块",
+      "解锁 Bootloader 与刷机参考",
+      "root 后故障排查与救砖",
+      "寻找无 root 替代方案"
     ],
     "quickStart": "见 README",
     "categories": [
-      "移动开发",
-      "学习资源"
+      "学习资源",
+      "移动开发"
     ],
     "tags": [
-      "安卓Root",
+      "Android",
+      "Root",
       "Magisk",
-      "KernelSU",
-      "LSPosed",
+      "Xposed模块",
       "刷机指南",
-      "Awesome清单"
+      "精选清单"
     ],
-    "translatedAt": "2026-11-29T00:45:50.462Z"
+    "translatedAt": "2026-12-06T01:06:00.416Z"
   },
   "vzhd1701/gridplayer": {
-    "positioning": "基于 MPV/VLC 的多视频同屏网格播放器",
-    "summary": "GridPlayer 是一款跨平台媒体播放器，可在可配置的网格布局中同时播放任意多个视频，底层由 MPV 或 VLC 驱动，支持几乎所有音视频格式。它借助 streamlink 和 yt-dlp 支持各类流媒体链接（YouTube、Twitch、IPTV 等），单个格子还能播放 m3u 播放列表、文件夹或 YouTube 播放列表。播放列表可保存每个视频的进度、音量、循环片段等设置，并集成 SponsorBlock 自动跳过 YouTube 视频中的赞助内容。",
+    "positioning": "支持多个视频同屏并排播放的跨平台媒体播放器",
+    "summary": "GridPlayer 是一款可同时播放多个视频的开源媒体播放器，基于 MPV 和 VLC 引擎，支持几乎所有音视频格式。借助 yt-dlp 和 Streamlink，它还能直接播放 YouTube、Twitch、IPTV 等流媒体地址，并通过 SponsorBlock 自动跳过赞助片段。播放列表可保存每个视频的进度、音量、循环区间等设置，适合视频对比、动作研究和教学演示。",
     "scenarios": [
-      "同时观看多路直播或监控画面",
-      "多个视频画面对比分析",
-      "IPTV 多频道并行收看",
-      "体育赛事多场比赛同看",
-      "多视频剪辑素材参考浏览"
+      "并排对比多机位或多条镜头",
+      "逐帧研究体育或舞蹈动作",
+      "同屏观看多个直播流",
+      "教学时同时展示多个视频片段",
+      "播放 YouTube 播放列表和 IPTV"
     ],
     "quickStart": "winget install -e --id vzhd1701.GridPlayer\nchoco install gridplayer\nscoop install gridplayer\nuv tool install gridplayer",
     "categories": [
-      "效率工具",
-      "游戏娱乐"
+      "游戏娱乐",
+      "效率工具"
     ],
     "tags": [
       "视频播放器",
       "多画面播放",
+      "流媒体",
+      "YouTube",
       "直播",
-      "视频流",
-      "MPV",
-      "VLC"
+      "跨平台"
     ],
-    "translatedAt": "2026-11-28T02:05:03.177Z"
+    "translatedAt": "2026-12-06T01:06:04.671Z"
   },
   "dgtlmoon/changedetection.io": {
     "positioning": "开源自托管的网页变更监控工具，变化即告警",
@@ -10279,29 +10278,29 @@
     "translatedAt": "2026-10-21T17:51:16.298Z"
   },
   "FluentRead/FluentRead": {
-    "positioning": "开源隐私优先的浏览器双语翻译插件与阅读工作台",
-    "summary": "FluentRead 是一款开源的双语翻译浏览器插件，在原网页旁展示译文，支持免费引擎、DeepL、OpenAI/Claude/Gemini 等主流 AI 及本地 Ollama 离线翻译。它还集成了 17 种格式文档翻译（含扫描版 PDF OCR）、PaddleOCR 漫画与图片翻译、本地 Whisper 视频会议字幕、生词本与 Anki 同步等功能。数据默认本地存储，云端翻译前自动脱敏敏感信息，支持端到端加密配置同步。",
+    "positioning": "隐私优先的开源浏览器双语翻译扩展，支持本地AI引擎",
+    "summary": "FluentRead 是一款开源的浏览器双语翻译插件，支持网页双语对照、划词翻译和智能高亮，可接入免费翻译引擎、DeepL、各大 AI 服务或本地 Ollama 等模型。除网页翻译外，还提供 19 种格式的文档翻译、漫画与图片翻译、视频双语字幕、生词本与 Anki 同步等语言学习功能。数据默认保存在本地，云端翻译前会自动脱敏敏感信息，兼顾隐私与体验。",
     "scenarios": [
-      "外文网页双语阅读",
-      "学术论文与文档翻译",
-      "漫画与图片连续翻译",
-      "视频与在线会议字幕",
-      "生词收藏与复习记忆"
+      "外文网页双语对照阅读",
+      "学术论文与长文档翻译",
+      "漫画生肉无缝连续阅读",
+      "视频与在线会议双语字幕",
+      "查词与生词本复习巩固"
     ],
-    "quickStart": "见 README",
+    "quickStart": "nvm install\ncorepack pnpm install --frozen-lockfile\ncorepack pnpm dev",
     "categories": [
       "效率工具",
-      "人工智能"
+      "学习资源"
     ],
     "tags": [
       "浏览器插件",
       "双语翻译",
-      "本地离线AI",
-      "漫画翻译",
-      "视频字幕",
-      "词汇学习"
+      "AI翻译",
+      "文档翻译",
+      "语言学习",
+      "隐私保护"
     ],
-    "translatedAt": "2026-11-29T00:45:59.807Z"
+    "translatedAt": "2026-12-06T01:06:08.854Z"
   },
   "BuilderIO/gpt-crawler": {
     "positioning": "爬取网站生成知识文件，快速打造自定义 GPT",
@@ -11023,16 +11022,16 @@
     "translatedAt": "2026-11-03T01:49:24.120Z"
   },
   "schollz/croc": {
-    "positioning": "任意两台电脑间安全点对点传文件的命令行工具",
-    "summary": "croc 是用 Go 编写的文件传输工具，可在任意两台电脑间安全传输文件和文件夹，基于 PAKE 实现端到端加密。支持断点续传、多文件传输、管道输入、二维码分享，无需本地服务器或端口转发。除命令行外还提供浏览器版、终端共享 croc ssh 以及可自建的中继服务。",
+    "positioning": "任意两台电脑间安全传输文件的命令行工具",
+    "summary": "croc 是一款用 Go 编写的开源文件传输工具，可在任意两台电脑间简单安全地传输文件和文件夹。它基于 PAKE 实现端到端加密，支持跨平台、多文件、断点续传，无需本地服务器或端口转发，并提供浏览器版本与 CLI 互通。",
     "scenarios": [
-      "跨平台设备间传输大文件",
-      "传输隐私敏感文件",
-      "服务器与本地互传文件",
-      "脚本中自动化传输文件",
-      "手机扫码接收文件"
+      "跨设备快速传输文件和文件夹",
+      "无公网 IP 环境下安全传文件",
+      "通过浏览器链接接收文件",
+      "远程协作时共享终端会话",
+      "脚本中通过管道传输数据"
     ],
-    "quickStart": "curl https://getcroc.com | bash\nbrew install croc\ngo install github.com/schollz/croc/v11@latest",
+    "quickStart": "brew install croc\ncroc send file.txt\ncroc code-phrase",
     "categories": [
       "CLI工具",
       "安全隐私"
@@ -11042,9 +11041,9 @@
       "端到端加密",
       "点对点",
       "跨平台",
-      "命令行"
+      "自托管"
     ],
-    "translatedAt": "2026-11-28T02:05:05.131Z"
+    "translatedAt": "2026-12-06T01:06:09.379Z"
   },
   "Code52/carnac": {
     "positioning": "Windows 键盘按键实时显示工具，适合演示与录屏",
@@ -13948,29 +13947,28 @@
     "translatedAt": "2026-11-13T00:42:04.672Z"
   },
   "excalidraw/excalidraw": {
-    "positioning": "手绘风格的开源虚拟白板，支持实时协作",
-    "summary": "Excalidraw 是一款手绘风格的开源虚拟白板，可绘制流程图、线框图等各类图表，支持无限画布、实时协作和端到端加密。它还能将 Mermaid 定义和表格数据转换为可继续编辑的图形，并支持导出 PNG、SVG 及开放格式的 .excalidraw 文件。除在线使用外，还提供 React 组件包和 CLI，便于嵌入自有应用或脚本化渲染。",
+    "positioning": "开源手绘风格虚拟白板，支持实时协作与端到端加密",
+    "summary": "Excalidraw 是一款开源虚拟白板，以手绘风格绘制图表、线框图和草图，提供无限画布、箭头吸附、Mermaid 转图、表格数据生成图表等丰富工具。线上版本支持实时协作、端到端加密与本地优先保存，也可通过 React 组件嵌入自己的应用，并支持导出 PNG、SVG。",
     "scenarios": [
       "绘制架构图与流程图",
-      "产品线框图原型设计",
+      "画产品线框图与原型草图",
       "团队实时协作头脑风暴",
-      "嵌入应用的画板组件",
-      "Mermaid 图表转可编辑图形"
+      "在 React 应用中嵌入白板",
+      "教学讲解与思路整理"
     ],
-    "quickStart": "npm install react react-dom @excalidraw/excalidraw\nyarn add react react-dom @excalidraw/excalidraw",
+    "quickStart": "npm install react react-dom @excalidraw/excalidraw\nyarn add react react-dom @excalidraw/excalidraw\npnpm add react react-dom @excalidraw/excalidraw",
     "categories": [
-      "设计资源",
-      "效率工具"
+      "效率工具",
+      "前端开发"
     ],
     "tags": [
       "白板",
+      "手绘风格",
       "图表绘制",
       "实时协作",
-      "手绘风格",
-      "React组件",
-      "端到端加密"
+      "线框图"
     ],
-    "translatedAt": "2026-11-28T02:05:10.229Z"
+    "translatedAt": "2026-12-06T01:06:18.128Z"
   },
   "guodongxiaren/README": {
     "positioning": "GFM 语法详解教程，教你写好 README",
@@ -14071,14 +14069,14 @@
     "translatedAt": "2026-11-14T00:29:23.470Z"
   },
   "hoochanlon/fq-book": {
-    "positioning": "讲解代理、VPN与网络封锁原理的开源电子书",
-    "summary": "《这本书能让你连接互联网》是一本聚焦上网方式与信息获取技巧的开源在线书籍，详细阐述代理、隧道、VPN的运作过程，并对地址端口封锁、缓存投毒、证书攻击、SSL阻断等网络封锁策略做原理解析。书中还收录了Git、终端、SSH等常见代理配置方法及各类上网软件的配置指引，基于docsify支持在线访问与本地部署。",
+    "positioning": "开源网络科普书，详解代理VPN原理与封锁机制",
+    "summary": "《这本书能让你连接互联网》系统讲解代理、隧道、VPN的运作过程，并对地址端口封锁、缓存投毒、证书攻击、SSL连接阻断等封锁策略做原理说明。书中还收录常见代理软件的上手配置、git与终端代理设置等实用技巧，基于docsify可在线或本地部署阅读。",
     "scenarios": [
       "学习代理与VPN工作原理",
-      "了解网络封锁的技术机制",
-      "配置Git与终端代理环境",
-      "排查证书错误与DNS问题",
-      "搭建个人在线知识文档"
+      "了解GFW封锁技术机制",
+      "快速上手代理软件配置",
+      "解决git与终端代理问题",
+      "搭建个人在线文档站点"
     ],
     "quickStart": "npm i docsify-cli -g\ndocsify init .\ndocsify serve",
     "categories": [
@@ -14087,13 +14085,13 @@
     ],
     "tags": [
       "科学上网",
-      "网络代理",
+      "代理",
       "VPN",
+      "网络原理",
       "docsify",
-      "电子书",
-      "网络原理"
+      "开源书籍"
     ],
-    "translatedAt": "2026-11-29T00:46:05.428Z"
+    "translatedAt": "2026-12-06T01:06:18.869Z"
   },
   "opensourcewin/opensourcewin.github.io": {
     "positioning": "开源运动宣言与中国开源开发者英雄榜网站",
