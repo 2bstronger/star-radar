@@ -1116,16 +1116,16 @@
     "translatedAt": "2026-11-05T00:29:23.720Z"
   },
   "nginx-proxy/nginx-proxy": {
-    "positioning": "Docker 容器自动化 Nginx 反向代理工具",
-    "summary": "nginx-proxy 在容器中运行 Nginx 和 docker-gen，自动为 Docker 容器生成反向代理配置。当容器启动或停止时自动更新配置并重载 Nginx，只需给容器设置 VIRTUAL_HOST 环境变量，即可按域名将请求路由到对应容器。",
+    "positioning": "Docker 容器自动化 Nginx 反向代理，随容器启停自动更新配置",
+    "summary": "nginx-proxy 通过 docker-gen 监听 Docker 容器的启停，自动生成 Nginx 反向代理配置并热重载。只需为容器设置 VIRTUAL_HOST 环境变量，即可按域名自动路由流量，无需手动维护 Nginx 配置文件。",
     "scenarios": [
-      "容器化 Web 服务统一域名入口",
-      "多容器多域名自动路由分发",
-      "微服务网关与流量转发",
-      "本地多站点开发环境搭建",
-      "动态上下线容器自动接入"
+      "单机多容器按域名分流",
+      "本地开发环境多站点代理",
+      "自托管服务的统一入口网关",
+      "容器频繁增减的动态路由",
+      "替代手工维护 Nginx 配置"
     ],
-    "quickStart": "docker run --detach \\\n    --name nginx-proxy \\\n    --publish 80:80 \\\n    --volume /var/run/docker.sock:/tmp/docker.sock:ro \\\n    nginxproxy/nginx-proxy:1.11\ndocker run --detach \\\n    --name your-proxied-app \\\n    --env VIRTUAL_HOST=foo.bar.com \\\n    nginx",
+    "quickStart": "docker run --detach \\\n    --name nginx-proxy \\\n    --publish 80:80 \\\n    --volume /var/run/docker.sock:/tmp/docker.sock:ro \\\n    nginxproxy/nginx-proxy:1.11\n\ndocker run --detach \\\n    --name your-proxied-app \\\n    --env VIRTUAL_HOST=foo.bar.com \\\n    nginx",
     "categories": [
       "自托管服务",
       "DevOps运维"
@@ -1135,11 +1135,9 @@
       "Nginx",
       "反向代理",
       "容器",
-      "自动化",
-      "服务发现"
+      "自动配置"
     ],
-    "sourceHash": "fa7e707051772fee778e82dda200c3bfba9945b6852f56088be0d8ce3d42ca6f",
-    "translatedAt": "2026-11-03T01:48:30.874Z"
+    "translatedAt": "2026-12-07T01:22:36.425Z"
   },
   "phodal/understand-prompt": {
     "positioning": "基于编程、绘画、写作的 AI 提示词探索与总结教程",
@@ -1269,14 +1267,14 @@
     "translatedAt": "2026-11-14T23:16:13.373Z"
   },
   "AI4Finance-Foundation/FinGPT": {
-    "positioning": "开源金融大语言模型，低成本微调赋能金融NLP",
-    "summary": "FinGPT 是 AI4Finance 基金会维护的开源金融大语言模型项目，提供金融情感分析、关系抽取、命名实体识别等多任务模型及配套指令微调数据集。基于 LoRA 轻量微调，单张 RTX 3090 即可训练，成本远低于 BloombergGPT，情感分析效果超越 GPT-4 微调。项目还提供 FinGPT-Forecaster 智能投顾演示，可基于新闻与财务数据预测股票走势。",
+    "positioning": "开源金融大语言模型，低成本微调金融AI",
+    "summary": "FinGPT 是 AI4Finance 基金会维护的开源金融大语言模型项目，采用 LoRA 轻量化微调技术，单张 RTX 3090 即可完成训练，成本远低于 BloombergGPT 等闭源方案。项目提供金融情感分析、股票走势预测（FinGPT-Forecaster）、关系抽取、命名实体识别等多任务模型及配套指令微调数据集，相关模型已在 HuggingFace 开放下载。",
     "scenarios": [
       "金融新闻情感分析",
       "股票走势预测研究",
-      "金融实体关系抽取",
+      "金融命名实体识别",
       "金融问答与研报摘要",
-      "智能投顾应用开发"
+      "低成本微调金融大模型"
     ],
     "quickStart": "git clone https://github.com/AI4Finance-Foundation/FinGPT.git\ncd FinGPT\npip install -r requirements.txt\npip install -e .",
     "categories": [
@@ -1286,12 +1284,10 @@
       "金融大模型",
       "情感分析",
       "LoRA微调",
-      "智能投顾",
-      "NLP",
-      "量化金融"
+      "量化投资",
+      "自然语言处理"
     ],
-    "sourceHash": "4cc66815568986551f54b59dfcf62f37220458c44f3b8427ec6e04c6905f76e2",
-    "translatedAt": "2026-10-25T22:01:07.917Z"
+    "translatedAt": "2026-12-07T01:22:40.924Z"
   },
   "ai-shifu/ChatALL": {
     "positioning": "同时向多个 AI 机器人提问，对比发现最佳答案的桌面客户端",
@@ -1719,14 +1715,14 @@
     "translatedAt": "2026-11-04T00:07:48.963Z"
   },
   "ShenSeanChen/waku-agent": {
-    "positioning": "可拥有的本地优先 AI 智能体框架，循环记忆评估开箱即用",
-    "summary": "Waku Agent 是一个本地优先的开源 AI 智能体框架，围绕运行循环、记忆、评估和常驻层等核心支柱构建。核心循环仅约 95 行 Python，记忆存为单个 SQLite 文件，内置确定性测试与 LLM 评审双轨评估机制。支持终端、仪表盘、Telegram、Slack 等网关常驻运行，事件先落盘再处理，崩溃不丢失状态。",
+    "positioning": "本地优先的开源 AI 智能体框架，代码透明可读",
+    "summary": "Waku Agent 是一个本地优先的 AI 智能体框架，核心循环仅约 95 行纯 Python，记忆基于单个 SQLite 文件，涵盖语义、情景与程序性三类记忆。内置确定性测试与 LLM 评审双轨评估、本地仪表盘可视化消息流转，并通过事件收件箱、定时器与审批实现常驻运行。支持 Anthropic、OpenAI、Gemini、DeepSeek 等多家模型，可经 Telegram、Slack 等网关接入。",
     "scenarios": [
-      "学习智能体架构与循环原理",
-      "搭建本地个人 AI 助理",
-      "构建团队共享记忆的助手",
-      "LLM 应用评估与 LLMOps 实践",
-      "接入 Telegram、Slack 常驻机器人"
+      "学习智能体架构与循环设计",
+      "搭建属于自己的个人 AI 助手",
+      "团队共享同一份智能体记忆",
+      "接入 Telegram、Slack 常驻机器人",
+      "本地运行智能体评估与追踪"
     ],
     "quickStart": "pip install waku-agent\nwaku\nwaku dashboard",
     "categories": [
@@ -1734,14 +1730,13 @@
       "学习资源"
     ],
     "tags": [
-      "AI智能体",
+      "智能体框架",
       "本地优先",
       "记忆系统",
       "LLM评估",
-      "常驻运行",
-      "Python"
+      "常驻运行"
     ],
-    "translatedAt": "2026-11-21T23:53:34.531Z"
+    "translatedAt": "2026-12-07T01:22:30.565Z"
   },
   "jev-chat/jev-chat-jarvis": {
     "positioning": "AI聊天辅助决策工具，读懂对方意图再帮你起草回复",
@@ -1945,14 +1940,14 @@
     "translatedAt": "2026-11-30T01:30:51.607Z"
   },
   "anywhere-labs/dsh-desktop": {
-    "positioning": "DeepSeek Harness 开源桌面客户端，万物皆插件",
-    "summary": "DSH Desktop 将 DeepSeek Harness 的本地 Web UI、Host 服务和插件系统集成到 Windows、macOS 和 Linux 原生桌面应用中，自动管理本地服务，无需安装 Node.js。项目内置插件市场和手机远程控制，遵循「一切皆插件」理念，桌面壳本身也作为插件与上游能力组合运行，是社区独立维护的开源项目。",
+    "positioning": "DeepSeek Harness 开源桌面客户端，一切皆插件",
+    "summary": "DSH Desktop 将 DeepSeek Harness 的本地 Web UI、Host 服务与插件系统集成到原生桌面应用，覆盖 Windows、macOS 和 Linux，无需安装 Node.js 即可开箱使用。桌面壳本身也作为一个 DSH 插件接入，与上游能力遵循同一套插件组合机制，并内置插件市场和手机远程控制。项目由社区独立维护，与深度求索无隶属关系。",
     "scenarios": [
-      "零环境一键使用 DSH 桌面端",
-      "系统托盘与原生窗口体验",
-      "手机远程发起和跟进任务",
-      "浏览安装管理 DSH 插件",
-      "开发桌面集成的 DSH 插件"
+      "在桌面端运行 DSH 智能体",
+      "手机远程控制电脑 Agent",
+      "可视化发现与安装插件",
+      "开发与桌面能力集成的插件",
+      "参与共建开放插件生态"
     ],
     "quickStart": "sudo apt install ./DSH-NEXT-<版本>-amd64.deb\nchmod +x DSH-NEXT-<版本>-x86_64.AppImage\ngit submodule update --init --recursive\ncorepack yarn install --immutable\ncorepack yarn dev",
     "categories": [
@@ -1964,9 +1959,9 @@
       "桌面客户端",
       "插件生态",
       "智能体",
-      "开箱即用"
+      "跨平台"
     ],
-    "translatedAt": "2026-11-17T02:33:26.522Z"
+    "translatedAt": "2026-12-07T01:22:42.094Z"
   },
   "qingjian-team/qingjian": {
     "positioning": "Rust 写的开源拼音输入法，本地离线成句，候选旁附外语译词",
@@ -5296,14 +5291,14 @@
     "translatedAt": "2026-12-01T09:02:29.318Z"
   },
   "PlayerYK/dmcheck": {
-    "positioning": "基于 WHOIS 与 RDAP 的免费域名可用性批量查询工具",
-    "summary": "dmcheck 是一个免费的域名可用性检查工具，输入关键词即可批量查询多个顶级域名的注册状态，结果通过 SSE 实时流式返回。它直连注册局 WHOIS 服务器（端口 43）并以 RDAP 作为回退，预配置 83 个 TLD、支持 1000+ 后缀，还提供域名详情面板、保留域名检测和可选的注册商价格对比。整个服务编译为单一 Go 二进制文件，部署简单。",
+    "positioning": "免费开源的域名可用性查询工具，支持多后缀与注册商比价",
+    "summary": "dmcheck 是用 Go 编写的域名可用性检查服务，输入关键词即可批量查询 15 个可自定义后缀的注册状态，结果通过 SSE 流式实时返回。它基于注册局 WHOIS 和 IANA 引导的 RDAP 查询，可展示注册商、注册日期、域名服务器等详情，并对可用域名对比 Cloudflare、Porkbun 等注册商的首年价格。前后端打包为单个二进制文件，支持 Redis 缓存与 IP 限流，可自托管部署。",
     "scenarios": [
-      "批量筛选可注册的域名",
-      "域名投资选品查询",
-      "查看域名注册详细信息",
-      "自建域名查询站点",
-      "为新项目挑选合适域名"
+      "批量查询域名是否可注册",
+      "挑选多后缀可用域名",
+      "对比各注册商首年价格",
+      "查看域名 WHOIS 注册详情",
+      "自托管私有域名查询服务"
     ],
     "quickStart": "go run .\ngo build -o dmcheck .\n./dmcheck",
     "categories": [
@@ -5314,11 +5309,11 @@
       "域名查询",
       "WHOIS",
       "RDAP",
-      "批量查询",
-      "自托管"
+      "域名比价",
+      "自托管",
+      "Go"
     ],
-    "sourceHash": "4b8ddd1d6786980349eafa119dd24818d823b2f053c6a23f5d3d2806431d438c",
-    "translatedAt": "2026-11-07T00:14:54.221Z"
+    "translatedAt": "2026-12-07T01:22:27.484Z"
   },
   "hacksider/Deep-Live-Cam": {
     "positioning": "仅需一张照片即可实现实时换脸与一键视频换脸的开源AI工具",
@@ -6276,29 +6271,29 @@
     "translatedAt": "2026-10-28T23:25:42.704Z"
   },
   "pranshuparmar/witr": {
-    "positioning": "一条命令溯源进程、端口、容器为何在运行的排查工具",
-    "summary": "witr 是一款进程溯源工具，通过单条命令将任意进程、端口、容器或文件追溯到启动它的完整因果链路，回答“它为什么在运行”这一核心问题。它以人类可读报告、稳定契约的 JSON 和交互式 TUI 面板三种形式输出结果，并为 AI 编码代理提供专门的退出码与指令集成。支持 Linux、macOS、Windows、FreeBSD 四大平台，可穿透 systemd、launchd、Docker、Podman、Kubernetes 等多种启动来源。",
+    "positioning": "一条命令追溯进程、端口、容器的启动来源",
+    "summary": "witr 是一个用 Go 编写的诊断工具，能将任意进程、端口、容器或文件追溯到启动它的完整因果链，直接回答\"它为什么在运行\"。支持 Linux、macOS、Windows 和 FreeBSD，输出人类可读报告、稳定的 JSON 或交互式 TUI 面板，并提供有意义的退出码，便于脚本、CI 流水线和 AI 编码代理集成。",
     "scenarios": [
       "排查端口被哪个进程占用",
-      "追踪进程由哪个服务启动",
-      "定位容器的宿主启动来源",
-      "事故响应快速厘清运行链路",
-      "脚本与 AI 代理自动化诊断"
+      "追踪进程的启动来源链",
+      "定位容器背后的宿主进程",
+      "CI 中诊断端口冲突与残留进程",
+      "AI 代理的进程诊断工具"
     ],
-    "quickStart": "curl -fsSL https://raw.githubusercontent.com/pranshuparmar/witr/main/install.sh | bash\nbrew install witr\nsudo apt install witr\nnpm install -g @pranshuparmar/witr\ngo install github.com/pranshuparmar/witr/cmd/witr@latest",
+    "quickStart": "curl -fsSL https://raw.githubusercontent.com/pranshuparmar/witr/main/install.sh | bash\nbrew install witr\nnpm install -g @pranshuparmar/witr\ngo install github.com/pranshuparmar/witr/cmd/witr@latest",
     "categories": [
       "CLI工具",
       "DevOps运维"
     ],
     "tags": [
-      "进程溯源",
+      "进程诊断",
       "故障排查",
       "容器",
-      "系统监控",
-      "终端工具",
-      "运维诊断"
+      "TUI",
+      "可观测性",
+      "系统管理"
     ],
-    "translatedAt": "2026-11-21T23:53:45.390Z"
+    "translatedAt": "2026-12-07T01:22:36.697Z"
   },
   "lyhxx/photography-station": {
     "positioning": "个人摄影作品展示站，支持 Live Photo 与 HDR 照片",
@@ -6605,24 +6600,26 @@
     "translatedAt": "2026-10-21T17:45:37.029Z"
   },
   "yetone/alma-releases": {
-    "positioning": "Alma 项目的官方版本发布归档仓库",
-    "summary": "该仓库专门用于归档 Alma 项目的发布版本，仓库内不进行任何讨论交流。如需反馈问题或了解更多项目信息，请访问官方站点 https://alma.now。",
+    "positioning": "Alma 的官方发布版本仓库，提供构建产物下载",
+    "summary": "该仓库托管 Alma 的官方发布构建版本，用户可在此获取各版本的构建产物。Bug 反馈与功能建议可通过官方 Discord 提交，回复较为及时。更多产品信息可访问官网 https://alma.now。",
     "scenarios": [
-      "获取 Alma 最新版本下载",
-      "查找历史版本发布记录",
-      "跟踪项目更新动态"
+      "下载 Alma 各版本构建产物",
+      "获取最新发布版本更新",
+      "反馈 Bug 与功能建议",
+      "关注项目版本发布动态"
     ],
     "quickStart": "见 README",
     "categories": [
       "其他"
     ],
     "tags": [
-      "版本发布",
-      "发布归档",
-      "Alma"
+      "发布版本",
+      "构建产物",
+      "Alma",
+      "版本下载",
+      "官方发布"
     ],
-    "sourceHash": "2597eaf48d5837677d5b8bd2790da5816f136a904ce77140d3587211412121f3",
-    "translatedAt": "2026-11-15T23:28:56.682Z"
+    "translatedAt": "2026-12-07T01:22:37.804Z"
   },
   "liyupi/ai-guide": {
     "positioning": "免费开放的 AI 知识库与 Vibe Coding 零基础教程",
@@ -7835,27 +7832,28 @@
     "translatedAt": "2026-12-05T01:58:53.007Z"
   },
   "GopeedLab/gopeed": {
-    "positioning": "基于 Go 与 Flutter 的多协议高速下载器，全平台可用",
-    "summary": "Gopeed 是一款开源高速下载器，支持 HTTP/HTTPS、FTP、HLS、BitTorrent、磁力链接和 ed2k 等多种协议，具备 DHT、选择性下载、做种限制等完整 BT 功能。界面由 Flutter 原生渲染，无 Electron 依赖，覆盖 Windows、macOS、Linux、Android、iOS 与网页端。支持 JavaScript 扩展、浏览器接管、REST API/CLI 自动化，并可通过 MCP 接口让 AI 助手用自然语言管理下载任务。",
+    "positioning": "开源高速下载器，支持 HTTP、BT、磁力、HLS 等多协议",
+    "summary": "Gopeed 是用 Golang 和 Flutter 构建的跨平台下载管理器，覆盖 Windows、macOS、Linux、Android、iOS 和 Web。它支持 HTTP/HTTPS、FTP、HLS、BitTorrent、磁力链接和 ed2k 协议，原生界面无 Electron 依赖，并提供浏览器扩展、JavaScript 插件、REST API 与 AI 代理集成能力。",
     "scenarios": [
+      "HTTP 多连接高速下载",
       "BT 种子与磁力链接下载",
-      "HTTP 大文件多线程下载",
-      "m3u8 视频下载与合并",
-      "浏览器一键接管下载任务",
-      "自托管网页端下载服务"
+      "m3u8 视频片段合并下载",
+      "浏览器接管下载任务",
+      "Docker 自托管下载服务"
     ],
-    "quickStart": "go install github.com/GopeedLab/gopeed/cmd/gopeed@latest",
+    "quickStart": "gopeed -D ./downloads https://example.com/demo.zip",
     "categories": [
-      "效率工具"
+      "效率工具",
+      "自托管服务"
     ],
     "tags": [
-      "下载器",
+      "下载工具",
       "多协议",
+      "BitTorrent",
       "跨平台",
-      "BT下载",
-      "Flutter"
+      "浏览器扩展"
     ],
-    "translatedAt": "2026-11-26T02:20:53.467Z"
+    "translatedAt": "2026-12-07T01:22:37.599Z"
   },
   "sjqzhang/go-fastdfs": {
     "positioning": "基于HTTP的分布式文件系统，免维护、易扩展",
@@ -14489,16 +14487,16 @@
     "translatedAt": "2026-10-21T17:57:04.784Z"
   },
   "go-gitea/gitea": {
-    "positioning": "轻量自托管的一体化 Git 代码托管与协作平台",
-    "summary": "Gitea 是用 Go 编写的自托管软件开发服务平台，集成 Git 代码托管、代码评审、Issue 跟踪、项目看板、Wiki、软件包仓库和 CI/CD，Actions 可兼容复用 GitHub Actions。得益于 Go 的跨平台特性，它可运行在 Linux、macOS、Windows 以及 x86、ARM、RISC-V 等多种架构上，部署资源占用低。",
+    "positioning": "轻量易部署的自托管一体化代码托管与协作平台",
+    "summary": "Gitea 是用 Go 编写的开源自托管软件开发服务平台，集 Git 托管、代码审查、issue 跟踪、项目看板、Wiki、包仓库和 CI/CD 于一体，CI 可直接复用 GitHub Actions。依托 Go 的跨平台能力，它可在 Linux、macOS、Windows 及多种 CPU 架构上运行，部署简单、资源占用低。",
     "scenarios": [
-      "企业内部私有代码托管",
-      "团队代码评审与协作",
-      "搭建 CI/CD 持续集成",
-      "私有软件包仓库管理",
-      "替代 GitLab 的轻量方案"
+      "企业内网搭建私有 Git 服务",
+      "团队自托管 CI/CD 流水线",
+      "轻量替代 GitHub/GitLab",
+      "低配服务器部署协作平台",
+      "集中托管私有软件包"
     ],
-    "quickStart": "./gitea web",
+    "quickStart": "./gitea web\n./gitea help",
     "categories": [
       "自托管服务",
       "DevOps运维"
@@ -14506,12 +14504,12 @@
     "tags": [
       "Git托管",
       "自托管",
-      "代码评审",
+      "代码审查",
       "CI/CD",
-      "团队协作"
+      "团队协作",
+      "Golang"
     ],
-    "sourceHash": "6686e741bc5045c82cc28d8ed6bbe5ffbb7012192a5dbf8c52616133f50e817a",
-    "translatedAt": "2026-11-15T23:31:23.719Z"
+    "translatedAt": "2026-12-07T01:22:56.927Z"
   },
   "zze326/ansible-deploy-kubernetes": {
     "positioning": "用 Ansible 一键部署二进制高可用 Kubernetes 集群（已停更）",

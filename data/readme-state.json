@@ -48,12 +48,14 @@
     "ShenSeanChen/waku-agent": {
       "active": true,
       "starredAt": "2026-10-21T09:13:31Z",
-      "fingerprint": "blob:e016974cb6843c97a447bbadfb575b45827d3d3d"
+      "fingerprint": "blob:004623ef56fbe636244701cf7554478533a00620",
+      "lastAttemptAt": "2026-12-07T01:22:15.741Z"
     },
     "anywhere-labs/dsh-desktop": {
       "active": true,
       "starredAt": "2026-10-21T07:02:56Z",
-      "fingerprint": "blob:c66a1dfe57c5b5fddbd0225cdd1654bc94398311"
+      "fingerprint": "blob:ea04d08645c0ea3f47fdbfa0a225a95c5d7ab11d",
+      "lastAttemptAt": "2026-12-07T01:22:15.824Z"
     },
     "wheresryan22/anatomy": {
       "active": true,
@@ -861,8 +863,8 @@
     "PlayerYK/dmcheck": {
       "active": true,
       "starredAt": "2026-04-13T07:05:44Z",
-      "newPending": false,
-      "fingerprint": "blob:47a7f26b48d01793487e01a0607de862e8bbac45"
+      "fingerprint": "blob:e2f133ccef40ed9a7d9b8c36f9cec118a8418392",
+      "lastAttemptAt": "2026-12-07T01:22:19.774Z"
     },
     "t42ji2ji/keyfarm": {
       "active": true,
@@ -1128,7 +1130,8 @@
     "pranshuparmar/witr": {
       "active": true,
       "starredAt": "2026-01-29T06:12:33Z",
-      "fingerprint": "blob:8072d53f8e79e89cb37b98b56757017fbd19cc57"
+      "fingerprint": "blob:11de2d628ab718bfc83c07e7d728827546584131",
+      "lastAttemptAt": "2026-12-07T01:22:20.998Z"
     },
     "nicejade/gpt-wordbook": {
       "active": true,
@@ -1199,8 +1202,8 @@
     "yetone/alma-releases": {
       "active": true,
       "starredAt": "2026-01-20T08:19:47Z",
-      "newPending": false,
-      "fingerprint": "blob:78865571efa549e271e6f065d422afafec67df43"
+      "fingerprint": "blob:0e7febf511716d82986b2fa1d925cfec9aca2459",
+      "lastAttemptAt": "2026-12-07T01:22:21.421Z"
     },
     "egoist/chatwise-releases": {
       "active": true,
@@ -1482,8 +1485,8 @@
     "GopeedLab/gopeed": {
       "active": true,
       "starredAt": "2025-03-20T12:42:00Z",
-      "fingerprint": "blob:b68fbd0d931afb5ea43bde8cd16fb3a9361580f2",
-      "lastAttemptAt": "2026-11-26T02:20:41.410Z"
+      "fingerprint": "blob:3fb23e2482fb30d935001637b432e1205a19d199",
+      "lastAttemptAt": "2026-12-07T01:22:23.758Z"
     },
     "monkeyWie/gopeed-extension-bilibili": {
       "active": true,
@@ -2373,8 +2376,8 @@
     "nginx-proxy/nginx-proxy": {
       "active": true,
       "starredAt": "2023-07-28T19:03:54Z",
-      "newPending": false,
-      "fingerprint": "blob:597bce83face65f623d761a6d630bbd338373bfc"
+      "fingerprint": "blob:ff85a7cfd5432b3c623a6822788280ef8c2d1efb",
+      "lastAttemptAt": "2026-12-07T01:22:31.284Z"
     },
     "nginx-proxy/acme-companion": {
       "active": true,
@@ -2415,8 +2418,8 @@
     "AI4Finance-Foundation/FinGPT": {
       "active": true,
       "starredAt": "2023-07-16T13:23:01Z",
-      "newPending": false,
-      "fingerprint": "blob:6210432880cacb4e8c773d5a2bb155b8f585e5ed"
+      "fingerprint": "blob:b2bd41e3497d92ecd1bf49d782abf4f50ca1c040",
+      "lastAttemptAt": "2026-12-07T01:22:31.463Z"
     },
     "ai-shifu/ChatALL": {
       "active": true,
@@ -3469,8 +3472,8 @@
     "go-gitea/gitea": {
       "active": true,
       "starredAt": "2021-12-27T04:20:03Z",
-      "newPending": false,
-      "fingerprint": "blob:d11344cbf5e99f6d7d2b93f18ebf7da242b42b4e"
+      "fingerprint": "blob:0dd584d239b9a8bffe8c005fa935a8d59bee66ad",
+      "lastAttemptAt": "2026-12-07T01:22:39.339Z"
     },
     "whyour/qinglong": {
       "active": true,
