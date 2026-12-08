@@ -1537,14 +1537,14 @@
     "translatedAt": "2026-10-21T17:35:48.565Z"
   },
   "langbot-app/LangBot": {
-    "positioning": "生产级多平台智能聊天机器人开发与部署平台",
-    "summary": "LangBot 是开源的生产级平台，用于将大语言模型接入各类即时通讯工具，快速构建、调试和上线 AI 机器人。一套代码即可接入 Discord、Telegram、Slack、微信、企业微信、QQ、飞书、钉钉等主流平台，并集成 OpenAI、Claude、DeepSeek、Dify、n8n、Ollama 等多种模型与编排工具。项目内置知识库 RAG、插件生态、MCP 协议支持和 Web 管理面板，具备访问控制、限流、敏感词过滤等生产级特性。",
+    "positioning": "生产级多平台 AI 智能机器人开发平台",
+    "summary": "LangBot 是一个开源的生产级平台，用于构建接入大模型的即时通讯机器人，一套代码即可部署到 Discord、Telegram、Slack、微信、QQ、飞书、钉钉等主流平台。它内置知识库（RAG）、可视化工作流编排和插件生态，深度集成 Dify、Coze、n8n 等工具，并提供 Web 管理面板与访问控制、限流、敏感词过滤等生产级能力。",
     "scenarios": [
-      "多平台部署智能客服机器人",
-      "接入企业微信与钉钉办公流程",
-      "QQ 与 Discord 社区群管理",
-      "基于知识库搭建问答助手",
-      "连接 Dify 与 n8n 自动化工作流"
+      "搭建企业知识库客服机器人",
+      "接入 n8n、Dify 工作流自动化",
+      "QQ、Discord 社群智能管理",
+      "多平台机器人统一运营监控",
+      "私有化部署本地大模型问答"
     ],
     "quickStart": "curl -fsSL https://langbot.app/install.sh | bash\nirm https://langbot.app/install.ps1 | iex\ngit clone https://github.com/langbot-app/LangBot\ncd LangBot/docker\ndocker compose --profile all up -d",
     "categories": [
@@ -1552,14 +1552,14 @@
       "自托管服务"
     ],
     "tags": [
-      "聊天机器人",
-      "大语言模型",
-      "Agent",
+      "机器人开发",
+      "大模型",
+      "多平台接入",
       "知识库",
-      "插件系统",
-      "即时通讯"
+      "插件生态",
+      "Agent编排"
     ],
-    "translatedAt": "2026-11-20T01:24:12.259Z"
+    "translatedAt": "2026-12-08T06:31:28.053Z"
   },
   "AprilNEA/AChat": {
     "positioning": "面向企业与团队的开源自托管 AI 对话协作平台",
@@ -1665,16 +1665,16 @@
     "translatedAt": "2026-10-21T17:36:06.317Z"
   },
   "jesseduffield/lazygit": {
-    "positioning": "终端里的 Git 图形界面，让复杂 Git 操作变简单",
-    "summary": "Lazygit 是一个运行在终端中的 Git 操作界面，用键盘快捷键即可完成暂存、提交、分支切换等日常操作。它将交互式 rebase、cherry-pick、bisect、worktree 等复杂命令可视化，支持按行暂存代码、从旧提交中抽取补丁、一键撤销操作，并可通过自定义命令扩展功能。",
+    "positioning": "终端里的 Git 图形化界面，让复杂 Git 操作变得简单",
+    "summary": "lazygit 是一个基于终端的 Git 可视化操作界面，无需死记命令行即可完成暂存、提交、变基等日常操作。它支持按行/块精细暂存、交互式变基、cherry-pick、bisect、worktree、自定义补丁等高级功能，并提供撤销/重做与可灵活定制的快捷键和自定义命令。",
     "scenarios": [
-      "按行暂存部分代码改动",
-      "简化交互式 rebase 操作",
-      "SSH 远程环境下管理仓库",
-      "bisect 定位引入 bug 的提交",
-      "多分支并行开发免 stash"
+      "终端内可视化操作 Git",
+      "交互式变基整理提交历史",
+      "按行或代码块精细暂存改动",
+      "用 bisect 快速定位问题提交",
+      "多分支并行开发管理"
     ],
-    "quickStart": "brew install lazygit\nsudo apt install lazygit\nsudo pacman -S lazygit\nchoco install lazygit\ngo install github.com/jesseduffield/lazygit@latest\nlazygit",
+    "quickStart": "brew install lazygit\ngo install github.com/jesseduffield/lazygit@latest\ncurl -fsSL https://raw.githubusercontent.com/jesseduffield/lazygit/HEAD/install.sh | sh",
     "categories": [
       "CLI工具",
       "效率工具"
@@ -1682,12 +1682,11 @@
     "tags": [
       "Git",
       "终端",
-      "TUI",
       "版本控制",
-      "命令行",
-      "开发者工具"
+      "命令行工具",
+      "TUI"
     ],
-    "translatedAt": "2026-11-30T01:31:05.557Z"
+    "translatedAt": "2026-12-08T06:31:38.475Z"
   },
   "tbxark/ChatGPT-Telegram-Workers": {
     "positioning": "无服务器部署的 ChatGPT Telegram 机器人",
@@ -2897,30 +2896,29 @@
     "translatedAt": "2026-11-14T00:25:30.858Z"
   },
   "JimmySadek/video-fetcher-to-markdown": {
-    "positioning": "把视频链接转为 Obsidian 知识笔记的 AI 智能体技能",
-    "summary": "便携式 AI 智能体技能，也可作为独立 Python 脚本使用，将 YouTube、Instagram、TikTok、X 等视频链接转成结构化的 Obsidian Markdown 笔记。YouTube 直接读取字幕，其他平台用本地 Whisper 转录并为短视频生成视频帧拼图，笔记内含完整元数据、可点击时间戳与章节，无需 API 密钥。",
+    "positioning": "把视频链接转为 Obsidian 结构化笔记的 AI 代理技能",
+    "summary": "开源 AI 代理技能，可将 YouTube、TikTok、Instagram、X、Vimeo 等视频链接转成带 YAML 元数据的 Obsidian Markdown 笔记，包含字幕或本地 Whisper 转录、章节、时间戳与创作者信息。支持无需 Whisper 的关键帧提取，适配 Claude Code、Codex、Cursor 等代理，也可直接命令行使用，且不需要任何 API 密钥。",
     "scenarios": [
-      "用 Obsidian 搭建视频知识库",
-      "归档 YouTube 课程与讲座",
-      "转录短视频并保留画面帧",
-      "为 Claude Code 等智能体装技能",
-      "导出 SRT、VTT 等格式字幕"
+      "构建视频知识库笔记",
+      "为 AI 编程代理扩展技能",
+      "转录无字幕短视频内容",
+      "提取图表与幻灯片画面",
+      "归档教程与播客素材"
     ],
-    "quickStart": "npx skills add JimmySadek/video-fetcher-to-markdown\npython3 scripts/fetch_transcript.py \"https://youtu.be/VIDEO_ID\"",
+    "quickStart": "npx skills add JimmySadek/video-fetcher-to-markdown\npython3 -m venv .venv\n.venv/bin/python -m pip install -r requirements.txt\n.venv/bin/python scripts/fetch_transcript.py --check-deps",
     "categories": [
       "人工智能",
       "效率工具"
     ],
     "tags": [
-      "Obsidian",
       "视频转录",
-      "字幕提取",
+      "Obsidian",
+      "AI代理技能",
+      "知识库",
       "Whisper",
-      "智能体技能",
-      "知识库"
+      "yt-dlp"
     ],
-    "sourceHash": "9c10454d5420ad71067c86786605c2ccaf9f5af197620c82ca4e7b7ad408ff8f",
-    "translatedAt": "2026-10-21T17:39:13.131Z"
+    "translatedAt": "2026-12-08T06:30:59.116Z"
   },
   "didriksg/Crisp": {
     "positioning": "macOS 菜单栏显示器控制工具，免费开源",
@@ -4243,30 +4241,28 @@
     "translatedAt": "2026-10-27T23:03:53.063Z"
   },
   "jackwener/OpenCLI": {
-    "positioning": "把任意网站变成 CLI，AI Agent 可操控登录浏览器",
-    "summary": "OpenCLI 是面向 AI Agent 的通用浏览器自动化 CLI，可将任意网站转换为确定性命令接口，支持导航、点击、填表、提取数据和截图。内置 100+ 站点适配器（Bilibili、知乎、小红书、Twitter 等），也可通过 opencli-browser 技能让 Claude Code、Cursor 等 Agent 复用你已登录的 Chrome 会话操作任意网页。所有命令默认输出 JSON，并支持 table、yaml、md、csv 等格式。",
+    "positioning": "把任意网站变成 CLI，AI 可操控登录浏览器",
+    "summary": "OpenCLI 是通用浏览器自动化 CLI，可将网站转换为人和 AI 代理都能使用的确定性命令接口，内置小红书、B站、知乎、Twitter 等 100+ 站点适配器。AI 代理安装 skill 后可借助登录态 Chrome 完成导航、点击、填表、数据提取，读取结构化 DOM 而非截图。命令默认输出 JSON，兼容 table/yaml/md/csv 格式，并支持插件扩展与媒体下载。",
     "scenarios": [
-      "AI Agent 自动化操作网页",
-      "命令行抓取登录站点数据",
-      "批量下载社媒图片视频",
-      "为新站点编写适配器",
-      "脚本与 CI 中提取网页数据"
+      "AI 代理操作登录态浏览器",
+      "抓取各平台热榜与内容数据",
+      "批量下载图片视频素材",
+      "自动填写表单与提取数据",
+      "为新网站编写 CLI 适配器"
     ],
-    "quickStart": "node --version\nnpm install -g @jackwener/opencli\nnpx skills add jackwener/opencli\nopencli doctor\nopencli list",
+    "quickStart": "npm install -g @jackwener/opencli\nopencli doctor\nnpx skills add jackwener/opencli",
     "categories": [
       "CLI工具",
       "人工智能"
     ],
     "tags": [
       "浏览器自动化",
-      "CLI工具",
-      "AI Agent",
+      "AI代理",
       "网页抓取",
-      "适配器",
-      "数据下载"
+      "Chrome扩展",
+      "命令行工具"
     ],
-    "sourceHash": "b217aed384400eded227796ffbaa1305e8d092779fdcab5ea30404f82045f454",
-    "translatedAt": "2026-11-07T22:54:36.794Z"
+    "translatedAt": "2026-12-08T06:31:00.447Z"
   },
   "daeuniverse/dae": {
     "positioning": "基于 eBPF 的 Linux 高性能透明代理分流方案",
@@ -4343,27 +4339,28 @@
   },
   "UniClipboard/UniClipboard": {
     "positioning": "本地优先、端到端加密的跨设备剪贴板同步工具",
-    "summary": "Unic（原名 UniClipboard）是支持 Windows、macOS、Linux、iOS、Android 和终端的剪贴板工作区，提供历史搜索、快速面板、自动标签、智能预览与插件扩展，可同步文本、图片、文件乃至整个文件夹。设备间点对点直连、端到端加密，无需账号、不依赖云端服务器。",
+    "summary": "Unic 是一款原生剪贴板工作区与跨设备同步工具，支持 Windows、macOS、Linux、iOS、Android 和终端，无需注册账号即可使用。它提供历史搜索、快捷面板、自动标签与链接预览，文本、图片和文件夹可在配对设备间 P2P 同步并端到端加密。采用 Go 内核加原生界面而非 Electron，并附带完整的 unic 命令行，支持 SSH、脚本调用和免配对的 6 位取件码传输。",
     "scenarios": [
-      "多设备间同步复制粘贴内容",
-      "搜索并复用历史剪贴板记录",
-      "通过终端或 SSH 传输剪贴板",
-      "隐私敏感环境的剪贴板同步",
-      "免配对临时发送文本和文件"
+      "多设备间实时同步剪贴板",
+      "敏感内容不经云传输",
+      "SSH 与脚本中操作剪贴板",
+      "临时发送文本或文件夹",
+      "搜索与管理复制历史"
     ],
-    "quickStart": "桌面端从 GitHub Releases 下载安装包；CLI 安装：\nnpm install -g @uniclipboard/cli",
+    "quickStart": "npm install -g @uniclipboard/cli",
     "categories": [
       "效率工具",
       "安全隐私"
     ],
     "tags": [
-      "剪贴板",
-      "跨设备同步",
+      "剪贴板同步",
+      "跨平台",
       "端到端加密",
+      "本地优先",
       "P2P",
-      "本地优先"
+      "命令行工具"
     ],
-    "translatedAt": "2026-11-30T01:30:50.614Z"
+    "translatedAt": "2026-12-08T06:31:11.179Z"
   },
   "jipika/WaifuX": {
     "positioning": "macOS 开源 ACG 一站式应用：壁纸、动漫与图标定制",
@@ -4441,29 +4438,29 @@
     "translatedAt": "2026-10-30T23:06:41.947Z"
   },
   "himomohi/AirTranslate": {
-    "positioning": "macOS 实时音频字幕与翻译工具，本地优先",
-    "summary": "AirTranslate 是一款开源 macOS 应用，可捕获 Mac 系统音频并进行实时转写与翻译，支持浮动字幕悬浮于其他应用之上。默认使用 Apple 本地语音识别与翻译引擎，无需联网和 API 密钥，也可选配 OpenAI、Gemini、Azure 等云端引擎，或下载本地 Hy-MT2 模型离线翻译。字幕样式可深度自定义，支持 transcript 保存与一键语言互换。",
+    "positioning": "macOS 实时音频字幕与翻译工具，本地优先保护隐私",
+    "summary": "AirTranslate 是一款开源 macOS 应用，可捕获 Mac 系统音频或麦克风输入，实时生成字幕并翻译，支持悬浮字幕覆盖在其他应用之上。默认使用 Apple 语音识别与翻译的本地优先模式，也可选配 OpenAI、Gemini、Azure 等云端引擎，API 密钥存储在 macOS 钥匙串中。",
     "scenarios": [
-      "外语会议实时字幕翻译",
-      "看外语视频听在线讲座",
-      "直播与访谈内容转写",
-      "无障碍字幕辅助聆听",
-      "多语言播客实时翻译"
+      "会议实时字幕与翻译",
+      "观看外语视频配字幕",
+      "讲座访谈实时记录",
+      "直播内容实时翻译",
+      "跨应用悬浮字幕"
     ],
     "quickStart": "./script/build_and_run.sh\n./script/build_and_run.sh --verify\nswift test",
     "categories": [
-      "效率工具",
-      "人工智能"
+      "人工智能",
+      "效率工具"
     ],
     "tags": [
       "macOS",
-      "实时翻译",
-      "语音转写",
-      "字幕",
-      "本地优先",
-      "开源"
+      "实时字幕",
+      "语音翻译",
+      "语音识别",
+      "悬浮字幕",
+      "本地优先"
     ],
-    "translatedAt": "2026-11-30T01:30:48.601Z"
+    "translatedAt": "2026-12-08T06:30:53.457Z"
   },
   "colbymchenry/codegraph": {
     "positioning": "本地代码知识图谱，让AI代理一次调用获取精准上下文",
@@ -4793,29 +4790,28 @@
     "translatedAt": "2026-10-21T17:42:44.424Z"
   },
   "cosmicstack-labs/mercury-agent": {
-    "positioning": "本地常驻的权限加固开源 AI 智能体，持久记忆多渠道接入",
-    "summary": "Mercury 是运行在自己机器上的开源 AI 智能体，可通过终端、Telegram、Discord、Slack、Signal 和本地 Web 面板访问同一个后台常驻进程。所有文件读写、命令执行和网络请求都经过可配置的权限系统与审批流程，并受每日 token 预算约束。内置约 50 个工具、本地 SQLite 持久记忆（Second Brain）、编码助手 Mercury Code 和可调度的专家机器人 Mercury Bots，支持多家模型服务商自动回退。",
+    "positioning": "跑在自己电脑上的个人 AI 代理，全天候多端可达",
+    "summary": "Mercury 是一款 MIT 开源的个人 AI 代理，在你自己的电脑上以后台服务 24/7 运行，能实际操作文件、Shell、Git、网页和 Google Workspace。它通过终端、桌面应用、手机以及 Telegram、Discord、Slack 等聊天渠道统一接入，内置三级权限模式与提示注入防御、每日 Token 预算和可编辑的长期记忆（Second Brain），支持 Anthropic、OpenAI、DeepSeek、Ollama 等 15+ 模型供应商。",
     "scenarios": [
-      "通过 Telegram 远程指挥任务",
-      "仓库内的结对编程助手",
-      "定时自动执行例行工作",
-      "搭建个人专属 AI 助理",
-      "多模型接入与成本管控"
+      "代码编写与仓库协作",
+      "深度调研并生成报告",
+      "定时自动化任务流水线",
+      "文件整理与系统自动化",
+      "通过聊天软件远程指挥"
     ],
-    "quickStart": "curl -fsSL https://mercuryagent.sh/install.sh | sh\nirm https://mercuryagent.sh/install.ps1 | iex\nnpm i -g @cosmicstack/mercury-agent\nmercury",
+    "quickStart": "curl -fsSL https://mercuryagent.sh/install.sh | sh\nnpm i -g @cosmicstack/mercury-agent\nmercury",
     "categories": [
       "人工智能",
-      "自托管服务"
+      "效率工具"
     ],
     "tags": [
       "AI智能体",
-      "自托管",
-      "权限控制",
-      "持久记忆",
-      "Telegram",
-      "编程助手"
+      "多渠道接入",
+      "权限安全",
+      "Token预算",
+      "记忆系统"
     ],
-    "translatedAt": "2026-11-30T01:30:53.677Z"
+    "translatedAt": "2026-12-08T06:31:05.103Z"
   },
   "YaoFANGUK/video-subtitle-remover": {
     "positioning": "基于AI的本地视频硬字幕与文本水印去除工具",
@@ -5118,28 +5114,28 @@
     "translatedAt": "2026-11-07T00:20:18.462Z"
   },
   "lzhgus/Capso": {
-    "positioning": "免费开源的 macOS 原生截图录屏工具",
-    "summary": "Capso 是用 Swift 6.0 和 SwiftUI 构建的开源 macOS 截图与录屏应用，定位为 CleanShot X 的免费原生替代品。它支持区域、全屏、窗口、滚动截图，MP4/GIF 录屏与摄像头画中画，内置标注编辑器、OCR 文字识别、划词翻译、截图历史和贴图置顶等功能，还可接入自己的 Cloudflare R2 存储实现一键云分享。核心能力以独立 SPM 包形式组织，方便在其他 Swift 项目中复用。",
+    "positioning": "开源免费的 macOS 截图录屏工具，CleanShot X 替代品",
+    "summary": "Capso 是用 Swift 6.0 和 SwiftUI 打造的原生 macOS 截图与录屏应用，支持区域、滚动截图，MP4/GIF 录制，摄像头画中画，OCR 识别与翻译，标注美化、贴图和历史记录等功能。核心能力拆分为独立 SPM 包（CaptureKit、AnnotationKit 等），可复用到自己的应用中，并支持接入自有 Cloudflare R2 存储进行云分享，永久免费。",
     "scenarios": [
-      "日常截图与快速标注",
-      "录制教学演示视频或 GIF",
-      "屏幕文字 OCR 提取与翻译",
-      "截图置顶对照参考",
-      "接入自有云存储分享截图"
+      "日常区域截图与标注美化",
+      "录制带摄像头画中画的教程",
+      "OCR 提取屏幕文字并翻译",
+      "长网页滚动截图拼接",
+      "GIF/MP4 录屏快速分享"
     ],
-    "quickStart": "brew install --cask capso",
+    "quickStart": "brew install --cask capso\nbrew install xcodegen\ngit clone https://github.com/lzhgus/Capso.git\ncd Capso\nxcodegen generate\nopen Capso.xcodeproj",
     "categories": [
       "效率工具"
     ],
     "tags": [
       "macOS",
       "截图",
-      "屏幕录制",
-      "OCR识别",
-      "图片标注",
-      "开源替代"
+      "录屏",
+      "OCR",
+      "标注",
+      "开源"
     ],
-    "translatedAt": "2026-11-24T04:22:58.568Z"
+    "translatedAt": "2026-12-08T06:31:10.993Z"
   },
   "browser-use/browser-harness": {
     "positioning": "让 AI 编码代理直接操控你已登录的真实 Chrome 浏览器",
@@ -5894,14 +5890,14 @@
     "translatedAt": "2026-11-10T02:22:47.342Z"
   },
   "microsoft/ai-agents-for-beginners": {
-    "positioning": "微软官方 AI 智能体开发入门课程，18 节课从零学起",
-    "summary": "微软推出的 AI 智能体（AI Agents）系统课程，共 18 节课，覆盖智能体设计模式、工具调用、Agentic RAG、多智能体协作、MCP 协议、上下文工程与安全部署等主题。每节课配有图文教程、视频讲解和基于 Microsoft Agent Framework 的 Python 代码示例，并提供 50 多种语言翻译版本。",
+    "positioning": "微软官方AI智能体开发入门课程，18节课从零构建智能体",
+    "summary": "微软开源的AI智能体系列课程，共18节课，涵盖智能体设计模式、工具调用、Agentic RAG、多智能体协作、MCP/A2A协议、上下文工程与安全部署等主题。每节课配有图文教程、视频和Python/.NET代码示例，基于Microsoft Agent Framework与Foundry，支持50多种语言翻译。",
     "scenarios": [
-      "系统入门 AI 智能体开发",
-      "学习智能体设计模式",
-      "实践 Agentic RAG 与多智能体",
-      "了解 MCP 等智能体协议",
-      "智能体生产部署与安全参考"
+      "AI智能体开发入门",
+      "系统学习智能体设计模式",
+      "掌握Agentic RAG与多智能体",
+      "了解MCP等智能体协议",
+      "准备智能体生产部署"
     ],
     "quickStart": "git clone --filter=blob:none --sparse https://github.com/microsoft/ai-agents-for-beginners.git\ncd ai-agents-for-beginners\ngit sparse-checkout set --no-cone '/*' '!translations' '!translated_images'",
     "categories": [
@@ -5910,13 +5906,13 @@
     ],
     "tags": [
       "AI智能体",
-      "微软官方",
-      "入门课程",
+      "微软课程",
+      "Agentic AI",
       "设计模式",
-      "Agentic RAG",
-      "MCP协议"
+      "Jupyter Notebook",
+      "MCP"
     ],
-    "translatedAt": "2026-11-17T02:33:36.582Z"
+    "translatedAt": "2026-12-08T06:31:11.276Z"
   },
   "SwanHubX/SwanLab": {
     "positioning": "开源AI训练跟踪与可视化平台，支持云端与自托管",
@@ -6699,53 +6695,52 @@
     "translatedAt": "2026-11-15T23:29:00.285Z"
   },
   "browser-use/browser-use": {
-    "positioning": "让大模型像人一样操作真实浏览器的开源AI智能体",
-    "summary": "browser-use 是开源浏览器智能体框架：用自然语言下达任务，模型即可在真实 Chrome 中完成点击、填表、导航等操作。支持任意 LLM、结构化输出、自定义工具、域名限制与敏感数据管理，提供 Python 库、CLI 和全托管云三种接入方式，MIT 协议开源。",
+    "positioning": "开源浏览器智能体，让 AI 像人一样操作真实浏览器",
+    "summary": "Browser Use 是开源浏览器智能体框架，模型通过编写 Python 并借助 Chrome DevTools Protocol 在真实浏览器中执行任务。支持任意 LLM，可连接本地浏览器或云端浏览器，提供 CAPTCHA 处理、域名限制、结构化输出、敏感数据管理等能力。提供 Python 库、CLI 和 MCP 三种使用方式，MIT 协议开源。",
     "scenarios": [
-      "自然语言驱动的网页自动化",
-      "网页数据抓取与信息提取",
-      "自动完成填表、预约等操作",
+      "网页数据抓取与采集",
+      "自动填表、预订等网页任务",
       "给编码智能体接入浏览器能力",
-      "网页任务的端到端验证"
+      "网页端到端自动化测试",
+      "批量重复性网页操作自动化"
     ],
-    "quickStart": "uv init --python 3.12 my-agent && cd my-agent\nuv add 'browser-use==1.0.9'\nuv run browser-use login\npython3 -m venv .venv && source .venv/bin/activate\npip install 'browser-use==1.0.9'\nbrowser-use login",
+    "quickStart": "uv init --python 3.12 my-agent && cd my-agent\nuv add 'browser-use==1.0.11'\nuv run browser-use login\n\npython3 -m venv .venv && source .venv/bin/activate\npip install 'browser-use==1.0.11'\nbrowser-use login",
     "categories": [
       "人工智能",
-      "效率工具"
+      "CLI工具"
     ],
     "tags": [
-      "AI智能体",
       "浏览器自动化",
-      "LLM",
+      "AI智能体",
       "网页抓取",
-      "Python",
-      "MCP"
+      "LLM",
+      "MCP",
+      "Playwright"
     ],
-    "translatedAt": "2026-11-30T01:30:54.170Z"
+    "translatedAt": "2026-12-08T06:31:01.812Z"
   },
   "MiroMindAI/MiroThinker": {
-    "positioning": "面向长程复杂任务的开源通用智能体模型",
-    "summary": "MiroThinker 是开源通用智能体模型系列，最新 2.0 preview 采用 35B 总参数、3B 激活的 MoE 架构，覆盖编程、知识工作与深度研究三类长程任务。项目配套 MiroFlow 智能体框架，提供工具集成、轨迹采集与基准评测套件，在 Terminal-Bench 2.1、BrowseComp 等基准上取得开源领先成绩。",
+    "positioning": "开源深度研究智能体，擅长复杂研究与预测任务",
+    "summary": "MiroThinker 是面向复杂研究与预测任务的开源深度研究智能体系列，支持 256K 上下文窗口与单任务最多 300 次工具调用。最新 1.7 版本在 BrowseComp、BrowseComp-ZH、GAIA 等基准上取得开源领先成绩，并配套提供智能体框架、基准评测与轨迹采集工具链。",
     "scenarios": [
-      "深度研究与网络信息检索",
-      "复杂编程任务自动化执行",
-      "知识型办公任务处理",
-      "智能体基准评测与复现",
-      "智能体训练轨迹数据采集"
+      "深度网络信息调研",
+      "复杂问题多步推理",
+      "金融预测与趋势研判",
+      "智能体基准评测复现",
+      "研究报告自动生成"
     ],
     "quickStart": "git clone https://github.com/MiroMindAI/MiroThinker\ncd MiroThinker\ncd apps/miroflow-agent\nuv sync\ncp .env.example .env\nuv run python main.py llm=qwen-3 agent=mirothinker_1.7_keep5_max200 llm.base_url=http://localhost:61002/v1",
     "categories": [
       "人工智能"
     ],
     "tags": [
-      "智能体",
       "深度研究",
+      "智能体",
       "开源模型",
-      "Agent框架",
       "基准评测",
-      "长程任务"
+      "搜索代理"
     ],
-    "translatedAt": "2026-11-30T01:30:56.813Z"
+    "translatedAt": "2026-12-08T06:31:04.912Z"
   },
   "code-yeongyu/oh-my-openagent": {
     "positioning": "终端 AI 编排代理，一条命令调度多模型完成任务",
@@ -6925,29 +6920,29 @@
     "translatedAt": "2026-11-13T00:39:37.861Z"
   },
   "tonyantony300/dashbeam": {
-    "positioning": "基于 P2P 的端到端加密文件直传工具，不经云端",
-    "summary": "DashBeam 是一款开源点对点文件传输工具，基于 Iroh 网络栈通过 QUIC 加密直连设备，文件不经云服务器存储，实测可跑满千兆带宽。支持 Windows、macOS、Linux、Android、CLI 和浏览器多端，具备断点续传、局域网自动发现、设备配对、传输中切换网络等特性，接收方扫码或点链接即可免安装接收。",
+    "positioning": "基于 P2P 直连的端到端加密文件传输工具，文件不经云端",
+    "summary": "DashBeam 是一款免费开源的文件传输工具，基于 Iroh P2P 网络栈，设备间通过加密 QUIC 直连传输，文件不存储在云端服务器。支持 Windows、macOS、Linux、Android、CLI 和网页端，提供断点续传、局域网自动发现、设备配对、传输中切换网络等能力，并支持自建中继服务器。",
     "scenarios": [
-      "跨设备大文件高速传输",
-      "局域网内免云端共享文件",
-      "远程向他人安全发送文件",
-      "替代网盘的隐私文件分享",
-      "手机与电脑间互传文件"
+      "跨设备大文件快速传输",
+      "局域网内免配置互传文件",
+      "隐私敏感文件加密传输",
+      "远程向他人分享大文件",
+      "自建中继的文件分发"
     ],
-    "quickStart": "见 README",
+    "quickStart": "见 README（从 GitHub Releases 下载对应平台安装包，或访问 app.dashbeam.net 网页版）",
     "categories": [
       "效率工具",
       "安全隐私"
     ],
     "tags": [
-      "点对点传输",
-      "文件共享",
+      "文件传输",
+      "P2P",
       "端到端加密",
-      "跨平台",
       "断点续传",
-      "隐私保护"
+      "跨平台",
+      "自建中继"
     ],
-    "translatedAt": "2026-11-30T01:30:55.186Z"
+    "translatedAt": "2026-12-08T06:31:16.830Z"
   },
   "erebe/wstunnel": {
     "positioning": "基于 WebSocket/HTTP2 的隧道工具，绕过防火墙与 DPI",
@@ -8877,30 +8872,29 @@
     "translatedAt": "2026-11-15T23:29:47.480Z"
   },
   "acmesh-official/acme.sh": {
-    "positioning": "纯 Shell 实现的 ACME 客户端，自动签发续期 SSL 证书",
-    "summary": "acme.sh 是一个完全用 Unix Shell 编写的 ACME 协议客户端，支持 Let's Encrypt、ZeroSSL、Google Public CA 等多种证书颁发机构，一条命令即可申请、续期和部署 SSL/TLS 证书。它无 Python 依赖，兼容 Bash、dash、sh，支持通配符、多域名和 ECC 证书，并集成了主流 DNS 服务商 API 实现全自动验证。项目已适配 Linux、macOS、BSD、Windows 等数十个平台。",
+    "positioning": "纯 Shell 编写的 ACME 客户端，自动签发续期 SSL 证书",
+    "summary": "acme.sh 是一个纯 Shell 实现的 ACME 协议客户端，支持 Let's Encrypt、ZeroSSL、Google Trust Services 等多种证书颁发机构，可自动完成证书的申请、续期和部署。它兼容 bash/dash/sh，无 Python 依赖，无需 root 权限，支持通配符、SAN、ECC 证书，并集成了主流 DNS 服务商 API 实现自动验证。安装后自动创建定时任务，默认每 30 天续期证书并重载 Web 服务。",
     "scenarios": [
-      "为 Nginx/Apache 网站自动签发证书",
-      "通过 DNS API 签发通配符证书",
-      "路由器 NAS 等无 Python 环境签证书",
-      "定时任务自动续期并重载服务",
-      "给多域名内网服务批量签发证书"
+      "为 Nginx/Apache 自动签发证书",
+      "通配符证书自动化申请",
+      "无 Python 环境的服务器部署",
+      "DNS API 集成无人值守续期",
+      "路由器等嵌入式设备证书管理"
     ],
     "quickStart": "curl https://get.acme.sh | sh -s email=my@example.com\nacme.sh --issue -d example.com -w /home/wwwroot/example.com",
     "categories": [
       "安全隐私",
-      "DevOps运维"
+      "自托管服务"
     ],
     "tags": [
       "SSL证书",
       "Let's Encrypt",
-      "ACME",
-      "证书自动化",
-      "HTTPS",
-      "Shell脚本"
+      "ACME协议",
+      "Shell脚本",
+      "自动续期",
+      "通配符证书"
     ],
-    "sourceHash": "51df6902d111823fee60a4fe380113a4ad216e300df6b9099f09e3f7a1a48f0b",
-    "translatedAt": "2026-11-15T23:29:44.680Z"
+    "translatedAt": "2026-12-08T06:31:32.943Z"
   },
   "infrost/DeeplxFile": {
     "positioning": "免费无大小限制的跨平台文件翻译工具",
@@ -9301,30 +9295,29 @@
     "translatedAt": "2026-11-28T02:04:58.188Z"
   },
   "RubyMetric/chsrc": {
-    "positioning": "全平台通用换源工具，一条命令切换软件镜像源",
-    "summary": "chsrc 是用 C11 编写的全平台换源工具，支持 Linux、Windows、macOS、BSD、Android 等系统及多种 CPU 架构，可对 65+ 编程语言包管理器、操作系统和软件自动测速并切换到最快镜像源。它同时是一个 MVC 风格的换源框架，无需精通 C 语言即可编写新的换源 recipe。",
+    "positioning": "全平台通用换源工具，一条命令切换最快镜像源",
+    "summary": "chsrc 是用 C11 编写的开源换源命令行工具，支持 Linux、Windows、macOS、BSD、Android 等系统和多种 CPU 架构，可对 65+ 种编程语言包管理器、操作系统和软件一键换源。它会自动测速挑选最快镜像站，也支持项目级、用户级、系统级三种换源范围。同时它也是一个换源框架，无需精通 C 语言即可编写新的 recipe。",
     "scenarios": [
-      "为 pip、npm 等包管理器换源",
-      "切换 Ubuntu、Arch 等系统源",
-      "自动测速挑选最快镜像站",
-      "为 brew、docker 等软件换源",
-      "Termux 等移动端环境换源"
+      "pip、npm、cargo 等开发环境换源",
+      "Linux 系统一键切换国内镜像源",
+      "Docker、Homebrew 等软件换源",
+      "新装系统后批量配置镜像源",
+      "Android/Termux 设备换源加速"
     ],
-    "quickStart": "curl https://chsrc.run/posix | bash\nbrew install chsrc\nscoop install chsrc\nwinget install RubyMetric.chsrc\nchsrc set ruby",
+    "quickStart": "curl https://chsrc.run/posix | bash\nbrew install chsrc\nscoop install chsrc\nwinget install RubyMetric.chsrc\nchsrc set python\nchsrc set node",
     "categories": [
       "CLI工具",
       "DevOps运维"
     ],
     "tags": [
       "换源",
-      "镜像站",
+      "镜像源",
       "命令行工具",
-      "包管理器",
+      "包管理",
       "跨平台",
       "C语言"
     ],
-    "sourceHash": "c31ca3b1138b48f40689231acaa46e9df3d8aecb6ba4a671eaf81e4c42f9ea1d",
-    "translatedAt": "2026-11-14T00:27:54.223Z"
+    "translatedAt": "2026-12-08T06:31:25.131Z"
   },
   "Lakr233/Asspp": {
     "positioning": "跨区多账号 App Store 管理器，免登出下载 IPA",
@@ -9548,16 +9541,16 @@
     "translatedAt": "2026-10-21T17:50:19.458Z"
   },
   "llaoj/gcopy": {
-    "positioning": "浏览器即用的跨设备剪贴板同步服务，支持文本截图与文件",
-    "summary": "GCopy 是一个跨平台剪贴板同步服务，可在不同设备间同步文本、截图和文件，纯浏览器使用，无需安装任何客户端。服务端是内嵌前端的单个 Go 二进制，无数据库、数据仅存内存并在 24 小时后自动过期，可一键开启 AES-256-GCM 端到端加密，支持 Docker 自托管，也能用 curl 在 SSH/终端中直接推送或拉取剪贴板。",
+    "positioning": "免客户端跨设备剪贴板同步，支持文本、截图与文件",
+    "summary": "GCopy 是一个可自托管的跨平台剪贴板同步服务，通过浏览器即可在 macOS、Windows、Linux 与手机之间同步文本、截图和多文件，无需安装客户端。设备间用 8 位令牌配对，可跨隔离网段、VPN 和移动网络使用，并支持一键开启 AES-256-GCM 端到端加密。服务端是单个 Go 二进制文件，数据仅存内存、24 小时自动过期，还能通过 curl 在 SSH 终端直接推送或拉取剪贴板内容。",
     "scenarios": [
-      "多设备间同步文本与截图",
-      "SSH 服务器与本地互传内容",
-      "跨网段隔离网络共享文件",
+      "多设备间复制粘贴文本截图",
+      "SSH 服务器与本地终端传内容",
+      "跨网段办公环境传文件",
       "手机与电脑互传截图文件",
-      "自托管私有剪贴板服务"
+      "隐私内容的端到端加密同步"
     ],
-    "quickStart": "# 在线使用：两台设备打开 https://gcopy.link，用相同 8 位 token 登录\n# SSH/终端推送与拉取\ncat app.log | curl -fsSL https://gcopy.link/api/v1/clipboard -H \"Authorization: Bearer YOUR_TOKEN\" --data-binary @-\ncurl -fsSL https://gcopy.link/api/v1/clipboard -H \"Authorization: Bearer YOUR_TOKEN\"\n# 自托管（Docker）\ncurl -sSL https://raw.githubusercontent.com/llaoj/gcopy/main/scripts/gen-cert.sh | bash\ndocker run -d \\\n  --name gcopy \\\n  --restart unless-stopped \\\n  -p 3375:3375 \\\n  -v $(pwd)/cert.pem:/cert.pem:ro \\\n  -v $(pwd)/key.pem:/key.pem:ro \\\n  -e GCOPY_TLS_CERT_FILE=/cert.pem \\\n  -e GCOPY_TLS_KEY_FILE=/key.pem \\\n  llaoj/gcopy:latest",
+    "quickStart": "cat app.log | curl -fsSL https://gcopy.link/api/v1/clipboard -H \"Authorization: Bearer YOUR_TOKEN\" --data-binary @-\ncurl -fsSL https://gcopy.link/api/v1/clipboard -H \"Authorization: Bearer YOUR_TOKEN\"\ndocker run -d \\\n  --name gcopy \\\n  --restart unless-stopped \\\n  -p 3375:3375 \\\n  -v $(pwd)/cert.pem:/cert.pem:ro \\\n  -v $(pwd)/key.pem:/key.pem:ro \\\n  -e GCOPY_TLS_CERT_FILE=/cert.pem \\\n  -e GCOPY_TLS_KEY_FILE=/key.pem \\\n  llaoj/gcopy:latest",
     "categories": [
       "自托管服务",
       "效率工具"
@@ -9567,10 +9560,9 @@
       "跨平台",
       "自托管",
       "文件传输",
-      "截图同步",
       "端到端加密"
     ],
-    "translatedAt": "2026-11-30T01:31:08.474Z"
+    "translatedAt": "2026-12-08T06:31:19.294Z"
   },
   "tl-open-source/tl-rtc-file": {
     "positioning": "WebRTC P2P 文件传输与流媒体工具，支持自部署",
@@ -10030,16 +10022,16 @@
     "translatedAt": "2026-11-15T23:30:01.101Z"
   },
   "clash-verge-rev/clash-verge-rev": {
-    "positioning": "基于 Tauri 的 Clash Meta 跨平台桌面代理客户端",
-    "summary": "Clash Verge Rev 是 Clash Verge 的延续项目，基于 Rust 与 Tauri 2 构建的 Clash Meta（mihomo）图形客户端，支持 Windows、macOS 和 Linux。内置 mihomo 内核并可切换 Alpha 版本，支持系统代理与守卫、TUN 虚拟网卡模式、配置文件 Merge/Script 增强、可视化节点与规则编辑，以及 WebDav 配置备份同步。不收集任何用户数据，配置与日志仅保存在本地。",
+    "positioning": "基于 Tauri 的 Clash Meta 跨平台代理图形客户端",
+    "summary": "Clash Verge Rev 是 Clash Verge 的延续项目，基于 Rust 与 Tauri 2 构建，支持 Windows、macOS 和 Linux。内置 mihomo（Clash.Meta）内核并可切换 Alpha 版本，提供系统代理与守卫、TUN 虚拟网卡模式、可视化节点与规则编辑、配置 Merge/Script 增强及 WebDav 备份同步。项目不收集任何用户数据，配置与日志仅保存在本地。",
     "scenarios": [
-      "Windows/macOS/Linux 桌面代理管理",
-      "TUN 模式全局接管网络流量",
-      "可视化编辑代理节点与分流规则",
-      "WebDav 多设备配置备份同步",
-      "日常轻量级代理客户端使用"
+      "跨平台系统代理与 TUN 管理",
+      "可视化编辑代理节点与规则",
+      "多订阅配置管理与增强",
+      "WebDav 备份同步代理配置",
+      "自定义主题与托盘图标"
     ],
-    "quickStart": "见 README（安装需到 GitHub Releases 页面下载对应平台安装包，支持 Windows x64/x86、Linux x64/arm64 和 macOS 11+）",
+    "quickStart": "见 README",
     "categories": [
       "安全隐私"
     ],
@@ -10051,7 +10043,7 @@
       "跨平台",
       "桌面应用"
     ],
-    "translatedAt": "2026-11-24T14:16:11.480Z"
+    "translatedAt": "2026-12-08T06:31:39.329Z"
   },
   "inancgumus/learngo": {
     "positioning": "1000+ 手工编写的 Go 示例、练习与测验，边做边学 Go",
@@ -11216,14 +11208,14 @@
     "translatedAt": "2026-10-21T17:52:28.900Z"
   },
   "windvalley/gossh": {
-    "positioning": "Go 编写的高并发 SSH 批量运维工具，比 Ansible 快 10 倍",
-    "summary": "GoSSH 是用 Go 编写的高性能、高并发 SSH 工具，可高效管理上万台 Linux 服务器集群，实测性能比 Ansible 快约 10 倍。支持远程执行命令与脚本、文件推送与抓取、主机清单分组、多种认证方式、sudo 切换用户、危险命令黑名单及 vault 加密等特性，并提供彩色、JSON、静默等多种输出模式。",
+    "positioning": "高并发 SSH 批量运维工具，比 Ansible 快十倍",
+    "summary": "GoSSH 是用 Go 编写的高性能、高并发 SSH 工具，可高效管理数万台 Linux 服务器集群，基准测试中执行速度约为 Ansible 的 10 倍。支持执行命令、运行脚本、推送与拉取文件四类任务，内置主机清单分组、多种认证方式自动探测、sudo 提权、危险命令黑名单和 vault 加密等特性，兼顾性能与易用性。",
     "scenarios": [
       "批量执行远程命令",
-      "批量分发脚本与文件",
-      "从远程主机抓取文件",
       "大规模服务器集群运维",
-      "SRE/系统管理员日常运维"
+      "批量分发与回收文件",
+      "多 IDC 服务器巡检",
+      "替代 Ansible 加速批量任务"
     ],
     "quickStart": "git clone --depth 1 https://github.com/windvalley/gossh\ncd gossh\nmake && make install",
     "categories": [
@@ -11233,13 +11225,12 @@
     "tags": [
       "SSH",
       "批量运维",
-      "高并发",
       "自动化",
+      "高并发",
       "Go",
       "DevOps"
     ],
-    "sourceHash": "8bac89b366cc09d8caaf0ff710bc124968276e818d7c4dbb7432b1aa2376f0a5",
-    "translatedAt": "2026-10-21T17:52:30.146Z"
+    "translatedAt": "2026-12-08T06:32:03.942Z"
   },
   "Significant-Gravitas/AutoGPT": {
     "positioning": "开源 AI 智能体平台，用专家团队自动完成日常任务",
@@ -12415,14 +12406,14 @@
     "translatedAt": "2026-10-21T17:54:09.422Z"
   },
   "angristan/wireguard-install": {
-    "positioning": "在 Linux 服务器上一键部署 WireGuard VPN 的 Shell 脚本",
-    "summary": "该项目是一个 Bash 脚本，可在 Linux 服务器上自动安装并配置 WireGuard VPN，包括内核模块、工具、systemd 服务和客户端配置文件。客户端流量经加密隧道转发并通过服务器 NAT 出网，支持 IPv4 和 IPv6。再次运行脚本即可添加或删除客户端。",
+    "positioning": "在 Linux 服务器上一键搭建 WireGuard VPN 的脚本",
+    "summary": "一个 Bash 脚本，可在 Ubuntu、Debian、Fedora、Arch 等主流 Linux 发行版上快速安装并配置 WireGuard VPN，支持 IPv4/IPv6 双栈与 NAT 转发。通过交互式向导或 install 子命令完成部署，可随时添加、列出和吊销客户端，并自动创建 systemd 服务持久运行。",
     "scenarios": [
-      "自建专属 VPN 服务器",
-      "公共网络下保护上网隐私",
-      "以服务器 IP 出网访问网络",
-      "多设备分发客户端配置",
-      "IPv4/IPv6 双栈网络环境"
+      "自建私人 VPN 服务器",
+      "公共 Wi-Fi 下加密上网流量",
+      "借助服务器 IP 隐藏真实地址",
+      "集中管理多设备客户端配置",
+      "无人值守自动化部署 VPN"
     ],
     "quickStart": "curl -O https://raw.githubusercontent.com/angristan/wireguard-install/master/wireguard-install.sh\nchmod +x wireguard-install.sh\n./wireguard-install.sh",
     "categories": [
@@ -12430,15 +12421,14 @@
       "自托管服务"
     ],
     "tags": [
-      "WireGuard",
       "VPN",
-      "隐私保护",
+      "WireGuard",
       "Linux",
-      "Shell脚本",
+      "隐私保护",
+      "一键部署",
       "NAT"
     ],
-    "sourceHash": "dd466169c08d3f75c4f02747a25a60e5f616626caca09b05cdfbf2076b583b8e",
-    "translatedAt": "2026-10-21T17:54:10.386Z"
+    "translatedAt": "2026-12-08T06:31:38.810Z"
   },
   "cubxxw/awesome-cs-cloudnative-blockchain": {
     "positioning": "面向初学者的计算机、云原生与区块链中文学习手册",
@@ -15031,29 +15021,29 @@
     "translatedAt": "2026-10-21T17:57:43.016Z"
   },
   "nicolargo/glances": {
-    "positioning": "跨平台系统监控工具，实时一览系统资源与容器状态",
-    "summary": "Glances 是一款开源跨平台系统监控工具，实时展示 CPU、内存、磁盘、网络、传感器、GPU 及 Docker 等容器的运行状态。支持终端界面、Web 界面、客户端/服务器模式和 RESTful API 多种使用方式，数据可导出至 InfluxDB、Prometheus 等服务，还内置 MCP 服务器供 AI 助手查询系统状态。",
+    "positioning": "跨平台系统监控工具，top/htop 的替代品",
+    "summary": "Glances 是开源跨平台系统监控工具，可在终端或浏览器中实时展示 CPU、内存、磁盘、网络、传感器、GPU、容器及进程等信息。支持客户端/服务器远程监控，提供 RESTful API、Web 界面和内置 MCP 服务器，还能将统计数据导出到 InfluxDB、Prometheus、Kafka 等多种服务。采用插件化架构，也可作为 Python 库嵌入脚本和笔记本中使用。",
     "scenarios": [
-      "Linux 服务器实时性能监控",
-      "Docker 容器资源监控",
-      "多台远程主机集中监控",
+      "服务器性能实时监控",
+      "远程多机集中监控",
+      "Docker 与容器环境监控",
       "监控数据导出到时序数据库",
-      "AI 助手接入查询系统状态"
+      "AI 助手查询系统状态"
     ],
-    "quickStart": "python3 -m venv ~/.venv\nsource ~/.venv/bin/activate\npip install 'glances[all]'\npipx install 'glances[all]'\nuvx glances\ndocker run --rm -e TZ=\"${TZ}\" -v /var/run/docker.sock:/var/run/docker.sock:ro -v /run/user/1000/podman/podman.sock:/run/user/1000/podman/podman.sock:ro --pid host --network host -it nicolargo/glances:latest-full",
+    "quickStart": "pip install 'glances[all]'\npipx install 'glances[all]'\nuvx glances\ndocker run --rm -e TZ=\"${TZ}\" -v /var/run/docker.sock:/var/run/docker.sock:ro --pid host --network host -it nicolargo/glances:latest-full",
     "categories": [
-      "DevOps运维",
-      "CLI工具"
+      "CLI工具",
+      "DevOps运维"
     ],
     "tags": [
       "系统监控",
-      "命令行",
+      "终端工具",
       "跨平台",
+      "Docker监控",
       "RESTful API",
-      "容器监控",
       "Python"
     ],
-    "translatedAt": "2026-11-30T01:31:23.042Z"
+    "translatedAt": "2026-12-08T06:31:54.075Z"
   },
   "PlexPt/awesome-chatgpt-prompts-zh": {
     "positioning": "面向中文用户的 ChatGPT 提示词指南，帮助快速套用对话模板。",
@@ -15080,14 +15070,14 @@
     "translatedAt": "2026-10-21T19:43:44.063Z"
   },
   "hoochanlon/hamuleite": {
-    "positioning": "汇聚全球学术、金融与教育资源的普惠知识导航库",
-    "summary": "该项目是一个人文社科与跨学科资源的链接聚合库，收录 JSTOR、剑桥大学出版社等权威平台论文入口、Z-Library 电子书、港台新等地原版教材以及顶级金融机构研报导航。还涵盖社会调查数据、学习方法、民生政策、优质博客等专题目录，旨在打破信息差、促进知识平权。",
+    "positioning": "人文社科与教育资源导航库，打破信息孤岛促知识平权",
+    "summary": "以目录形式聚合全球学术论文、权威期刊与数据库入口，整合香港、新加坡等地原版教材及香橼、摩根等机构研报链接。内容涵盖社会学议题、学习方法、数据分析等主题导航，主打知识平权理念，供海外华人及社科研究者查阅使用。",
     "scenarios": [
-      "查找人文社科论文与文献入口",
-      "检索港台新原版学科教材",
-      "阅读顶级机构深度金融研报",
-      "了解中国家庭社会调查数据",
-      "寻找高效学习方法与书单"
+      "人文社科论文文献检索",
+      "海外原版教材与大纲查阅",
+      "社会议题观察与研究",
+      "数据分析与经济研究入门",
+      "学习方法与备考参考"
     ],
     "quickStart": "见 README",
     "categories": [
@@ -15096,13 +15086,11 @@
     "tags": [
       "人文社科",
       "学术资源",
-      "金融研报",
-      "教材资源",
-      "学习方法",
-      "知识普惠"
+      "资源导航",
+      "社会学",
+      "教育资源"
     ],
-    "sourceHash": "4ec1148467fbf3bc9914125b06a1e3a6a8de69710e060cf062a31f97526d6d51",
-    "translatedAt": "2026-11-14T23:17:12.307Z"
+    "translatedAt": "2026-12-08T06:31:41.051Z"
   },
   "mobile-next/mobile-mcp": {
     "positioning": "让 AI 代理操控 iOS/Android 应用的 MCP 服务器",
