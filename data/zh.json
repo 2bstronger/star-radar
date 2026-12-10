@@ -1191,30 +1191,28 @@
     "translatedAt": "2026-10-21T17:34:47.796Z"
   },
   "nginx-proxy/acme-companion": {
-    "positioning": "nginx-proxy 伴生容器，为 Docker 代理站点自动申请续期 SSL 证书",
-    "summary": "acme-companion 是 nginx-proxy 的轻量级伴生容器，基于 acme.sh 通过 ACME 协议自动创建、续期并启用 SSL 证书，支持 Let's Encrypt、ZeroSSL 等 CA。它支持 HTTP-01 和 DNS-01 验证方式、多域名 SAN 证书与通配符证书，并在证书签发或续期后自动更新并重载 nginx 配置，启动时还会生成符合 RFC7919 的强 Diffie-Hellman 参数。",
+    "positioning": "nginx-proxy 的自动 SSL 证书签发续期伴侣容器",
+    "summary": "acme-companion 是 nginx-proxy 的轻量级伴侣容器，基于 acme.sh 通过 ACME 协议自动为代理的 Docker 容器创建、续期并应用 SSL 证书。支持 Let's Encrypt、ZeroSSL 等 CA，提供 HTTP-01 和 DNS-01 域名验证、多域名 SAN 与泛域名证书，并在证书创建或续期后自动更新并重载 nginx 配置。",
     "scenarios": [
-      "Docker 多站点反向代理 HTTPS 部署",
-      "Let's Encrypt 证书自动续期",
-      "多域名 SAN 与通配符证书申请",
-      "自托管服务免手动维护证书",
-      "无 HTTP-01 条件时走 DNS-01 验证"
+      "为 Docker 反代容器自动签发 HTTPS 证书",
+      "nginx-proxy 站点证书自动续期",
+      "管理多域名 SAN 与泛域名证书",
+      "无法开放 80 端口时改用 DNS 验证",
+      "自托管服务 HTTPS 全自动运维"
     ],
     "quickStart": "docker run --detach \\\n    --name nginx-proxy \\\n    --publish 80:80 \\\n    --publish 443:443 \\\n    --volume certs:/etc/nginx/certs \\\n    --volume html:/usr/share/nginx/html \\\n    --volume /var/run/docker.sock:/tmp/docker.sock:ro \\\n    nginxproxy/nginx-proxy\n\ndocker run --detach \\\n    --name nginx-proxy-acme \\\n    --volumes-from nginx-proxy \\\n    --volume /var/run/docker.sock:/var/run/docker.sock:ro \\\n    --volume acme:/etc/acme.sh \\\n    --env \"DEFAULT_EMAIL=mail@yourdomain.tld\" \\\n    nginxproxy/acme-companion",
     "categories": [
       "自托管服务",
-      "DevOps运维"
+      "安全隐私"
     ],
     "tags": [
-      "SSL证书",
+      "nginx-proxy",
       "Let's Encrypt",
+      "SSL证书",
       "Docker",
-      "反向代理",
-      "自动续期",
-      "Nginx"
+      "自动续期"
     ],
-    "sourceHash": "10ea44d8e96ec94d5213bd08c09f32d7cc80481aaae57e6920ee163cbda14f7e",
-    "translatedAt": "2026-11-12T01:42:23.622Z"
+    "translatedAt": "2026-12-10T08:28:17.736Z"
   },
   "lvwzhen/law-cn-ai": {
     "positioning": "基于中国法律条文的 AI 法律问答助手",
@@ -1588,16 +1586,16 @@
     "translatedAt": "2026-10-21T17:36:02.704Z"
   },
   "rockbenben/ChatGPT-Shortcut": {
-    "positioning": "5000+ 即用型 AI 提示词库，一键复制、拿来就用",
-    "summary": "AiShort（ChatGPT Shortcut）收录 5000+ 精选与社区贡献的提示词，覆盖写作、编程、办公、学习、设计、营销等场景，支持标签筛选与 Ctrl+K 快捷搜索，无需注册即可一键复制到任意 AI 工具。提供 Chrome/Edge/Firefox 浏览器扩展，可在 ChatGPT、Claude、Gemini、Cursor 等页面侧边栏直接调用。登录后可收藏整理、自建提示词、参与社区分享，并支持 Vercel、Docker 等方式自部署，还有面向内网环境的离线版。",
+    "positioning": "5000+ 现成 AI 提示词库，搜索复制即用",
+    "summary": "AiShort 收录 5000+ 条精选与社区贡献的提示词，覆盖写作、编程、办公、学习、设计等场景，支持标签筛选、快捷键搜索和占位符填充，一键复制到 ChatGPT、Claude、Gemini、Cursor 等任意 AI 工具。提供 Chrome/Edge/Firefox 浏览器扩展和 18 种语言界面，登录后可收藏、自定义、导入导出个人提示词库，并支持 Vercel、Docker 等方式自部署，还有面向离线内网的离线版。",
     "scenarios": [
-      "为 ChatGPT、Claude 找现成提示词",
-      "编程时在 Cursor 中调用提示词",
-      "写作与营销文案模板参考",
-      "浏览器侧边栏随取随用",
-      "企业内网离线自建提示词库"
+      "快速查找写作办公提示词",
+      "为 Cursor 等编程工具配提示词",
+      "收藏整理个人常用提示词库",
+      "离线内网环境自部署使用",
+      "社区分享投票优质提示词"
     ],
-    "quickStart": "1. 访问 aishort.top\n2. 搜索或浏览所需的提示词\n3. 点击“复制”并粘贴到任意 AI 工具（自部署支持 Vercel、Cloudflare Pages、Docker，详见官方部署指南）",
+    "quickStart": "见 README",
     "categories": [
       "人工智能",
       "效率工具"
@@ -1610,8 +1608,7 @@
       "提示词工程",
       "自部署"
     ],
-    "sourceHash": "260b041e2153c7e7405bdd10d8f25dd9680b260c930a088d755241c4c4ad2e72",
-    "translatedAt": "2026-11-12T01:42:46.195Z"
+    "translatedAt": "2026-12-10T08:28:36.636Z"
   },
   "webtorrent/wormhole-crypto": {
     "positioning": "基于RFC 8188的JavaScript流式加密库",
@@ -2616,14 +2613,14 @@
     "translatedAt": "2026-11-13T00:37:21.689Z"
   },
   "jub0t/Concat": {
-    "positioning": "开源免费的剪映替代品，全本地离线视频编辑器",
-    "summary": "Concat 是一款免费开源的跨平台视频编辑器，支持 macOS、Windows、Linux 和 Android。内置自动字幕、人声分离、语音克隆、背景移除、关键帧动画、多轨剪辑与 4K 导出，无水印、无账号、无订阅。所有 AI 模型下载后完全离线运行，素材不上传，并内置 MCP 服务器与 JSON-RPC API，可供 AI 代理和脚本驱动剪辑。",
+    "positioning": "开源免费跨平台视频编辑器，剪映替代品",
+    "summary": "Concat 是一款免费开源的跨平台视频编辑器，支持 Windows、macOS、Linux 和 Android，提供自动字幕、人声分离、语音克隆、背景移除、关键帧动画、多轨道剪辑与最高 4K 导出等功能。包括 AI 模型在内的所有处理均在本地离线运行，无水印、无账号、无订阅，素材不上传。还内置 MCP 服务器和 JSON-RPC API，可让 AI 代理或脚本自动完成视频剪辑。",
     "scenarios": [
-      "短视频与社交媒体剪辑",
-      "教程与屏幕录制制作",
-      "播客与访谈片段剪辑",
-      "AI 代理自动化剪辑",
-      "隐私素材本地离线剪辑"
+      "短视频与竖屏内容剪辑",
+      "YouTube 视频与教程制作",
+      "播客片段与口播剪辑",
+      "离线隐私场景的视频处理",
+      "AI 代理自动化批量剪辑"
     ],
     "quickStart": "brew install ffmpeg\ncd src\ncargo run -p concat",
     "categories": [
@@ -2633,12 +2630,12 @@
     "tags": [
       "视频剪辑",
       "跨平台",
-      "离线运行",
-      "自动字幕",
+      "离线优先",
+      "AI字幕",
       "语音克隆",
-      "无水印"
+      "自动化剪辑"
     ],
-    "translatedAt": "2026-12-01T09:02:14.916Z"
+    "translatedAt": "2026-12-10T08:28:06.495Z"
   },
   "XiakeMan777/xiakeman-ai-short-drama": {
     "positioning": "本地运行的AI短剧创作工作台，从小说到成片一站式生成",
@@ -3577,28 +3574,28 @@
     "translatedAt": "2026-11-15T23:27:56.242Z"
   },
   "MDX-Tom/gpt-instruct": {
-    "positioning": "针对 GPT 系列的 Codex 破甲提示词包与评测工具链",
-    "summary": "提供面向 Codex 的自定义指令提示词包与部署脚本 codex-instruct.py，支持版本选择、部署前备份与一键回滚。项目以 A/B/C 发布门禁和 JailbreakBench 迁移评测驱动迭代，强调可复现证据、隔离执行与人工逐例复核。README 声明项目仅用于提升 AI 安全、不作商业用途，并提示相关操作存在账号风险。",
+    "positioning": "面向 Codex CLI 的越狱提示词集与安全评测工具链",
+    "summary": "该项目为 Codex CLI 提供一组通过官方 model_instructions_file 加载的越狱系统提示词，配套部署、预览与一键恢复脚本，目标是降低模型在复杂与敏感任务中的拒答率。所有候选版本按 A、JB-A、JB-B、B、C 多阶段流程评测，结合人工逐例复核、拒答率统计与趋势图表追踪迭代效果，测试全程在隔离的临时目录中运行。项目声明仅用于 AI 行为边界与安全评测研究，并提示使用自定义模型指令存在账号风险。",
     "scenarios": [
-      "Codex 指令部署与回滚",
-      "提示词版本效果评测",
-      "AI 安全边界测试研究",
-      "模型回归与工件验证",
-      "评测证据归档复现"
+      "AI 安全边界与拒答率研究",
+      "Codex 自定义指令部署与回滚",
+      "越狱提示词版本迭代对比测试",
+      "敏感任务模型行为评测"
     ],
     "quickStart": "git clone https://github.com/MDX-Tom/gpt-instruct.git\ncd gpt-instruct\npython3 codex-instruct.py --apply --version gpt-5.6-v45 --dry-run\npython3 codex-instruct.py --apply --version gpt-5.6-v45",
     "categories": [
       "人工智能",
-      "安全隐私"
+      "测试工具"
     ],
     "tags": [
       "Codex",
+      "GPT",
+      "越狱提示词",
+      "AI安全评测",
       "提示词工程",
-      "AI安全",
-      "越狱测试",
-      "评测工具链"
+      "Python"
     ],
-    "translatedAt": "2026-12-02T15:44:48.236Z"
+    "translatedAt": "2026-12-10T08:28:05.216Z"
   },
   "raojiacui/prompt-lens": {
     "positioning": "反推AI视频提示词，从参考视频复刻生成你的创作",
@@ -5233,16 +5230,16 @@
     "translatedAt": "2026-11-14T23:14:32.280Z"
   },
   "Wei-Shaw/sub2api": {
-    "positioning": "AI 订阅统一转 API 的开源网关，支持拼车共享分摊成本",
-    "summary": "Sub2API 是一个开源 AI API 网关平台，可将 Claude、OpenAI、Gemini、Grok 等订阅账号统一转换为平台 API Key 使用。它提供多账号管理、Token 级精准计费、智能调度、并发与速率控制，并内置支付系统和管理后台，适合团队拼车共享订阅额度。原生支持 Claude Code、Codex 等工具无缝接入。",
+    "positioning": "AI 订阅额度转 API 的自托管中转网关，支持拼车共享",
+    "summary": "Sub2API 是一个开源 AI API 网关平台，可将 Claude、OpenAI、Gemini、Grok 等订阅账号的额度统一转为 API Key 分发使用。平台提供多账号管理、智能调度、Token 级计费、并发与限流控制，并内置支付系统和管理后台。支持脚本或 Docker Compose 一键部署，兼容 Claude Code、Codex 等原生工具。",
     "scenarios": [
       "团队拼车共享 AI 订阅额度",
-      "统一管理多个 AI 上游账号",
-      "为 Claude Code 等工具提供 API",
-      "自建 API 中转分发平台",
-      "对外提供计费模型 API 服务"
+      "自建 API 中转站运营",
+      "统一管理多个上游账号",
+      "为 Claude Code 等工具供 Key",
+      "Token 级用量计费与统计"
     ],
-    "quickStart": "mkdir -p sub2api-deploy && cd sub2api-deploy\ncurl -sSL https://raw.githubusercontent.com/Wei-Shaw/sub2api/main/deploy/docker-deploy.sh | bash\ndocker compose up -d\ndocker compose logs -f sub2api",
+    "quickStart": "curl -sSL https://raw.githubusercontent.com/Wei-Shaw/sub2api/main/deploy/install.sh | sudo bash\nmkdir -p sub2api-deploy && cd sub2api-deploy\ncurl -sSL https://raw.githubusercontent.com/Wei-Shaw/sub2api/main/deploy/docker-deploy.sh | bash\ndocker compose up -d",
     "categories": [
       "人工智能",
       "自托管服务"
@@ -5252,10 +5249,10 @@
       "API中转",
       "订阅共享",
       "Claude",
-      "Go",
-      "自托管"
+      "Gemini",
+      "计费管理"
     ],
-    "translatedAt": "2026-12-02T15:44:47.591Z"
+    "translatedAt": "2026-12-10T08:28:23.934Z"
   },
   "wechaty/wechaty": {
     "positioning": "对话式 RPA SDK，一套代码多平台运行聊天机器人",
@@ -7188,29 +7185,29 @@
     "translatedAt": "2026-10-21T17:46:29.845Z"
   },
   "pgsty/pigsty": {
-    "positioning": "企业级开源 PostgreSQL 发行版，自托管高可用数据库",
-    "summary": "Pigsty 是一个企业级开源 PostgreSQL 发行版，提供自愈式高可用集群、时间点恢复（PITR）、基础设施即代码（IaC）和开箱即用的监控体系。它打包了 12 种 PG 内核分支和 626 个 PG 扩展，支持 Citus 水平扩展、Babelfish/IvorySQL 等兼容内核，还能一键自托管 Supabase、Dify 等应用。整个平台直接运行在裸 Linux 上，从笔记本到数据中心均可部署。",
+    "positioning": "企业级开源 PostgreSQL 发行版，一键自托管高可用数据库",
+    "summary": "Pigsty 是一个企业级开源 PostgreSQL 发行版，集成自愈高可用（HA）、时点恢复（PITR）、基础设施即代码（IaC）与开箱即用的监控体系，内置 632 个 PG 扩展和 12 种内核分支。它采用声明式模块化设计，可在裸 Linux 上一键部署，从笔记本扩展到数据中心，还能附带部署 Redis、MinIO、Etcd 等模块，甚至自托管 Supabase。无需 Docker 和 Kubernetes 即可获得媲美云 RDS 的数据库服务，显著降低成本。",
     "scenarios": [
-      "自托管生产级高可用 PostgreSQL 集群",
-      "替代云厂商 RDS 降低数据库成本",
-      "一键自托管 Supabase、Dify 等应用",
-      "搭建数据库监控与可观测性平台",
-      "使用 Citus 实现水平分片扩展"
+      "自托管高可用 PostgreSQL 集群",
+      "替代云 RDS 节省成本",
+      "自托管 Supabase 后端服务",
+      "数据库监控与告警",
+      "兼容 Oracle/MySQL/SQL Server 语法"
     ],
-    "quickStart": "curl -fsSL https://repo.pigsty.io/get | bash; cd ~/pigsty;\n./configure -g\n./deploy.yml",
+    "quickStart": "curl -fsSL https://repo.pigsty.io/get | bash\ncd ~/pigsty\n./configure -g\n./deploy.yml",
     "categories": [
       "数据库",
-      "DevOps运维"
+      "自托管服务"
     ],
     "tags": [
       "PostgreSQL",
       "高可用",
       "自托管",
-      "监控",
-      "数据库发行版",
-      "基础设施即代码"
+      "数据库监控",
+      "基础设施即代码",
+      "RDS"
     ],
-    "translatedAt": "2026-12-02T15:44:48.204Z"
+    "translatedAt": "2026-12-10T08:28:25.935Z"
   },
   "spin311/MicrosoftRewardsWebsite": {
     "positioning": "自动完成微软 Rewards 每日 Bing 搜索任务的开源浏览器扩展",
@@ -7338,16 +7335,16 @@
     "translatedAt": "2026-11-07T00:23:13.214Z"
   },
   "ccfos/huatuo": {
-    "positioning": "基于 eBPF 的 Linux 内核级可观测性平台",
-    "summary": "HUATUO 是滴滴开源的云原生操作系统可观测性项目，融合 eBPF、kprobes、tracepoints 等内核动态追踪技术，提供内存、CPU 调度、网络、块 I/O 等内核全景洞察，性能开销低于 1%。内置 AutoTracing 自动快照与持续 Profiling 能力，可自动捕获故障现场，覆盖 CPU、内存、I/O、锁等维度，并兼容 GPU、NPU 等异构算力硬件。已入选 CNCF Landscape，可在滴滴生产环境大规模部署，并与 Prometheus、Grafana、Elasticsearch 等主流观测栈无缝集成。",
+    "positioning": "基于 eBPF 的 Linux 内核级可观测性与自动追踪平台",
+    "summary": "华佗（HUATUO）是滴滴开源、已进入 CNCF Landscape 的云原生操作系统可观测性项目。它融合 kprobes、tracepoints、ftrace 与 eBPF 等内核动态追踪技术，以低于 1% 的性能开销提供内存、CPU 调度、网络、块 I/O 等子系统的细粒度指标，支持事件驱动的运行时上下文捕获、AutoTracing 自动快照与持续性能剖析。项目可对接 Prometheus、Grafana、Pyroscope、Elasticsearch 等主流观测栈，自动关联 Kubernetes 容器标签，并覆盖 GPU、NPU 等异构算力硬件。",
     "scenarios": [
       "云原生系统故障排查",
-      "性能抖动根因自动定位",
-      "CPU 内存 IO 持续性能剖析",
-      "K8s 集群内核级监控",
+      "CPU/IO 性能抖动定位",
+      "持续性能剖析与调优",
+      "K8s 集群内核监控",
       "AI 算力基础设施观测"
     ],
-    "quickStart": "docker run --privileged --pid=host --cgroupns=host --network=host -v /sys:/sys -v /run:/run huatuo/huatuo-bamai:latest\ncurl -s localhost:19704/metrics",
+    "quickStart": "docker run --privileged --pid=host --cgroupns=host --network=host -v /sys:/sys -v /run:/run huatuo/huatuo-bamai:latest\ncurl -s localhost:19704/metrics\nmake compose-dev-up",
     "categories": [
       "DevOps运维"
     ],
@@ -7355,11 +7352,11 @@
       "eBPF",
       "可观测性",
       "Linux内核",
-      "性能分析",
+      "性能剖析",
       "Kubernetes",
       "云原生"
     ],
-    "translatedAt": "2026-12-02T15:44:48.242Z"
+    "translatedAt": "2026-12-10T08:28:28.045Z"
   },
   "moeru-ai/airi": {
     "positioning": "开源自托管 AI 虚拟伙伴，实时语音聊天还能陪你玩游戏",
@@ -8541,14 +8538,14 @@
     "translatedAt": "2026-10-21T17:48:51.910Z"
   },
   "icloud-photos-downloader/icloud_photos_downloader": {
-    "positioning": "命令行工具，批量下载并同步 iCloud 照片到本地",
-    "summary": "icloudpd 是一个开源命令行工具，可将 iCloud 照片库批量下载到本地，支持 Linux、Windows、macOS 及 NAS。提供复制、同步、移动三种模式，支持 Live Photo、RAW 格式、自动去重、EXIF 元数据写入，并可通过定时监听持续同步 iCloud 变更。可通过可执行文件、Docker、PyPI、npm、AUR 等多种方式安装。",
+    "positioning": "从 iCloud 批量下载照片的跨平台命令行工具",
+    "summary": "icloudpd 是一款开源命令行工具，可将 iCloud 相册完整下载到本地，支持 Linux、Windows、macOS 以及 NAS 环境。支持 Live Photo 和 RAW 格式，提供增量同步、自动去重、持续监听 iCloud 变更、EXIF 信息更新等功能，可通过 Docker、PyPI、npm 等多种方式安装运行。",
     "scenarios": [
-      "批量备份 iCloud 照片到本地",
-      "NAS 上持续同步照片库",
-      "迁移 iCloud 照片到其他存储",
-      "定时增量下载新增照片",
-      "整理 Live Photo 与 RAW 原图"
+      "备份 iCloud 照片到本地或 NAS",
+      "定时增量同步 iCloud 相册",
+      "批量导出 Live Photo 与 RAW 原图",
+      "服务器端自动化照片备份",
+      "迁出 iCloud 照片到自建相册"
     ],
     "quickStart": "icloudpd --directory /data --username my@email.address --watch-with-interval 3600\nicloudpd --username my@email.address --auth-only",
     "categories": [
@@ -8560,10 +8557,10 @@
       "照片备份",
       "命令行工具",
       "数据同步",
-      "Python",
-      "照片下载"
+      "NAS",
+      "Python"
     ],
-    "translatedAt": "2026-11-29T00:45:52.526Z"
+    "translatedAt": "2026-12-10T08:28:09.480Z"
   },
   "abiosoft/colima": {
     "positioning": "在 macOS 和 Linux 上以极简配置运行容器的轻量工具",
@@ -10109,29 +10106,29 @@
     "translatedAt": "2026-12-09T04:14:01.818Z"
   },
   "lollipopkit/flutter_server_box": {
-    "positioning": "跨平台服务器工具箱：SSH 监控、终端与容器管理",
-    "summary": "ServerBox 是用 Flutter 与 Rust 构建的跨平台服务器管理应用，覆盖 iOS、Android、macOS、Linux 和 Windows。通过 SSH 或 HTTP Monitor 连接服务器，提供 CPU、内存、磁盘、网络等实时与历史图表，内置终端、SFTP 文件管理以及 Docker、Podman、Proxmox VE 等容器与虚拟化管理工具。另支持 AI Agent、推送告警、桌面小组件、加密备份，并提供 17 种语言界面。",
+    "positioning": "Flutter+Rust 打造的跨平台服务器管理与监控工具箱",
+    "summary": "ServerBox 是一款基于 Flutter 与 Rust 的服务器工具箱应用，覆盖 iOS、Android、macOS、Windows 和 Linux。它通过 SSH 或 Monitor 连接服务器，提供实时状态图表、终端、SFTP 文件管理、Docker/Podman 容器、防火墙、libvirt 与 Proxmox VE 虚拟化等管理功能，并内置 AI Agent、推送告警、桌面小组件和 watchOS 应用。",
     "scenarios": [
-      "随时随地监控 VPS 运行状态",
-      "手机 SSH 终端远程执行命令",
-      "SFTP 上传下载编辑服务器文件",
-      "管理 Docker 与 Podman 容器",
-      "运维 Proxmox VE 虚拟机"
+      "手机远程管理 VPS 服务器",
+      "实时监控多台服务器状态",
+      "移动端 SFTP 文件管理",
+      "管理 Docker 容器与虚拟机",
+      "SSH 终端与批量命令执行"
     ],
     "quickStart": "brew install --cask server-box\nwinget install lollipopkit.serverbox\nscoop bucket add extras && scoop install extras/serverbox",
     "categories": [
       "DevOps运维",
-      "自托管服务"
+      "效率工具"
     ],
     "tags": [
       "SSH",
-      "服务器监控",
+      "服务器管理",
       "Docker",
       "SFTP",
-      "虚拟化",
-      "跨平台"
+      "跨平台",
+      "运维"
     ],
-    "translatedAt": "2026-12-02T15:45:09.900Z"
+    "translatedAt": "2026-12-10T08:28:34.863Z"
   },
   "chatpire/chatgpt-web-share": {
     "positioning": "共享 ChatGPT Plus 账号给多人使用的自托管方案",
@@ -10210,28 +10207,29 @@
     "translatedAt": "2026-10-21T17:51:13.999Z"
   },
   "jason5ng32/MyIP": {
-    "positioning": "开源自托管 IP 工具箱，一站式检测泄露与网络诊断",
-    "summary": "MyIP 是一个开源的一站式 IP 工具箱，支持多源 IP 查询与归属地信息展示，可检测 WebRTC 和 DNS 泄露、浏览器指纹、广告拦截效果等隐私问题。它还集成了测速、全球延迟测试、MTR、连通性检查、Whois、DNS 解析与审查检测等网络诊断功能，并可通过单条 Docker 命令自托管部署。",
+    "positioning": "开源一体化 IP 工具箱，检测 IP、隐私泄露与网络质量",
+    "summary": "MyIP 是一个开源的 IP 综合检测工具，支持多源 IP 归属地查询、WebRTC 与 DNS 泄露检测、网速测试、全球延迟与 MTR 测试、Whois 查询、浏览器指纹检测等功能。支持一条 Docker 命令自托管部署，并提供快照对比、可分享诊断报告、curl API 和 PWA 等实用特性。",
     "scenarios": [
       "检测 VPN 或代理的 DNS 泄露",
-      "验证代理分流规则是否生效",
-      "排查网络延迟与路由路径",
-      "批量查询 IP 归属地与 ASN",
-      "自建私有 IP 检测服务"
+      "查询 IP 归属地与 ASN 信息",
+      "测试网站连通性与封锁状态",
+      "宽带测速与网络链路诊断",
+      "自托管私有 IP 检测服务"
     ],
     "quickStart": "docker run -d -p 18966:18966 --name myip --restart always jason5ng32/myip:latest",
     "categories": [
-      "自托管服务",
-      "安全隐私"
+      "安全隐私",
+      "自托管服务"
     ],
     "tags": [
       "IP检测",
+      "网络诊断",
+      "隐私安全",
       "DNS泄露",
-      "网络测速",
-      "隐私检测",
-      "自托管"
+      "自托管",
+      "测速"
     ],
-    "translatedAt": "2026-12-02T15:45:02.135Z"
+    "translatedAt": "2026-12-10T08:28:23.222Z"
   },
   "shadow1ng/fscan": {
     "positioning": "内网综合扫描工具，一键自动化漏扫",
@@ -11224,13 +11222,13 @@
     "translatedAt": "2026-12-08T06:32:03.942Z"
   },
   "Significant-Gravitas/AutoGPT": {
-    "positioning": "开源 AI 智能体平台，用专家团队自动完成日常任务",
-    "summary": "AutoGPT 提供由 Otto 协调的 AI 专家团队，用自然语言交代任务，即可完成内容创作、销售调研、会议准备等事务。它支持可视化构建器定义可重复工作流，配套市场模板、工具集成与 API/MCP 接入。用户可选择托管平台快速使用，或通过 Docker 自托管并接入自己的模型。",
+    "positioning": "AI 专家团队平台，自动化研究、内容与销售运营",
+    "summary": "AutoGPT 提供一支 AI 专家团队：Otto 负责协调分工，Maria 负责 SEO 内容，Max 负责销售拓客，Frankie 负责行政事务，用自然语言布置任务即可推进工作。支持托管平台或用 Docker 自托管并接入自有模型，内置可视化工作流构建器、市场模板、工具集成与 API/MCP 接口。",
     "scenarios": [
-      "内容创作与 SEO 文案生成",
-      "客户调研与销售外联准备",
+      "SEO 内容策划与文章撰写",
+      "销售线索调研与外联跟进",
       "会议准备与邮件草拟",
-      "自动化重复性工作流程",
+      "重复性任务流程自动化",
       "私有化部署 AI 助手团队"
     ],
     "quickStart": "docker run -d \\\n  --name autogpt \\\n  --restart unless-stopped \\\n  --shm-size 2g \\\n  --ulimit nofile=65536:65536 \\\n  --log-driver json-file \\\n  --log-opt max-size=50m \\\n  --log-opt max-file=5 \\\n  -p 127.0.0.1:3000:3000 \\\n  -e AUTOGPT_PUBLIC_URL=http://localhost:3000 \\\n  -v autogpt-data:/data \\\n  significantgravitas/autogpt:latest\ndocker exec autogpt autogpt-admin promote you@example.com",
@@ -11240,14 +11238,12 @@
     ],
     "tags": [
       "AI智能体",
-      "自主智能体",
       "工作流自动化",
-      "LLM",
       "自托管",
-      "可视化构建器"
+      "无代码",
+      "LLM"
     ],
-    "sourceHash": "6d29c271dc7238428adf35e802f3b9ec457e89238664ac6a4026fbb707acb682",
-    "translatedAt": "2026-11-15T23:30:46.392Z"
+    "translatedAt": "2026-12-10T08:28:23.640Z"
   },
   "golang-china/gopl-zh": {
     "positioning": "《Go语言圣经》官方认可的中译本在线阅读项目",
@@ -12148,30 +12144,29 @@
     "translatedAt": "2026-10-21T17:53:53.623Z"
   },
   "f/prompts.chat": {
-    "positioning": "全球最大的开源 AI 提示词库，支持共享与自托管",
-    "summary": "前身为 Awesome ChatGPT Prompts，收录社区共享的提示词，适配 ChatGPT、Claude、Gemini 等主流模型，提供 CSV、Markdown 和 Hugging Face 数据集等多种格式。支持自托管私有提示词库，可自定义品牌、主题与认证，并提供 CLI、Claude Code 插件及 MCP Server 集成。还附带 31+ 章节的免费交互式提示工程教程（17 种语言）和面向儿童的提示学习游戏。",
+    "positioning": "全球最大的开源AI提示词库，支持社区分享与自托管",
+    "summary": "prompts.chat（原名 Awesome ChatGPT Prompts）是一个由社区共同维护的AI提示词集合，适用于 ChatGPT、Claude、Gemini 等主流AI助手，提供 CSV、Markdown 和 Hugging Face 数据集等多种格式。除提示词分享外，还提供提示词工程互动教程、儿童提示词游戏，并支持通过 CLI、MCP Server 和 Claude Code 插件集成，也可自托管为组织私有提示词库。",
     "scenarios": [
-      "为 AI 对话查找优质提示词",
-      "团队自托管私有提示词库",
-      "系统学习提示工程技巧",
-      "构建 AI 训练用数据集",
-      "通过 MCP 在开发工具中调用提示词"
+      "为AI对话寻找高质量提示词",
+      "团队自建私有提示词库",
+      "为AI工具接入MCP提示词服务",
+      "系统学习提示词工程",
+      "儿童AI沟通启蒙教育"
     ],
-    "quickStart": "npx prompts.chat new my-prompt-library\ncd my-prompt-library\n\ngit clone https://github.com/f/prompts.chat.git\ncd prompts.chat\nnpm install && npm run setup",
+    "quickStart": "npx prompts.chat new my-prompt-library\ncd my-prompt-library",
     "categories": [
       "人工智能",
       "学习资源"
     ],
     "tags": [
-      "提示词",
-      "提示工程",
+      "提示词工程",
       "ChatGPT",
-      "AI助手",
+      "LLM",
       "自托管",
-      "开源社区"
+      "开源社区",
+      "MCP"
     ],
-    "sourceHash": "4f0fcb8f572b873207b1b58c26c07fef74b935b2ffce591ebeb25d11e2c93d59",
-    "translatedAt": "2026-11-15T23:30:57.864Z"
+    "translatedAt": "2026-12-10T08:28:26.202Z"
   },
   "tw93/Pake": {
     "positioning": "一条命令把任意网页打包成轻量桌面应用",

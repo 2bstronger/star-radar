@@ -226,8 +226,8 @@
     "jub0t/Concat": {
       "active": true,
       "starredAt": "2026-09-02T07:38:01Z",
-      "fingerprint": "blob:0f81f23bb4e627909776f7feb7a02e3c21546021",
-      "lastAttemptAt": "2026-12-01T09:01:54.230Z"
+      "fingerprint": "blob:5c376c43a29a9dc97277971eab8c291e94ca11c3",
+      "lastAttemptAt": "2026-12-10T08:27:45.567Z"
     },
     "daimon3332/address": {
       "active": true,
@@ -435,8 +435,8 @@
     "MDX-Tom/gpt-instruct": {
       "active": true,
       "starredAt": "2026-07-28T03:12:26Z",
-      "fingerprint": "blob:ab0b92d43c08e83909bb1078d3e858e7a02adc49",
-      "lastAttemptAt": "2026-12-02T15:44:15.583Z"
+      "fingerprint": "blob:c0382a439785f4af6d5473eaa8e21a17b425a840",
+      "lastAttemptAt": "2026-12-10T08:27:46.548Z"
     },
     "shengjidaguai-china/goutoujunshi": {
       "active": true,
@@ -882,8 +882,8 @@
     "Wei-Shaw/sub2api": {
       "active": true,
       "starredAt": "2026-04-02T02:49:19Z",
-      "fingerprint": "blob:c3f2eb4bb3ac3901a8655cbd702c6062f70c6f53",
-      "lastAttemptAt": "2026-12-02T15:44:21.776Z"
+      "fingerprint": "blob:70c9aab8f218ab4718cf46a96687adf1e50d59e1",
+      "lastAttemptAt": "2026-12-10T08:27:49.101Z"
     },
     "lhfer/claude-howto-zh-cn": {
       "active": true,
@@ -1354,14 +1354,14 @@
     "ccfos/huatuo": {
       "active": true,
       "starredAt": "2025-08-05T09:26:13Z",
-      "fingerprint": "blob:fcca60d397785d2f77b58aaa6d1def062966c8ea",
-      "lastAttemptAt": "2026-12-02T15:44:32.913Z"
+      "fingerprint": "blob:27fa01b2c1cb2495b4eae036f4d36a2ca66e5f5d",
+      "lastAttemptAt": "2026-12-10T08:27:51.856Z"
     },
     "pgsty/pigsty": {
       "active": true,
       "starredAt": "2025-08-05T01:23:37Z",
-      "fingerprint": "blob:245bf190521f4a1b6ff182d29aa9cf0ba8b01bee",
-      "lastAttemptAt": "2026-12-02T15:44:32.595Z"
+      "fingerprint": "blob:65773e4eb6f7c34b9dad41c12f03a1f72bbab413",
+      "lastAttemptAt": "2026-12-10T08:27:52.027Z"
     },
     "TG-Twilight/AWAvenue-Ads-Rule": {
       "active": true,
@@ -1665,8 +1665,8 @@
     "icloud-photos-downloader/icloud_photos_downloader": {
       "active": true,
       "starredAt": "2024-12-02T07:47:16Z",
-      "fingerprint": "blob:23c38f6904cbd5662a258d9130963a7012d92518",
-      "lastAttemptAt": "2026-11-29T00:45:42.665Z"
+      "fingerprint": "blob:7a1100fc886e0e02844e5e367161864e5acd066c",
+      "lastAttemptAt": "2026-12-10T08:27:54.683Z"
     },
     "likeflyme/cloudbak": {
       "active": true,
@@ -2006,8 +2006,8 @@
     "lollipopkit/flutter_server_box": {
       "active": true,
       "starredAt": "2024-01-25T09:05:10Z",
-      "fingerprint": "blob:bfb5d29d863a48febb1c2917d7b58733505ea713",
-      "lastAttemptAt": "2026-12-02T15:44:51.132Z"
+      "fingerprint": "blob:cc97361873b82fb8a414e3b58c3f70b18014a68a",
+      "lastAttemptAt": "2026-12-10T08:27:58.332Z"
     },
     "mao888/golang-guide": {
       "active": true,
@@ -2077,8 +2077,8 @@
     "jason5ng32/MyIP": {
       "active": true,
       "starredAt": "2023-11-28T03:05:40Z",
-      "fingerprint": "blob:7a7f65e971535324753af92630fd39931a499e37",
-      "lastAttemptAt": "2026-12-02T15:44:51.628Z"
+      "fingerprint": "blob:54a673259a4a865ae26fafe8556bc6afd6fa6690",
+      "lastAttemptAt": "2026-12-10T08:27:59.322Z"
     },
     "ronggang/transmission-web-control": {
       "active": true,
@@ -2385,8 +2385,8 @@
     "nginx-proxy/acme-companion": {
       "active": true,
       "starredAt": "2023-07-28T19:02:59Z",
-      "newPending": false,
-      "fingerprint": "blob:b89ace1301f0816dce1bc1c77153f718fc4960a5"
+      "fingerprint": "blob:ed85572ce48cbac5440ccae9bc005b699def333c",
+      "lastAttemptAt": "2026-12-10T08:28:06.294Z"
     },
     "phodal/understand-prompt": {
       "active": true,
@@ -2497,8 +2497,8 @@
     "rockbenben/ChatGPT-Shortcut": {
       "active": true,
       "starredAt": "2023-06-17T05:10:44Z",
-      "newPending": false,
-      "fingerprint": "blob:09981a4ffaa50230999b16bb92da1cdf14100a0e"
+      "fingerprint": "blob:6fbb2145a2739a0c84672b601628d659b372a500",
+      "lastAttemptAt": "2026-12-10T08:28:08.234Z"
     },
     "nomic-ai/gpt4all": {
       "active": true,
@@ -2686,8 +2686,8 @@
     "Significant-Gravitas/AutoGPT": {
       "active": true,
       "starredAt": "2023-04-21T01:17:15Z",
-      "newPending": false,
-      "fingerprint": "blob:951eda9dfd4c43e0cab092796e67acd9ad0daf34"
+      "fingerprint": "blob:7641cd0fdf39f29a5c4f68d68858a2242827868f",
+      "lastAttemptAt": "2026-12-10T08:28:11.720Z"
     },
     "binary-husky/gpt_academic": {
       "active": true,
@@ -2942,8 +2942,8 @@
     "f/prompts.chat": {
       "active": true,
       "starredAt": "2022-12-15T19:21:21Z",
-      "newPending": false,
-      "fingerprint": "blob:b4947e85a07daeaf506ed8b1d10f07cce3f75295"
+      "fingerprint": "blob:11855baf750b0ec924fc3267ea9d6eb321a4bb40",
+      "lastAttemptAt": "2026-12-10T08:28:18.375Z"
     },
     "tw93/Pake": {
       "active": true,
