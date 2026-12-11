@@ -4,8 +4,8 @@
     "togg53192-cmd/jailbreaks": {
       "active": true,
       "starredAt": "2026-11-13T13:20:16Z",
-      "fingerprint": "blob:cf3de98a5cc628b817357fc2046bb5aae0f27ec9",
-      "lastAttemptAt": "2026-11-26T02:20:33.462Z"
+      "fingerprint": "blob:2f6576c6f2d052afa21a0ba62468ea77a3b63306",
+      "lastAttemptAt": "2026-12-11T09:49:28.448Z"
     },
     "harshsinghsv/swiftdl": {
       "active": true,
@@ -33,7 +33,8 @@
     "pingdotgg/t3code": {
       "active": true,
       "starredAt": "2026-10-27T09:48:11Z",
-      "fingerprint": "blob:b3ad8bae49b70ae2043b2e274ac8b8b7923e02b8"
+      "fingerprint": "blob:c7345c170e5c3552e578be48c6a5228ba77c2973",
+      "lastAttemptAt": "2026-12-11T09:49:28.761Z"
     },
     "mobile-next/mobile-mcp": {
       "active": true,
@@ -238,8 +239,8 @@
     "matthart1983/netwatch": {
       "active": true,
       "starredAt": "2026-08-30T05:28:27Z",
-      "fingerprint": "blob:0a96eb737f6ee57186d758c3f742f62a15ce0a7a",
-      "lastAttemptAt": "2026-11-29T00:45:33.513Z"
+      "fingerprint": "blob:e14abe49efd631247368e1f04a3f3db0f01efe3c",
+      "lastAttemptAt": "2026-12-11T09:49:30.434Z"
     },
     "Giammarco-Ferranti/deja": {
       "active": false,
@@ -344,7 +345,7 @@
       "fingerprint": "blob:c6f14e1b67f10ef3afbeb8e30fd73adb7d6f146d"
     },
     "Blue-B/WhisperSubTranslate": {
-      "active": true,
+      "active": false,
       "starredAt": "2026-08-19T08:36:53Z",
       "newPending": false,
       "fingerprint": "blob:4b289ab39f6d9680215c55ad8d2e1ea09f7c8ecf"
@@ -358,7 +359,8 @@
     "DietrichGebert/ponytail": {
       "active": true,
       "starredAt": "2026-08-19T03:28:08Z",
-      "fingerprint": "blob:a7cedde0f1e3898cd498046fb2695b0989a65f52"
+      "fingerprint": "blob:67269d18d6c9a94b48547f9d5b0507a7bfa449ba",
+      "lastAttemptAt": "2026-12-11T09:49:31.638Z"
     },
     "Jaksay/Linux-Router": {
       "active": true,
@@ -817,8 +819,8 @@
     "VoltAgent/awesome-design-md": {
       "active": true,
       "starredAt": "2026-04-21T07:33:44Z",
-      "fingerprint": "blob:46205588e9a0d5d5099e963fb9002878b26d4cf3",
-      "lastAttemptAt": "2026-12-03T20:16:14.658Z"
+      "fingerprint": "blob:85fa9a0803c267e658660cf1c0ff2f326e0b177f",
+      "lastAttemptAt": "2026-12-11T09:49:39.641Z"
     },
     "XTLS/BBS": {
       "active": true,
@@ -1018,8 +1020,8 @@
     "github/gh-aw": {
       "active": true,
       "starredAt": "2026-02-19T16:19:19Z",
-      "fingerprint": "blob:533a6c60dd5dcf02d195497b3eadcf08f3b97cad",
-      "lastAttemptAt": "2026-12-03T20:16:16.838Z"
+      "fingerprint": "blob:85bd7969375705337f7b7937465c91426fe4f40f",
+      "lastAttemptAt": "2026-12-11T09:49:41.524Z"
     },
     "google/langextract": {
       "active": true,
@@ -1059,8 +1061,8 @@
     "rustfs/rustfs": {
       "active": true,
       "starredAt": "2026-02-13T07:45:03Z",
-      "fingerprint": "blob:8ce204e37eb585c5cb7b2672f3f85947476a6224",
-      "lastAttemptAt": "2026-12-03T20:16:17.731Z"
+      "fingerprint": "blob:0d7de187bf595f60494d29ee3b66fce6d9d90efa",
+      "lastAttemptAt": "2026-12-11T09:49:41.825Z"
     },
     "hanshuaikang/NBping": {
       "active": true,
@@ -1348,8 +1350,8 @@
     "fishjar/kiss-translator": {
       "active": true,
       "starredAt": "2025-08-09T23:46:34Z",
-      "fingerprint": "blob:69c8063b4344456b601f9feffe63a8c2c1914e1e",
-      "lastAttemptAt": "2026-11-29T00:45:40.227Z"
+      "fingerprint": "blob:6b8aff319526a7d161d1db072d2bec482d457a36",
+      "lastAttemptAt": "2026-12-11T09:49:45.207Z"
     },
     "ccfos/huatuo": {
       "active": true,
@@ -1371,8 +1373,8 @@
     "spin311/MicrosoftRewardsWebsite": {
       "active": true,
       "starredAt": "2025-08-02T22:51:33Z",
-      "fingerprint": "blob:9f12dcd5aa4f54198b824a7f36f59d676051d056",
-      "lastAttemptAt": "2026-12-03T20:16:27.754Z"
+      "fingerprint": "blob:14a32c12b731452443663903fa6235797fdaa464",
+      "lastAttemptAt": "2026-12-11T09:49:45.364Z"
     },
     "SwaggyMacro/LottieViewConvert": {
       "active": true,
@@ -1551,8 +1553,8 @@
     "lobehub/lobehub": {
       "active": true,
       "starredAt": "2025-02-06T08:51:37Z",
-      "newPending": false,
-      "fingerprint": "blob:1c620a044d8ef6559573dea15f73928b6f675d6a"
+      "fingerprint": "blob:a07b440485e6721235edf71d7e809a0f241d31f4",
+      "lastAttemptAt": "2026-12-11T09:49:47.012Z"
     },
     "authelia/authelia": {
       "active": true,
@@ -1814,8 +1816,8 @@
     "jianchang512/pyvideotrans": {
       "active": true,
       "starredAt": "2024-08-05T08:03:44Z",
-      "fingerprint": "blob:85e99363a032634449aa0f1ec325a7e39dc470f0",
-      "lastAttemptAt": "2026-11-28T02:04:50.080Z"
+      "fingerprint": "blob:f7963e6a0e7bfd3318bafadc711f70e11b512756",
+      "lastAttemptAt": "2026-12-11T09:49:49.456Z"
     },
     "bin456789/reinstall": {
       "active": true,
@@ -3669,20 +3671,32 @@
     "Mintplex-Labs/anything-llm": {
       "active": true,
       "starredAt": "2026-12-03T06:52:35Z",
-      "lastAttemptAt": "2026-12-03T20:16:07.633Z",
-      "fingerprint": "blob:381da2fd7a9894c6e64e6f961ebd38a5636958a3"
+      "lastAttemptAt": "2026-12-11T09:49:28.547Z",
+      "fingerprint": "blob:f157522ae41a6ecfc99a4fd7ed466c7bfebc04f5"
     },
     "D1ngtalk/iap2loc": {
       "active": true,
       "starredAt": "2026-12-03T02:44:33Z",
-      "lastAttemptAt": "2026-12-03T20:16:07.626Z",
-      "fingerprint": "blob:024c88d2e9ea4089f99ae9378b52d517f5bc29fb"
+      "lastAttemptAt": "2026-12-11T09:49:28.498Z",
+      "fingerprint": "blob:31d6a3699a9a1924105762a58d64adce2124c1f2"
     },
     "linjiejim/ohmwork": {
       "active": true,
       "starredAt": "2026-12-04T08:04:28Z",
       "lastAttemptAt": "2026-12-05T01:58:30.754Z",
       "fingerprint": "blob:5cbbb026e3f3339348981f1b1c973c88cd44e23a"
+    },
+    "fullstorydev/grpcurl": {
+      "active": true,
+      "starredAt": "2026-12-10T08:28:49Z",
+      "lastAttemptAt": "2026-12-11T09:49:28.297Z",
+      "fingerprint": "blob:4165145f3835cab26f9a7cbcb2b4d55e65d4a19a"
+    },
+    "Blue-B/Cueaxis": {
+      "active": true,
+      "starredAt": "2026-08-19T08:36:53Z",
+      "lastAttemptAt": "2026-12-11T09:49:31.373Z",
+      "fingerprint": "blob:704615a3c8276867149fe4dfdfda6ff4d41ff2ee"
     }
   }
 }

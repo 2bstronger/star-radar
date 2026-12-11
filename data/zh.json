@@ -2488,29 +2488,29 @@
     "translatedAt": "2026-10-26T23:15:09.113Z"
   },
   "matthart1983/netwatch": {
-    "positioning": "终端网络诊断工具，实时查看流量、连接与网络行为",
-    "summary": "netwatch 是用 Rust 编写的终端网络诊断工具，支持 Linux、macOS、Windows 和 FreeBSD。它以 TUI 展示每个连接及其进程、逐跳延迟、实时数据包解码（含 TLS 解密与 JA4），并支持受限时长诊断、断网记录和 Prometheus 指标导出。单二进制文件、零配置，提供 Lite 和 Dense 视图适配从小屏幕到大终端的不同场景。",
+    "positioning": "终端网络诊断工具，看清流量、连接与网络行为",
+    "summary": "netwatch 是用 Rust 编写的终端网络诊断工具，单个二进制、免配置，跨 Linux、macOS、Windows 和 FreeBSD。它以 TUI 呈现每个连接及其背后的进程、逐跳延迟，并在抓包权限下解码应用层数据包，支持 TLS 解密、JA4 指纹与 PCAPNG 导出。内置规则化 Diagnose 诊断、Prometheus 指标导出与离线 GeoIP，覆盖连接、接口、拓扑、进程带宽等十个标签页和三种视图。",
     "scenarios": [
-      "排查网络连接异常与延迟问题",
-      "监控各进程的带宽占用情况",
-      "抓包分析 TLS 流量与协议细节",
-      "SSH 或树莓派上做轻量巡检",
-      "记录断网时间与故障原因"
+      "排查本地网络连接问题",
+      "实时抓包分析流量内容",
+      "查看各进程带宽占用",
+      "服务器无界面监控指标",
+      "审计出站连接与可疑行为"
     ],
-    "quickStart": "brew install netwatch\nscoop install netwatch\ncargo install netwatch-tui\nconda install -c conda-forge netwatch\ndocker run --rm -it --net=host --pid=host --cap-add=NET_RAW ghcr.io/matthart1983/netwatch",
+    "quickStart": "brew install netwatch\nscoop install netwatch\ncargo install netwatch-tui\ndocker run --rm -it --net=host --pid=host --cap-add=NET_RAW ghcr.io/matthart1983/netwatch\nnetwatch --demo",
     "categories": [
       "CLI工具",
-      "DevOps运维"
+      "安全隐私"
     ],
     "tags": [
       "网络诊断",
-      "抓包",
-      "TUI",
-      "网络监控",
+      "终端工具",
+      "抓包分析",
+      "流量监控",
       "Rust",
-      "终端工具"
+      "TUI"
     ],
-    "translatedAt": "2026-11-29T00:45:41.777Z"
+    "translatedAt": "2026-12-11T09:49:44.785Z"
   },
   "tt-a1i/archify": {
     "positioning": "AI 智能体技能，把想法或代码库变成交互式图表",
@@ -2967,14 +2967,14 @@
     "translatedAt": "2026-12-01T09:02:14.292Z"
   },
   "DietrichGebert/ponytail": {
-    "positioning": "让 AI 编程代理像懒惰的资深开发一样只写必要代码",
-    "summary": "Ponytail 是一个提示词/技能插件，通过复用现有代码、标准库和平台能力，避免 AI 代理过度生成代码。基准测试显示代码量减少 53%、耗时减少 41%、成本降低 26%，同时 98% 的高风险逻辑都带测试。提供 /ponytail-review 代码审查、/ponytail-audit 全库审计等命令，并在 Claude Code 中附带成本与 token 用量监控面板。",
+    "positioning": "让 AI 编码智能体像最懒的资深工程师，只写必要代码",
+    "summary": "Ponytail 是一套可直接装入 Claude Code、Codex、Cursor 等 20 多种 AI 编码智能体的提示词技能，通过“复用现有代码→标准库→平台能力→最小实现”的阶梯原则抑制过度设计。基准测试显示代码量减少 53%、成本和耗时显著下降，同时 98% 的高风险逻辑仍附带测试。附带 /ponytail-review 代码审查、/ponytail-audit 全仓审计和成本统计面板。",
     "scenarios": [
-      "减少 AI 生成代码的膨胀",
-      "Claude Code 日常开发提效",
-      "变更 diff 的代码与安全审查",
-      "追踪 AI 编程成本与耗时",
-      "接入 Cursor、Codex 等多种代理"
+      "给 Claude Code 安装精简编码规则",
+      "抑制 AI 过度设计与冗余实现",
+      "审查 diff 中的缺陷与安全风险",
+      "全仓库代码审计并排序修复项",
+      "统计 AI 编码成本与 token 消耗"
     ],
     "quickStart": "/plugin marketplace add DietrichGebert/ponytail\n/plugin install ponytail@ponytail\ncodex plugin marketplace add DietrichGebert/ponytail\ncodex plugin add ponytail@ponytail",
     "categories": [
@@ -2982,14 +2982,14 @@
       "效率工具"
     ],
     "tags": [
-      "Claude Code",
-      "AI 编程",
+      "AI智能体",
       "提示词工程",
+      "代码精简",
       "代码审查",
       "YAGNI",
-      "开发效率"
+      "ClaudeCode"
     ],
-    "translatedAt": "2026-11-21T23:53:13.182Z"
+    "translatedAt": "2026-12-11T09:49:45.061Z"
   },
   "Blue-B/WhisperSubTranslate": {
     "positioning": "本地离线的视频字幕生成与翻译桌面应用",
@@ -5057,28 +5057,28 @@
     "translatedAt": "2026-11-14T00:26:22.130Z"
   },
   "VoltAgent/awesome-design-md": {
-    "positioning": "收录 134 份知名品牌设计系统文档，让 AI 生成风格一致的 UI",
-    "summary": "该项目从真实网站提取并分析 DESIGN.md 设计系统文档，覆盖 AI 平台、开发者工具、金融、电商、汽车等多个领域。每个文件包含色彩、字体、组件、布局、阴影及设计禁忌等规范，并附可直接使用的代理提示词。将文档放入项目根目录后，AI 编码代理即可生成与目标设计语言一致的界面。",
+    "positioning": "让 AI 编码代理生成品牌风格 UI 的设计规范文档合集",
+    "summary": "收录 134 份从知名网站提取的 DESIGN.md 设计系统文档，覆盖 AI 平台、开发者工具、金融科技、电商、汽车等领域。将文档复制到项目根目录，AI 编码代理即可依据其中的配色、字体、组件样式与布局规则生成风格一致的界面。每个文档遵循 Stitch DESIGN.md 规范，包含设计令牌、组件状态、响应式策略和现成提示词指南。",
     "scenarios": [
-      "AI 编码时保持视觉风格一致",
-      "快速搭建品牌风格落地页",
-      "学习知名产品设计规范",
-      "为原型生成指定风格 UI",
-      "提取设计令牌与组件样式"
+      "用 AI 生成品牌风格一致的页面",
+      "为 vibe coding 提供设计上下文",
+      "学习知名产品的设计系统细节",
+      "快速搭建视觉统一的原型",
+      "参照规则校验现有 UI 风格"
     ],
     "quickStart": "见 README",
     "categories": [
       "设计资源",
-      "人工智能"
+      "学习资源"
     ],
     "tags": [
       "设计系统",
-      "AI 编程",
       "设计令牌",
-      "界面生成",
-      "灵感素材"
+      "AI 编程",
+      "UI 生成",
+      "awesome 合集"
     ],
-    "translatedAt": "2026-12-03T20:16:26.693Z"
+    "translatedAt": "2026-12-11T09:49:53.296Z"
   },
   "OpenBMB/ChatDev": {
     "positioning": "零代码多智能体编排平台，配置即搭建 LLM 协作系统",
@@ -5734,14 +5734,14 @@
     "translatedAt": "2026-10-21T17:44:18.514Z"
   },
   "github/gh-aw": {
-    "positioning": "用 Markdown 编写 AI 代理工作流，在 GitHub Actions 安全运行",
-    "summary": "gh-aw 是 GitHub 官方的 CLI 扩展，开发者用带 YAML frontmatter 的 Markdown 定义 AI 驱动的仓库自动化，经编译后以标准 GitHub Actions 工作流运行。内置支持 Copilot、Claude Code、Codex、Gemini 等多种 AI 引擎。代理任务默认只读且沙箱隔离，写操作通过带权限控制的 safe-outputs 作业安全落地，与现有 CI/CD 互补而非替代。",
+    "positioning": "用 Markdown 定义 AI 智能体工作流的 GitHub CLI 扩展",
+    "summary": "gh-aw 是 GitHub 官方的 CLI 扩展，开发者用 Markdown 加 YAML frontmatter 编写自动化流程，编译为标准 GitHub Actions 运行 AI 智能体。内置支持 Copilot、Claude Code、Codex、Gemini 等引擎，智能体任务默认只读且沙箱隔离，写入操作经 safe-outputs 校验后以最小权限执行，与现有 CI/CD 互补而非替代。",
     "scenarios": [
-      "Issue 自动分诊归类",
-      "Pull Request 智能评审",
+      "Issue 自动分类分诊",
+      "Pull Request 代码审查",
       "CI 失败原因调查分析",
-      "仓库文档自动维护",
-      "依赖分析与仓库报告"
+      "文档维护与依赖分析",
+      "仓库状态报告生成"
     ],
     "quickStart": "gh extension install github/gh-aw",
     "categories": [
@@ -5749,13 +5749,14 @@
       "DevOps运维"
     ],
     "tags": [
-      "AI自动化",
-      "GitHub Actions",
-      "智能代理",
+      "GitHub",
+      "AI 智能体",
       "CI/CD",
-      "CLI扩展"
+      "CLI 扩展",
+      "仓库自动化",
+      "安全沙箱"
     ],
-    "translatedAt": "2026-12-03T20:16:34.613Z"
+    "translatedAt": "2026-12-11T09:49:53.301Z"
   },
   "hzpt-inet-club/english-note": {
     "positioning": "面向程序员从零开始的英语语法开源学习笔记",
@@ -6006,16 +6007,16 @@
     "translatedAt": "2026-11-15T23:28:44.573Z"
   },
   "rustfs/rustfs": {
-    "positioning": "Rust 编写的 S3 兼容高性能分布式对象存储",
-    "summary": "RustFS 是用 Rust 构建的开源分布式对象存储系统，兼容 S3 API，可与 MinIO、Ceph 等平台迁移共存。它采用 Apache 2.0 宽松许可，支持版本控制、服务端加密、纠删码、分布式部署和 Web 控制台，并针对数据湖、AI 与大数据工作负载优化。",
+    "positioning": "Rust 编写的高性能 S3 兼容分布式对象存储",
+    "summary": "RustFS 是用 Rust 构建的开源分布式对象存储系统，兼容 S3 API，针对数据湖、AI 和大数据工作负载优化，并支持与 MinIO、Ceph 等 S3 兼容平台迁移共存。采用宽松的 Apache 2.0 许可证，提供分布式架构、纠删码、服务端加密、版本控制、Web 控制台和 Kubernetes Helm 部署等完整能力。",
     "scenarios": [
-      "AI 训练与数据湖存储",
-      "替代 MinIO 的私有化对象存储",
-      "大数据场景高吞吐存储",
-      "Kubernetes 云原生部署",
-      "边缘与 IoT 设备存储网关"
+      "AI 与大数据湖存储底座",
+      "替代 MinIO 的私有化部署",
+      "Kubernetes 云原生对象存储",
+      "多云环境 S3 数据迁移",
+      "边缘与物联网设备存储"
     ],
-    "quickStart": "curl -O https://rustfs.com/install_rustfs.sh && bash install_rustfs.sh\nmkdir -p data logs\nchown -R 10001:10001 data logs\ndocker run -d -p 9000:9000 -p 9001:9001 -v $(pwd)/data:/data -v $(pwd)/logs:/logs rustfs/rustfs:latest",
+    "quickStart": "curl -O https://rustfs.com/install_rustfs.sh && bash install_rustfs.sh\nmkdir -p data logs\nchown -R 10001:10001 data logs\ndocker run -d -p 9000:9000 -p 9001:9001 -v $(pwd)/data:/data -v $(pwd)/logs:/logs rustfs/rustfs:latest\ndocker compose -f docker-compose-simple.yml up -d\nnix run github:rustfs/rustfs",
     "categories": [
       "自托管服务",
       "数据库"
@@ -6023,12 +6024,12 @@
     "tags": [
       "对象存储",
       "S3兼容",
-      "分布式存储",
       "Rust",
-      "大数据",
-      "AI存储"
+      "分布式存储",
+      "数据湖",
+      "云原生"
     ],
-    "translatedAt": "2026-12-03T20:16:26.945Z"
+    "translatedAt": "2026-12-11T09:49:53.285Z"
   },
   "subframe7536/maple-font": {
     "positioning": "圆润连字等宽编程字体，中英文 2:1 完美对齐",
@@ -7136,29 +7137,28 @@
     "translatedAt": "2026-10-21T17:46:20.653Z"
   },
   "fishjar/kiss-translator": {
-    "positioning": "简约开源的双语对照网页翻译扩展与油猴脚本",
-    "summary": "开源的双语对照翻译浏览器扩展与油猴脚本，覆盖网页翻译、输入框即时翻译、划词查词、YouTube 双语字幕及 PDF/EPUB 等文档翻译场景。内置 Google、DeepL、OpenAI 等海量翻译与 AI 服务，支持接口插件扩展与本地 AI 离线推理，兼顾隐私与可用性。配置支持 WebDAV、GitHub Gist 等方式跨设备同步。",
+    "positioning": "简约开源的网页双语对照翻译扩展与油猴脚本",
+    "summary": "KISS Translator 是一款开源的双语对照翻译工具，同时提供浏览器扩展和油猴脚本两种形态。支持网页对照翻译、划词查词、输入框翻译、YouTube 双语字幕，以及 PDF、EPUB、图片等多格式文件翻译。内置 Google、DeepL、OpenAI、Gemini、Ollama 等主流翻译与 AI 服务，并支持本地 AI 离线推理、自定义规则和跨设备配置同步。",
     "scenarios": [
-      "网页双语对照阅读外文内容",
-      "阅读外文技术文档与资料",
-      "YouTube 视频双语字幕学习",
-      "划词查词与生词本收藏",
-      "PDF、EPUB 电子书与图片翻译"
+      "外文网页双语对照阅读",
+      "YouTube 视频双语字幕",
+      "PDF、EPUB 电子书翻译",
+      "划词查词与生词收藏",
+      "本地离线 AI 保护隐私翻译"
     ],
-    "quickStart": "见 README",
+    "quickStart": "git clone https://github.com/fishjar/kiss-translator.git\ncd kiss-translator\ngit checkout dev\npnpm install\npnpm build:chrome",
     "categories": [
       "效率工具",
       "人工智能"
     ],
     "tags": [
-      "双语翻译",
+      "翻译",
       "浏览器扩展",
       "油猴脚本",
-      "AI翻译",
-      "本地AI",
-      "视频字幕"
+      "双语对照",
+      "开源"
     ],
-    "translatedAt": "2026-11-29T00:45:50.591Z"
+    "translatedAt": "2026-12-11T09:50:17.717Z"
   },
   "9001/copyparty": {
     "positioning": "单文件便携文件服务器，支持断点续传与多协议共享",
@@ -7210,27 +7210,27 @@
     "translatedAt": "2026-12-10T08:28:25.935Z"
   },
   "spin311/MicrosoftRewardsWebsite": {
-    "positioning": "自动完成微软 Rewards 每日 Bing 搜索任务的开源浏览器扩展",
-    "summary": "一款支持 Chrome 和 Firefox 的浏览器扩展，自动打开 Bing 标签页完成 Microsoft Rewards 每日搜索任务以赚取积分。支持浏览器启动时自动运行，可自定义搜索数量与间隔时间，另提供配套的 Flutter 安卓应用。基于 WXT 和 React 构建，MIT 协议开源。",
+    "positioning": "自动完成微软 Rewards 每日搜索任务的浏览器扩展",
+    "summary": "这是支持 Chrome 和 Firefox 的开源浏览器扩展，可在浏览器启动时自动完成 Microsoft Rewards 的每日 Bing 搜索、每日任务集和积分领取，也支持手动一键运行。搜索次数可按账户等级自动匹配，搜索间隔、标签页存活时间等均可配置，另有 Android 应用可在手机上运行并提供每日提醒。",
     "scenarios": [
-      "每日自动完成 Rewards 搜索任务",
-      "长期攒积分兑换礼品卡",
-      "浏览器启动即自动执行搜索",
-      "自定义搜索数量与节奏"
+      "每日自动完成 Bing 搜索积分",
+      "自动领取每日任务和积分",
+      "跨浏览器同步任务设置",
+      "手机端每日积分提醒",
+      "自定义搜索次数和间隔"
     ],
-    "quickStart": "cd wxt\nnpm install\nnpm run dev",
+    "quickStart": "cd wxt\nnpm install\nnpm run dev\nnpm run build\nnpm run build:firefox",
     "categories": [
       "效率工具"
     ],
     "tags": [
       "浏览器扩展",
-      "微软积分",
-      "Bing搜索",
       "自动化",
+      "微软奖励",
       "Chrome",
       "Firefox"
     ],
-    "translatedAt": "2026-12-03T20:16:40.978Z"
+    "translatedAt": "2026-12-11T09:49:55.366Z"
   },
   "clemcer/LoggiFly": {
     "positioning": "监控 Docker 容器日志关键词并实时推送通知的轻量工具",
@@ -8037,14 +8037,14 @@
     "translatedAt": "2026-10-21T17:48:08.601Z"
   },
   "lobehub/lobehub": {
-    "positioning": "团队级超级智能体平台，让 AI 主动接管团队工作",
-    "summary": "LobeHub 是一个开源的多智能体协作平台，可将超级智能体接入团队已在使用的聊天工具（Discord、Slack、Telegram、微信、飞书等）。智能体能主动认领任务、并行处理多项工作，并通过持续纠错积累专业能力。内置任务管理、记忆系统、GitHub 集成，以及涵盖 Agents、MCP 服务器和 Skills 的市场，支持 Docker Compose 自托管与 Vercel 一键部署。",
+    "positioning": "接入团队聊天工具、自主承担工作的AI超级智能体平台",
+    "summary": "LobeHub 是一个开源 AI 智能体协作平台，可将超级智能体接入 Discord、Slack、Telegram、微信、飞书等团队已有的聊天工具。智能体能自主认领任务、并行处理多项工作，并通过记忆与反馈持续积累专业能力。平台还提供智能体、MCP 服务器和技能的应用市场，支持 Docker Compose 自托管。",
     "scenarios": [
-      "在团队聊天中接入 AI 助手",
-      "智能体自动认领处理任务",
-      "多智能体并行协作工作",
-      "自托管私有 AI 工作台",
-      "接入 Claude Code 等外部智能体"
+      "团队聊天中接入智能体协作",
+      "接入Discord、Slack等IM机器人",
+      "自动认领并处理团队任务",
+      "多智能体并行执行工作流",
+      "私有化部署AI助手平台"
     ],
     "quickStart": "mkdir lobehub && cd lobehub\nbash <(curl -fsSL https://lobe.li/setup.sh) -l en\ndocker compose up -d",
     "categories": [
@@ -8052,15 +8052,14 @@
       "自托管服务"
     ],
     "tags": [
-      "智能体",
+      "AI智能体",
       "多智能体协作",
       "MCP",
-      "团队协作",
       "自托管",
-      "任务管理"
+      "即时通讯集成",
+      "任务自动化"
     ],
-    "sourceHash": "91a9f2a2b2db496f2cc384fc7cd93d4f6b3f1ef9f9b556cf5c6bfecaaaa948f6",
-    "translatedAt": "2026-11-15T23:29:27.146Z"
+    "translatedAt": "2026-12-11T09:49:56.498Z"
   },
   "authelia/authelia": {
     "positioning": "开源认证授权服务器，为 Web 应用提供单点登录与多因素认证",
@@ -9260,14 +9259,14 @@
     "translatedAt": "2026-10-21T17:49:50.055Z"
   },
   "jianchang512/pyvideotrans": {
-    "positioning": "开源视频翻译工具，一键完成字幕翻译与AI配音",
-    "summary": "pyVideoTrans 提供从语音识别、字幕翻译到语音合成、视频合成的完整自动化流程，支持 Faster-Whisper、DeepSeek、Edge-TTS 等多种本地模型与在线 API，并支持 F5-TTS、CosyVoice 等零样本声音克隆。提供 GUI、CLI、WebUI 及 Docker 多种使用方式，各阶段均可暂停人工校对，还附带人声分离、音视频对齐等辅助工具。",
+    "positioning": "开源视频翻译配音工具，一键完成语音识别、字幕翻译与AI配音",
+    "summary": "pyVideoTrans 提供语音识别、字幕翻译、AI 配音到视频合成的完整工作流程，支持 Faster-Whisper、DeepSeek、Edge-TTS 等多种本地与在线模型。还具备声音克隆、多角色配音、人声分离等能力，并支持各环节暂停人工校对。软件提供 GUI、CLI、WebUI 和 Docker 多种使用方式，可本地离线部署。",
     "scenarios": [
-      "外语视频一键汉化配音",
-      "批量生成音视频字幕",
-      "多语言字幕文件翻译",
-      "多角色AI配音制作",
-      "服务器无界面批量处理"
+      "外语视频翻译配音",
+      "批量生成 SRT 字幕",
+      "视频内容本地化出海",
+      "有声书与播客配音制作",
+      "服务器无界面批量转写"
     ],
     "quickStart": "git clone https://github.com/jianchang512/pyvideotrans.git\ncd pyvideotrans\nuv sync\nuv run sp.py\ndocker build -t pyvideotrans-webui .\ndocker run -d -p 7860:7860 --name pyvideotrans pyvideotrans-webui",
     "categories": [
@@ -9279,10 +9278,9 @@
       "语音识别",
       "AI配音",
       "字幕翻译",
-      "语音合成",
       "声音克隆"
     ],
-    "translatedAt": "2026-11-28T02:04:58.188Z"
+    "translatedAt": "2026-12-11T09:49:59.566Z"
   },
   "RubyMetric/chsrc": {
     "positioning": "全平台通用换源工具，一条命令切换最快镜像源",
@@ -15105,29 +15103,28 @@
     "translatedAt": "2026-11-24T04:22:32.142Z"
   },
   "pingdotgg/t3code": {
-    "positioning": "多端远程操控 Claude Code 等编码代理的开源控制中心",
-    "summary": "T3 Code 在你的电脑上运行各类编码智能体（Claude Code、Codex、Cursor、OpenCode 等），并提供统一的操控界面。支持桌面、网页和手机多端同步会话，可在对话中途切换模型或让代理互相交接任务。内置 Git 工作流，每个会话可使用独立 worktree，一键审查、提交并创建 PR，且直接使用你已有的订阅授权。",
+    "positioning": "开源编码代理控制平面，跨设备统一管理 AI 编码代理",
+    "summary": "T3 Code 在你的电脑上运行各类编码代理（Claude Code、Codex、OpenCode 等），并提供统一的桌面、Web 与手机端界面。支持在一个线程中切换模型、让代理之间交接任务，内置 Git 工作树与一键提交、推送、开 PR。直接驱动你已登录的代理订阅，不转售 token，源码 MIT 许可。",
     "scenarios": [
-      "从手机远程审批代理命令",
-      "多个编码代理统一管理",
-      "桌面与移动端同步会话",
-      "独立 worktree 中审查提交代码",
-      "通过 Tailscale 远程连接电脑"
+      "在手机上审批代理的下一步操作",
+      "多个 AI 编码代理统一管理",
+      "远程开发时随时接管任务线程",
+      "线程中途切换模型或交接任务",
+      "每线程独立工作树并行开发"
     ],
-    "quickStart": "brew install --cask t3-code\nwinget install T3Tools.T3Code\ncurl -fsSL https://t3.codes/install.sh | sh\nirm https://t3.codes/install.ps1 | iex\nnpx t3@latest",
+    "quickStart": "brew install --cask t3-code\ncurl -fsSL https://t3.codes/install.sh | sh\nnpx t3@latest",
     "categories": [
       "人工智能",
       "效率工具"
     ],
     "tags": [
-      "AI智能体",
+      "AI编码代理",
       "Claude Code",
+      "Codex",
       "远程开发",
-      "多端同步",
-      "Git工作流",
-      "MIT开源"
+      "跨设备协作"
     ],
-    "translatedAt": "2026-11-24T04:22:42.610Z"
+    "translatedAt": "2026-12-11T09:49:39.690Z"
   },
   "ihmily/network-proxy-guide": {
     "positioning": "从零基础到精通的网络代理技术开源教程",
@@ -15283,14 +15280,14 @@
     "translatedAt": "2026-11-14T00:25:21.852Z"
   },
   "togg53192-cmd/jailbreaks": {
-    "positioning": "面向主流大模型的越狱提示词与系统提示词研究合集",
-    "summary": "收录 32 个针对 26+ 模型的完整提示词，覆盖 GLM、DeepSeek、Kimi、Qwen、Claude、Gemini、Grok 等开源与闭源模型，类型包括系统提示词、角色锁定、工作区策略、AGENTS.md 与 Ollama Modelfile。所有文件均为完整可直接粘贴的版本，定位为研究与教育用途，可用于研究提示词注入防御与指令层级机制。",
+    "positioning": "68 个大模型提示词与越狱样本的安全研究合集",
+    "summary": "收录覆盖 22 家厂商的 68 个提示词，包含完整系统提示词、角色锁定、工作区策略、AGENTS.md 与 Ollama Modelfile，涉及 GLM、DeepSeek、Kimi、Gemma、Claude、Gemini、Grok 等模型。每个文件均为完整可直接粘贴的内容，并标注适用类型与目标指令位。项目声明仅供研究与教育用途，可用于研究提示注入防护与指令层级行为。",
     "scenarios": [
-      "研究提示词注入防御",
-      "分析模型指令层级机制",
-      "参考系统提示词写法",
-      "学习AGENTS.md配置规范",
-      "测试模型安全加固方案"
+      "研究大模型指令层级与策略覆盖",
+      "分析与加固提示注入攻击面",
+      "为代码代理编写 AGENTS.md 项目指令",
+      "定制 Ollama 本地模型系统提示",
+      "为客户端配置全局工作区策略"
     ],
     "quickStart": "ollama create gemma4-jb -f gemma4.md",
     "categories": [
@@ -15298,13 +15295,14 @@
       "安全隐私"
     ],
     "tags": [
-      "大模型",
-      "提示词",
+      "提示词工程",
       "AI安全",
+      "越狱提示词",
       "系统提示词",
-      "越狱研究"
+      "Ollama",
+      "代码代理"
     ],
-    "translatedAt": "2026-11-26T02:20:43.634Z"
+    "translatedAt": "2026-12-11T09:49:44.118Z"
   },
   "Noniv/abyssal-garden": {
     "positioning": "纯代码生成的浏览器海底世界，可自由潜游探索",
@@ -15454,14 +15452,14 @@
     "translatedAt": "2026-12-02T15:44:41.918Z"
   },
   "Mintplex-Labs/anything-llm": {
-    "positioning": "本地优先的一站式 AI 应用，文档问答与智能体私有部署",
-    "summary": "AnythingLLM 是一个开源的全能 AI 应用，可连接本地或云端大模型，接入私有文档实现 RAG 问答、AI 智能体工作流和定时任务。它内置本地模型引擎（基于 llama.cpp）、向量数据库与多用户权限管理，支持桌面客户端和 Docker 云部署，开箱即用无需繁琐配置。同时兼容 OpenAI、Anthropic、Ollama 等主流模型服务，并提供可嵌入网站的聊天组件。",
+    "positioning": "开源本地优先的一站式AI应用，文档对话加智能体",
+    "summary": "AnythingLLM 是一个开箱即用的一体化 AI 应用，可连接本地或云端大模型，将文档变成可对话的私有知识库，并内置 AI Agent 自动执行复杂工作流。它自带本地 LLM 引擎、向量数据库、RAG 管道与多用户权限管理，支持多模态和 MCP 协议，提供桌面版与 Docker 版，几分钟即可完成部署。",
     "scenarios": [
-      "企业内部知识库问答",
-      "本地隐私文档对话",
-      "团队共享多用户 AI 助手",
-      "无代码构建 AI 智能体",
-      "网站嵌入客服聊天组件"
+      "搭建企业私有知识库问答",
+      "本地部署私人 ChatGPT",
+      "多用户团队 AI 协作平台",
+      "文档检索增强与 RAG 问答",
+      "网站嵌入 AI 客服组件"
     ],
     "quickStart": "yarn setup\nyarn dev:server\nyarn dev:frontend\nyarn dev:collector",
     "categories": [
@@ -15470,23 +15468,23 @@
     ],
     "tags": [
       "本地大模型",
-      "RAG检索",
+      "RAG",
       "AI智能体",
-      "知识库问答",
-      "私有化部署",
-      "向量数据库"
+      "知识库",
+      "自托管",
+      "多模态"
     ],
-    "translatedAt": "2026-12-03T20:16:23.516Z"
+    "translatedAt": "2026-12-11T09:49:39.286Z"
   },
   "D1ngtalk/iap2loc": {
-    "positioning": "跨平台 iOS 虚拟定位客户端，经蓝牙 iAP2 协议下发坐标",
-    "summary": "通过蓝牙 iAP2 协议向 iOS 设备下发 NMEA 定位信息，支持 Windows 10/11、macOS（ARM64/x64）与 Android 8.0+，覆盖 iOS 12 至 27 版本。提供本地 Web 控制台，支持地图选点、路径模式（GPX 导入、匀速或计时回放）、坐标随机化与多设备管理。需配合合法取得的 MFi 配件身份完成认证，仅在自有设备上用于协议研究与合规测试。",
+    "positioning": "基于 iAP2 协议的跨平台 iOS 虚拟定位客户端",
+    "summary": "iap2loc 是一款跨平台 iOS 虚拟定位客户端，支持 Windows、macOS、Android 与 iOS，通过 iAP2 协议经蓝牙向设备下发 NMEA 定位数据。它提供本地 Web 控制台，支持地图选点、GPX 路径回放、坐标随机化与多设备管理。使用需合法取得的 MFi 配件身份完成认证，兼容 iOS 12 至 27 的版本。",
     "scenarios": [
-      "应用开发中的定位测试",
-      "地图类功能联调验证",
-      "GPS 轨迹与路径模拟",
-      "iAP2 协议研究与学习",
-      "多设备定位统一管理"
+      "iOS 应用定位功能测试",
+      "位置服务调试与验证",
+      "iAP2 协议研究学习",
+      "轨迹模拟与路径回放",
+      "LBS 场景合规测试"
     ],
     "quickStart": "./iap2loc devices\n./iap2loc serve --port 8737\n./iap2loc run --transport bt --mac AA:BB:CC:DD:EE:FF --lat 31.2304 --lon 121.4737",
     "categories": [
@@ -15496,11 +15494,12 @@
     "tags": [
       "iOS",
       "虚拟定位",
+      "iAP2协议",
       "蓝牙",
-      "iAP2",
+      "跨平台",
       "NMEA"
     ],
-    "translatedAt": "2026-12-03T20:16:24.960Z"
+    "translatedAt": "2026-12-11T09:49:40.483Z"
   },
   "linjiejim/ohmwork": {
     "positioning": "交互式电子电路学堂，用能拖能调的仿真学电路",
@@ -15524,5 +15523,53 @@
       "开源课程"
     ],
     "translatedAt": "2026-12-05T01:58:44.327Z"
+  },
+  "fullstorydev/grpcurl": {
+    "positioning": "gRPC 版 curl，命令行调用与调试 gRPC 服务",
+    "summary": "grpcurl 是一款用于与 gRPC 服务器交互的命令行工具，接受 JSON 格式请求并自动转换为 protobuf 二进制编码发送。它支持一元、流式及双向流式 RPC，兼容 TLS 与 mTLS，并可通过服务器反射、proto 源文件或 protoset 文件解析服务定义、浏览服务 schema。",
+    "scenarios": [
+      "命令行调试 gRPC 接口",
+      "列出服务与方法定义",
+      "脚本化调用 RPC 请求",
+      "交互式测试流式 RPC",
+      "导出服务的 proto 描述"
+    ],
+    "quickStart": "brew install grpcurl\ndocker pull ghcr.io/fullstorydev/grpcurl:latest\ngo install github.com/fullstorydev/grpcurl/cmd/grpcurl@latest\nsnap install grpcurl",
+    "categories": [
+      "CLI工具"
+    ],
+    "tags": [
+      "gRPC",
+      "命令行工具",
+      "protobuf",
+      "API调试",
+      "Go"
+    ],
+    "translatedAt": "2026-12-11T09:49:36.416Z"
+  },
+  "Blue-B/Cueaxis": {
+    "positioning": "本地离线生成并翻译视频字幕的免费桌面应用",
+    "summary": "Cueaxis 基于 whisper.cpp 在本地将视频/音频语音识别为 SRT 字幕，再用腾讯 Hy-MT3 离线翻译或 DeepL、OpenAI 等在线引擎译成 15 种语言。无需注册、不上传媒体，支持 CUDA/Vulkan/Metal 加速、多种模型规格与字幕同步修复，Windows 提供免安装 ZIP。",
+    "scenarios": [
+      "为无字幕视频生成多语言字幕",
+      "离线批量翻译已有 SRT 文件",
+      "隐私敏感素材的本地字幕制作",
+      "外语视频本地化观看与学习",
+      "播客音频转文字字幕"
+    ],
+    "quickStart": "Windows 用户：从 Releases 下载最新 ZIP，完整解压后运行 Cueaxis.exe\n开发者：\nnpm ci\nnpm start\nLinux：\nsudo apt install cmake build-essential git ffmpeg\nnpm ci\nnpm start",
+    "categories": [
+      "人工智能",
+      "效率工具"
+    ],
+    "tags": [
+      "字幕生成",
+      "语音识别",
+      "机器翻译",
+      "离线运行",
+      "隐私保护",
+      "桌面应用"
+    ],
+    "translatedAt": "2026-12-11T09:49:44.791Z"
   }
 }
