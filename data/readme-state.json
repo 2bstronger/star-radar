@@ -10,8 +10,8 @@
     "harshsinghsv/swiftdl": {
       "active": true,
       "starredAt": "2026-11-11T10:46:09Z",
-      "fingerprint": "blob:f4a69b678e55f43723220ad05ce74f040227b52e",
-      "lastAttemptAt": "2026-12-05T01:58:30.949Z"
+      "fingerprint": "blob:21c882c4bb16f3e8a8e7402ac21c72c320775346",
+      "lastAttemptAt": "2026-12-12T10:13:27.739Z"
     },
     "hummingbot/hummingbot": {
       "active": true,
@@ -101,10 +101,10 @@
       "fingerprint": "blob:7cca5821f577657e98ee208e80cf525d551a054f"
     },
     "qingjian-team/qingjian": {
-      "active": false,
+      "active": true,
       "starredAt": "2026-09-17T02:28:23Z",
-      "fingerprint": "blob:fe9dbe7c06674f5c7ed8e15e0688ffa016c518db",
-      "lastAttemptAt": "2026-12-02T15:44:12.678Z"
+      "fingerprint": "blob:337f125e8c6aab77e3c37286134ff68eb3106fd8",
+      "lastAttemptAt": "2026-12-12T10:13:27.876Z"
     },
     "linesoft2/TaskMonitor": {
       "active": true,
@@ -586,8 +586,8 @@
     "luongnv89/claude-howto": {
       "active": true,
       "starredAt": "2026-06-24T08:12:37Z",
-      "newPending": false,
-      "fingerprint": "blob:0b7f9df07a752d74e6e69583473d7b817ca3e807"
+      "fingerprint": "blob:a05a7c39d6f7ecbdd1e10f9c045753f8cf8660e7",
+      "lastAttemptAt": "2026-12-12T10:13:30.614Z"
     },
     "helloianneo/ian-xiaohei-scenes": {
       "active": true,
@@ -1308,8 +1308,8 @@
     "hesreallyhim/awesome-claude-code": {
       "active": true,
       "starredAt": "2025-09-08T09:32:10Z",
-      "fingerprint": "blob:40432613e1f106ff7e35beb5fc3deea3b1cfe704",
-      "lastAttemptAt": "2026-12-05T01:58:41.057Z"
+      "fingerprint": "blob:db937a5033b258c4c589be9d95710fbcbbf5aaba",
+      "lastAttemptAt": "2026-12-12T10:13:34.959Z"
     },
     "winfunc/opcode": {
       "active": true,
@@ -1438,8 +1438,8 @@
     "voideditor/void": {
       "active": true,
       "starredAt": "2025-05-15T03:30:05Z",
-      "newPending": false,
-      "fingerprint": "blob:219b1d6b6b480dbd36e39281792c32956f946067"
+      "fingerprint": "blob:beba6e54181f45252d5a02393167c2c903947193",
+      "lastAttemptAt": "2026-12-12T10:13:35.825Z"
     },
     "tgbot-collection/SearchGram": {
       "active": true,
@@ -1822,8 +1822,8 @@
     "bin456789/reinstall": {
       "active": true,
       "starredAt": "2024-07-25T09:35:34Z",
-      "fingerprint": "blob:9b62f675a3afb2f47b00432c43a8c7fb3b521e4a",
-      "lastAttemptAt": "2026-12-05T01:58:47.362Z"
+      "fingerprint": "blob:4246148d80a46824a4f98a8e5fc0a0f1d45e8452",
+      "lastAttemptAt": "2026-12-12T10:13:38.587Z"
     },
     "PKUFlyingPig/cs-self-learning": {
       "active": true,
@@ -1996,8 +1996,8 @@
     "TriliumNext/Trilium": {
       "active": true,
       "starredAt": "2024-01-27T14:29:34Z",
-      "fingerprint": "blob:866c9096c4e9128be0156f60aa36035a316c1a91",
-      "lastAttemptAt": "2026-12-05T01:58:48.690Z"
+      "fingerprint": "blob:24cc3d1cb29146769dd4c195689774c2241b0778",
+      "lastAttemptAt": "2026-12-12T10:13:39.947Z"
     },
     "clash-verge-rev/clash-verge-rev": {
       "active": true,
@@ -3683,8 +3683,8 @@
     "linjiejim/ohmwork": {
       "active": true,
       "starredAt": "2026-12-04T08:04:28Z",
-      "lastAttemptAt": "2026-12-05T01:58:30.754Z",
-      "fingerprint": "blob:5cbbb026e3f3339348981f1b1c973c88cd44e23a"
+      "lastAttemptAt": "2026-12-12T10:13:27.539Z",
+      "fingerprint": "blob:3b8c1c1d6c7b08a0492e990e2584a87b5ceab38b"
     },
     "fullstorydev/grpcurl": {
       "active": true,

@@ -1960,29 +1960,29 @@
     "translatedAt": "2026-12-07T01:22:42.094Z"
   },
   "qingjian-team/qingjian": {
-    "positioning": "Rust 写的开源拼音输入法，本地离线成句，候选旁附外语译词",
-    "summary": "青简是一款开源跨平台的智能拼音输入法，支持全拼、九套双拼、注音、五笔等输入方案，并内置可离线运行的端侧整句模型。整句、纠错与习惯学习全部在本机完成，无需账号、不上传输入内容。候选词旁可附带英、日、西、越、德语译词，并支持局域网内设备间剪贴板同步。",
+    "positioning": "开源跨平台智能输入法，整句纠错全程本地离线完成",
+    "summary": "青简是一款基于 Rust 的开源智能输入法，支持全拼、九套双拼、五笔与整句输入，内置两款离线整句模型，可在无网络环境下完成整句生成、拼写纠错与模糊音匹配。所有输入记录与学习习惯仅保存在本机，无需账号、无统计上报，支持 macOS、Windows、Linux 与 Android。候选词旁还可附英语、日语等多语种译词，兼顾外语学习。",
     "scenarios": [
-      "长句整句智能输入",
-      "边打字边学外语词汇",
-      "隐私敏感的离线输入",
-      "双拼、五笔多方案打字",
-      "局域网设备同步剪贴板"
+      "隐私敏感用户的日常中文输入",
+      "离线环境下的整句与纠错输入",
+      "双拼、五笔用户的高效打字",
+      "打字时顺带学习外语译词",
+      "局域网内电脑手机互传剪贴板"
     ],
-    "quickStart": "见 README",
+    "quickStart": "官网下载安装包：https://qingjian.app/download（README 注明未上架任何包管理器，Linux 提供 deb/rpm/AppImage，Android 预览版 APK 见 GitHub Releases）",
     "categories": [
       "效率工具",
-      "人工智能"
+      "其他"
     ],
     "tags": [
       "输入法",
       "拼音",
-      "离线",
+      "双拼五笔",
+      "离线模型",
       "隐私保护",
-      "整句输入",
-      "外语学习"
+      "跨平台"
     ],
-    "translatedAt": "2026-12-02T15:44:47.578Z"
+    "translatedAt": "2026-12-12T10:13:45.845Z"
   },
   "huangbai-AI/sd-2-5-prompt": {
     "positioning": "用五段式公式编写 Seedance 2.5 视频生成提示词的 Skill",
@@ -3947,29 +3947,28 @@
     "translatedAt": "2026-12-05T01:58:46.947Z"
   },
   "luongnv89/claude-howto": {
-    "positioning": "可视化、实例驱动的 Claude Code 系统学习指南",
-    "summary": "这是一份从入门到进阶的 Claude Code 图解教程，通过 10 个递进模块系统讲解斜杠命令、记忆、技能、子代理、MCP、钩子与插件等核心功能。教程配有 Mermaid 原理图、可直接复制到项目中的生产级模板，以及自我测评测验帮助定位知识盲区。完整学习路径约 11-13 小时，复制模板 15 分钟即可获得实际价值。",
+    "positioning": "Claude Code 可视化实例教程，附可直接复制的实战模板",
+    "summary": "一套以示例驱动的 Claude Code 系统教程，覆盖斜杠命令、记忆、技能、子代理、MCP、Hooks、插件等全部功能。每个模块配有 Mermaid 图解和即拷即用的生产级配置模板，提供从入门到进阶的引导式学习路径（约 11-13 小时）与自测问答，还支持生成 EPUB 离线阅读。",
     "scenarios": [
-      "系统学习 Claude Code 各项功能",
-      "搭建团队 AI 编程协作工作流",
-      "构建自动化代码评审流程",
-      "配置 MCP 与钩子实现自动化",
-      "生成 EPUB 离线阅读学习"
+      "Claude Code 新手入门学习",
+      "搭建自动化代码审查流程",
+      "团队统一 AI 编程规范",
+      "CI/CD 与部署自动化",
+      "进阶掌握 Hooks 与 MCP"
     ],
-    "quickStart": "git clone https://github.com/luongnv89/claude-howto.git\ncd claude-howto\nmkdir -p /path/to/your-project/.claude/commands\ncp 01-slash-commands/optimize.md /path/to/your-project/.claude/commands/\ncp 02-memory/project-CLAUDE.md /path/to/your-project/CLAUDE.md\ncp -r 03-skills/code-review-specialist ~/.claude/skills/",
+    "quickStart": "git clone https://github.com/luongnv89/claude-howto.git\ncd claude-howto\nmkdir -p /path/to/your-project/.claude/commands\ncp 01-slash-commands/optimize.md /path/to/your-project/.claude/commands/\ncp -r 03-skills/code-review-specialist ~/.claude/skills/",
     "categories": [
       "学习资源",
       "人工智能"
     ],
     "tags": [
       "Claude Code",
-      "AI编程",
-      "学习指南",
       "教程",
-      "可复用模板"
+      "AI编程",
+      "实战模板",
+      "开发效率"
     ],
-    "sourceHash": "72c8dc846dd70dd83dec5f946b85da8fc272a176c5664d7d661917f500e3cf73",
-    "translatedAt": "2026-11-14T23:14:07.580Z"
+    "translatedAt": "2026-12-12T10:13:41.317Z"
   },
   "helloianneo/ian-xiaohei-scenes": {
     "positioning": "为中文文章生成小黑实物场景配图的 Codex Skill",
@@ -7014,29 +7013,29 @@
     "translatedAt": "2026-11-21T23:53:42.246Z"
   },
   "hesreallyhim/awesome-claude-code": {
-    "positioning": "Claude Code 精选资源大全：技能、插件与工作流导航",
-    "summary": "由社区精心策划的 Claude Code 资源合集，收录了 Anthropic 官方文档、智能体技能、编排框架、状态栏工具、安全护栏、可观测性面板等数百个高质量项目。内容按文档学习、智能体编排、安全、测试、设计等主题分类，每条均附维护状态与评价，兼顾新手入门与进阶玩家。",
+    "positioning": "精选 Claude Code 优质资源合集，助你玩转 AI 编程",
+    "summary": "这是一个人工精选的 Claude Code 资源合集，收录了官方指南、技能（Skills）、子代理、状态栏工具、插件、安全防护、可观测性等各领域的优质项目。列表按主题分类整理，覆盖从入门学习到高级工作流编排的完整生态，适合新手和资深用户。每个条目附有维护者、活跃度和许可证等徽章信息，便于快速判断资源质量。",
     "scenarios": [
-      "寻找 Claude Code 技能与插件",
-      "学习智能体工作流最佳实践",
-      "调研多智能体编排方案",
-      "了解 agent 安全与沙箱隔离",
-      "追踪 Claude Code 生态动态"
+      "寻找 Claude Code 插件与技能",
+      "系统学习 AI 编程最佳实践",
+      "搭建多代理协作工作流",
+      "监控代理会话与成本用量",
+      "了解 Claude Code 生态全貌"
     ],
     "quickStart": "见 README",
     "categories": [
-      "人工智能",
-      "学习资源"
+      "学习资源",
+      "人工智能"
     ],
     "tags": [
       "Claude Code",
-      "资源合集",
-      "AI智能体",
-      "编程助手",
-      "工作流",
-      "awesome列表"
+      "AI编程",
+      "资源清单",
+      "Anthropic",
+      "编码助手",
+      "Agent技能"
     ],
-    "translatedAt": "2026-12-05T01:58:52.559Z"
+    "translatedAt": "2026-12-12T10:13:47.145Z"
   },
   "SuperClaude-Org/SuperClaude_Framework": {
     "positioning": "增强 Claude Code 的配置框架，提供结构化开发命令与智能代理",
@@ -7617,14 +7616,14 @@
     "translatedAt": "2026-10-21T17:47:01.506Z"
   },
   "voideditor/void": {
-    "positioning": "开源 AI 代码编辑器，VS Code 分支，Cursor 开源替代",
-    "summary": "Void 是基于 VS Code 分支的开源 AI 代码编辑器，支持在代码库上运行 AI 代理、检查点管理与变更可视化，可接入任意模型或本地部署，消息直连服务商且不保留用户数据。项目现已停止维护，但其代码库指南详细记录了扩展 VS Code 构建管道、集成 React + Tailwind、自研 AI 提供商实现等经验，仍是分叉 VS Code 的优质参考。",
+    "positioning": "开源版 Cursor，基于 VS Code 的 AI 代码编辑器",
+    "summary": "Void 是从 VS Code 分叉而来的开源 AI 代码编辑器，支持在代码库上运行 AI 代理、检查点管理和可视化改动。它可接入任意模型或本地托管模型，消息直接发送给服务商、不保留用户数据，全部源码开放。",
     "scenarios": [
-      "在本地代码库使用 AI 代理",
-      "接入自选或本地部署的大模型",
-      "对数据隐私敏感的 AI 辅助编程",
-      "参考架构开发自己的 VS Code 分支",
-      "下载旧版本体验开源 AI 编辑器"
+      "用 AI 代理重构现有代码库",
+      "本地托管模型保护代码隐私",
+      "寻找 Cursor 的开源替代",
+      "基于 VS Code 定制私有编辑器",
+      "可视化审查 AI 生成的改动"
     ],
     "quickStart": "见 README",
     "categories": [
@@ -7635,12 +7634,11 @@
       "AI编辑器",
       "VS Code",
       "开源替代",
-      "LLM",
-      "代码编辑器",
-      "TypeScript"
+      "本地模型",
+      "AI编程",
+      "开发者工具"
     ],
-    "sourceHash": "1b45728b9c74636bc681a271a6dd331eacb6f4b35d094bbd3337b04a2b5de4a8",
-    "translatedAt": "2026-10-21T17:47:01.759Z"
+    "translatedAt": "2026-12-12T10:13:42.259Z"
   },
   "lihaoyun6/QuickRecorder": {
     "positioning": "基于 ScreenCapture Kit 的轻量化 macOS 录屏工具",
@@ -9209,29 +9207,29 @@
     "translatedAt": "2026-11-15T23:29:48.952Z"
   },
   "bin456789/reinstall": {
-    "positioning": "VPS 一键重装系统脚本，支持 Linux 与 Windows",
-    "summary": "Shell 编写的一键重装脚本，可将 VPS 重装为 20 种常见 Linux 发行版或 Windows 官方原版 ISO，也支持 DD Raw 镜像、引导到 Alpine Live OS、netboot.xyz 与 Talos。自动配置动静态 IP 和 VirtIO 等公有云驱动，专门适配低内存小鸡，通过分区表 ID 识别硬盘避免写错盘，支持 BIOS、EFI 引导与 ARM 服务器。",
+    "positioning": "VPS 一键重装 Linux/Windows 系统脚本",
+    "summary": "一键将 VPS 重装到 Debian、Ubuntu、Arch 等 20 种常见 Linux 发行版，或使用官方原版 ISO 安装 Windows，支持 Linux 与 Windows 任意方向互装。还支持 DD 镜像写入、引导到 Alpine Live OS、netboot.xyz 和 Talos 维护模式。自动适配静态 IP、纯 IPv6 等复杂网络并安装 VirtIO 等云驱动，低内存小鸡也能使用。",
     "scenarios": [
-      "VPS 更换操作系统",
-      "Linux 与 Windows 互换",
+      "VPS 更换或重装操作系统",
+      "低内存小鸡安装系统",
+      "Linux 与 Windows 互装",
       "DD 自定义镜像到硬盘",
-      "低内存服务器安装系统",
-      "引导 Alpine 备份恢复硬盘"
+      "引导 Alpine 内存系统救砖"
     ],
     "quickStart": "curl -O https://raw.githubusercontent.com/bin456789/reinstall/main/reinstall.sh || wget -O ${_##*/} $_\nbash reinstall.sh debian 12",
     "categories": [
-      "DevOps运维",
-      "CLI工具"
+      "CLI工具",
+      "DevOps运维"
     ],
     "tags": [
       "VPS",
       "系统重装",
       "DD镜像",
-      "Shell脚本",
-      "Linux",
-      "Windows"
+      "Linux发行版",
+      "Windows安装",
+      "Shell脚本"
     ],
-    "translatedAt": "2026-12-05T01:59:04.419Z"
+    "translatedAt": "2026-12-12T10:14:06.882Z"
   },
   "zhulu111/ComfyUI_Bxb": {
     "positioning": "一键将 ComfyUI 工作流转换为可支付变现的小程序",
@@ -9856,29 +9854,28 @@
     "translatedAt": "2026-10-21T17:50:44.336Z"
   },
   "TriliumNext/Trilium": {
-    "positioning": "开源层级笔记应用，专注构建大型个人知识库",
-    "summary": "Trilium Notes 是免费开源的跨平台层级笔记应用，支持无限深度的笔记树、富文本编辑、代码笔记、思维导图、关系图谱和地理地图等多种笔记类型。数据本地优先存储，可自托管同步服务器实现多端同步，并提供笔记加密、公共分享、脚本扩展和 REST API 自动化，可流畅管理十万条以上笔记。桌面端之外还提供网页与移动端访问，支持 Evernote 和 Markdown 导入导出。",
+    "positioning": "开源跨平台层级笔记应用，构建大型个人知识库",
+    "summary": "Trilium Notes 是一款免费开源、跨平台的层级笔记应用，专注于搭建大型个人知识库。支持无限层级树形结构、富文本编辑、代码高亮、Mermaid 图表、画板与思维导图等多种笔记类型，还可通过自托管同步服务器实现多端同步。支持笔记加密、脚本扩展、REST API 自动化，可流畅管理超过十万条笔记，并提供桌面端、Android 应用和移动网页版。",
     "scenarios": [
-      "搭建个人知识库",
-      "自托管多端笔记同步",
-      "网页内容剪藏与整理",
-      "公开发布分享个人笔记",
-      "加密保护隐私笔记"
+      "构建个人知识库与个人 Wiki",
+      "自托管笔记同步服务",
+      "代码片段与技术文档管理",
+      "日记、看板、日历式笔记管理",
+      "从 Notion、Evernote 迁移笔记"
     ],
-    "quickStart": "见 README",
+    "quickStart": "winget install TriliumNext.Notes\nbrew install --cask trilium-notes\npnpm run server:start",
     "categories": [
       "效率工具",
       "自托管服务"
     ],
     "tags": [
-      "笔记",
+      "笔记应用",
       "知识库",
-      "个人Wiki",
-      "自托管",
       "本地优先",
-      "多端同步"
+      "自托管",
+      "跨平台"
     ],
-    "translatedAt": "2026-12-05T01:59:04.075Z"
+    "translatedAt": "2026-12-12T10:13:48.991Z"
   },
   "wanghongenpin/proxypin": {
     "positioning": "开源免费的全平台 HTTP(S) 抓包调试工具",
@@ -15230,14 +15227,14 @@
     "translatedAt": "2026-11-07T22:53:42.711Z"
   },
   "harshsinghsv/swiftdl": {
-    "positioning": "开源多线程下载管理器，浏览器接管下载，断点续传不重来",
-    "summary": "SwiftDL 是用 Rust 和 Tauri 打造的跨平台下载管理器，可将单个文件拆分为最多 32 个连接同时下载，并直接写入最终文件，无需合并步骤。它每秒保存进度，崩溃或断网后可立即续传；配合浏览器扩展可接管浏览器下载（携带 Cookies），还支持视频网站下载、磁力链接、aria2 兼容 API 远程控制和手机二维码推送。安装包仅约 6 MB，无任何遥测，MIT 协议开源。",
+    "positioning": "开源多线程下载管理器，多连接加速、即时断点续传",
+    "summary": "SwiftDL 是用 Rust + Tauri 构建的免费开源下载管理器，支持 Windows、macOS 和 Linux，可视为 IDM 的开源替代品。它将文件拆分为最多 32 个连接同时下载，各分片直接写入最终文件、无需合并步骤，进度每秒保存，崩溃断网后可即时续传。搭配浏览器扩展可携带 Cookie 接管浏览器下载，还支持视频站点下载、种子磁力链接、队列限速及 aria2 兼容 API。",
     "scenarios": [
-      "大文件多线程加速下载",
-      "浏览器下载自动接管续传",
-      "视频网站视频与字幕保存",
-      "断网崩溃后恢复下载任务",
-      "手机远程推送下载链接"
+      "大文件多连接加速下载",
+      "接管浏览器下载任务",
+      "网络不稳时断点续传",
+      "下载视频站点内容",
+      "批量下载链接列表"
     ],
     "quickStart": "git clone https://github.com/harshsinghsv/swiftdl\ncd swiftdl\ncargo install tauri-cli --version \"^2\" --locked\ncargo test --workspace\ncd app/src-tauri && cargo tauri dev",
     "categories": [
@@ -15245,13 +15242,13 @@
     ],
     "tags": [
       "下载管理器",
-      "Rust",
-      "Tauri",
-      "浏览器扩展",
+      "多线程下载",
       "断点续传",
-      "视频下载"
+      "浏览器扩展",
+      "视频下载",
+      "Rust"
     ],
-    "translatedAt": "2026-12-05T01:58:41.975Z"
+    "translatedAt": "2026-12-12T10:13:43.153Z"
   },
   "hummingbot/hummingbot": {
     "positioning": "开源加密货币高频交易机器人框架，支持140+交易所",
@@ -15502,27 +15499,27 @@
     "translatedAt": "2026-12-11T09:49:40.483Z"
   },
   "linjiejim/ohmwork": {
-    "positioning": "交互式电子电路学堂，用能拖能调的仿真学电路",
-    "summary": "面向电子电路初学者的交互式在线课程，共 57 节课，从欧姆定律讲到射频与 PCB 设计，最后拆解 Arduino Uno、Raspberry Pi Pico、ESP32 三块真实开源开发板。每个概念配一个能拖动调节的小实验，参数一改，算式、曲线、波形同步变化，并辅以一分钟动画讲解和随堂小题。无需注册、手机可学，另附 12 个计算器、符号速查与术语表。",
+    "positioning": "交互式电子电路学堂，动手拨仿真学电路",
+    "summary": "Ohmwork 是一门交互式电子电路在线课程，57 节课覆盖从欧姆定律、模拟与数字电路到射频和 PCB 设计。每个概念配有能拖、能调的小实验，改参数即可联动看到算式、曲线和波形变化，还含一分钟动画讲解、立体可旋转视图与 12 个随手可查的计算器。最后拆解 Arduino Uno、Raspberry Pi Pico、ESP32 三块真实开源开发板，全程无需注册、手机可用。",
     "scenarios": [
-      "电子电路零基础系统入门",
-      "嵌入式开发前补电路基础",
-      "单片机硬件知识自学参考",
-      "课堂教学演示电路概念",
-      "随手查公式符号与计算器"
+      "电子电路零基础入门",
+      "复习电路原理与公式",
+      "射频与 PCB 设计入门",
+      "单片机与传感器原理速查",
+      "拆解学习开源开发板"
     ],
-    "quickStart": "npm install\nnpm run dev    # http://localhost:5273",
+    "quickStart": "npm install\nnpm run dev",
     "categories": [
       "学习资源"
     ],
     "tags": [
       "电子电路",
       "交互式学习",
-      "仿真",
-      "硬件入门",
-      "开源课程"
+      "电路仿真",
+      "教育",
+      "开源硬件"
     ],
-    "translatedAt": "2026-12-05T01:58:44.327Z"
+    "translatedAt": "2026-12-12T10:13:35.414Z"
   },
   "fullstorydev/grpcurl": {
     "positioning": "gRPC 版 curl，命令行调用与调试 gRPC 服务",
