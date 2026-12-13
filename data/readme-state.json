@@ -209,8 +209,8 @@
     "hooosberg/AgentLimb": {
       "active": true,
       "starredAt": "2026-09-02T07:56:40Z",
-      "fingerprint": "blob:de5a61256a2bdeb146be661e0f6bf2eda367ed32",
-      "lastAttemptAt": "2026-12-06T01:05:42.228Z"
+      "fingerprint": "blob:dbcffe67a89525f25d646a6ad0147ee11dd9eb70",
+      "lastAttemptAt": "2026-12-13T08:03:18.650Z"
     },
     "XxMinor/mykvm": {
       "active": true,
@@ -257,8 +257,8 @@
     "gauthierpiarrette/highball": {
       "active": true,
       "starredAt": "2026-08-28T08:04:14Z",
-      "fingerprint": "blob:e410184735734dde8b9a38fb1a1c2cb056e763fe",
-      "lastAttemptAt": "2026-12-06T01:05:42.330Z"
+      "fingerprint": "blob:15223204b41bef5cd6ffb5bda27beb9984d565a8",
+      "lastAttemptAt": "2026-12-13T08:03:18.790Z"
     },
     "Shrey113/Android-Dex": {
       "active": true,
@@ -395,8 +395,8 @@
     "Kami958/WhoShitsonMyC": {
       "active": true,
       "starredAt": "2026-08-13T08:33:39Z",
-      "newPending": false,
-      "fingerprint": "blob:18fa77e3de98eb28a5b99d7ca3a27e70f869a0c2"
+      "fingerprint": "blob:09e09007622ecbdac1562281cb49361cc4c3cd43",
+      "lastAttemptAt": "2026-12-13T08:03:19.673Z"
     },
     "stardustai/dataset-viewer": {
       "active": true,
@@ -562,8 +562,8 @@
     "hanliang97/MatrixMedia": {
       "active": true,
       "starredAt": "2026-07-07T07:32:56Z",
-      "fingerprint": "blob:216051676170ad525c1fe4ed27dc262bd32f7a27",
-      "lastAttemptAt": "2026-12-05T01:58:33.893Z"
+      "fingerprint": "blob:f87b59c38993281758f60056bbfe049fb453d36b",
+      "lastAttemptAt": "2026-12-13T08:03:20.856Z"
     },
     "shanraisshan/claude-code-best-practice": {
       "active": true,
@@ -693,8 +693,8 @@
     "Egonex-AI/Understand-Anything": {
       "active": true,
       "starredAt": "2026-05-26T01:01:56Z",
-      "newPending": false,
-      "fingerprint": "blob:67a1a704968105ccf16ec1d6f30565f6f4f7c8e8"
+      "fingerprint": "blob:0aba9069f9e3c252a45ab18299d581ffae928cd7",
+      "lastAttemptAt": "2026-12-13T08:03:21.977Z"
     },
     "UniClipboard/UniClipboard": {
       "active": true,
@@ -729,8 +729,8 @@
     "yikart/AiToEarn": {
       "active": true,
       "starredAt": "2026-05-15T02:19:00Z",
-      "fingerprint": "blob:ba3206fa0e03dce4b358edb2333ef3b6645cea15",
-      "lastAttemptAt": "2026-12-06T01:05:44.744Z"
+      "fingerprint": "blob:0128c0acd9c0b325516096b40c37cf502f687b6c",
+      "lastAttemptAt": "2026-12-13T08:03:22.458Z"
     },
     "tinyhumansai/openhuman": {
       "active": true,
@@ -759,8 +759,8 @@
     "wuyoscar/GPT-Image2-Skill": {
       "active": true,
       "starredAt": "2026-05-11T02:05:26Z",
-      "newPending": false,
-      "fingerprint": "blob:492c318d3e86779545ee54129c77806199827c79"
+      "fingerprint": "blob:534d6d5ecd0886d100f963f54b4c5850f7346531",
+      "lastAttemptAt": "2026-12-13T08:03:22.802Z"
     },
     "stephenyin/Ear2Finger": {
       "active": true,
@@ -920,8 +920,8 @@
     "hacksider/Deep-Live-Cam": {
       "active": true,
       "starredAt": "2026-03-28T21:47:43Z",
-      "newPending": false,
-      "fingerprint": "blob:e60d6ac98f621a8a772ed0061b1d53f733fc0273"
+      "fingerprint": "blob:e1b35e591e4fe82f45c2fd80066a91fb5cb7afda",
+      "lastAttemptAt": "2026-12-13T08:03:26.225Z"
     },
     "AstrBotDevs/AstrBot": {
       "active": true,
@@ -968,7 +968,8 @@
     "AlexsJones/llmfit": {
       "active": true,
       "starredAt": "2026-03-15T04:40:30Z",
-      "fingerprint": "blob:5f8fb05e5b3d48fdeb03b4970637406f3a281b76"
+      "fingerprint": "blob:2b25e52cffb1b199fbd7b51027024016e3f9f9e1",
+      "lastAttemptAt": "2026-12-13T08:03:27.728Z"
     },
     "ghostwright/ghost-os": {
       "active": true,
@@ -1326,8 +1327,8 @@
     "wshobson/agents": {
       "active": true,
       "starredAt": "2025-09-08T09:31:54Z",
-      "fingerprint": "blob:900acc3e1745573e7973738fbb54511073dc594a",
-      "lastAttemptAt": "2026-11-30T01:30:44.618Z"
+      "fingerprint": "blob:6a8c47639e7ec67683db54059627af0738cf6cd9",
+      "lastAttemptAt": "2026-12-13T08:03:35.346Z"
     },
     "9001/copyparty": {
       "active": true,
@@ -1631,8 +1632,8 @@
     "vzhd1701/gridplayer": {
       "active": true,
       "starredAt": "2024-12-20T03:21:06Z",
-      "fingerprint": "blob:e28a6d630591c432a3ed0ea7662a2b740b02aaad",
-      "lastAttemptAt": "2026-12-06T01:05:53.100Z"
+      "fingerprint": "blob:19d7143ffa836544802d439083a896dbe9568454",
+      "lastAttemptAt": "2026-12-13T08:03:38.154Z"
     },
     "dgtlmoon/changedetection.io": {
       "active": true,
@@ -2032,8 +2033,8 @@
     "FluentRead/FluentRead": {
       "active": true,
       "starredAt": "2023-12-25T06:40:14Z",
-      "fingerprint": "blob:6a12cdc1795f264e68023d8bca7488786ef879dd",
-      "lastAttemptAt": "2026-12-06T01:05:56.638Z"
+      "fingerprint": "blob:bcb56318916afe3c19487c20eb1ef80abaac4f2f",
+      "lastAttemptAt": "2026-12-13T08:03:40.842Z"
     },
     "loonggg/DevMoneySharing": {
       "active": true,
@@ -2435,8 +2436,8 @@
     "xx025/carrot": {
       "active": true,
       "starredAt": "2023-07-16T12:48:57Z",
-      "fingerprint": "blob:ae3ca400d07ce478d092108215e262e79358992f",
-      "lastAttemptAt": "2026-12-06T01:06:00.298Z"
+      "fingerprint": "blob:32c84ed8c51f7f67e21919d92bb72e563c4088b5",
+      "lastAttemptAt": "2026-12-13T08:03:43.728Z"
     },
     "chaitin/SafeLine": {
       "active": true,
@@ -2659,13 +2660,14 @@
     "schollz/croc": {
       "active": true,
       "starredAt": "2023-05-11T02:08:45Z",
-      "fingerprint": "blob:ae974f2a11d507921800a6f3ce8d8306c2674594",
-      "lastAttemptAt": "2026-12-06T01:06:01.729Z"
+      "fingerprint": "blob:c8bbe78db519b1ee5eb4e1f08a30197e7b267a39",
+      "lastAttemptAt": "2026-12-13T08:03:45.361Z"
     },
     "localsend/localsend": {
       "active": true,
       "starredAt": "2023-05-11T02:06:34Z",
-      "fingerprint": "blob:386e60b4600ddef63a0a0ad04fd43836515c9bd7"
+      "fingerprint": "blob:24a0d3d1c9bd86496dcb88bab8947b2c8f82ae1b",
+      "lastAttemptAt": "2026-12-13T08:03:45.280Z"
     },
     "Jagailo/YetAnotherKeyDisplayer": {
       "active": true,
@@ -3365,8 +3367,8 @@
     "librespeed/speedtest": {
       "active": true,
       "starredAt": "2022-03-30T16:21:27Z",
-      "newPending": false,
-      "fingerprint": "blob:31c17bf5efed3f613a0abae2b1e7c93da674f60e"
+      "fingerprint": "blob:49b54a6e653e418695bf5a3ef2269e6042810b85",
+      "lastAttemptAt": "2026-12-13T08:03:51.365Z"
     },
     "OI-wiki/OI-wiki": {
       "active": true,
@@ -3377,8 +3379,8 @@
     "hoochanlon/fq-book": {
       "active": true,
       "starredAt": "2022-03-30T08:47:21Z",
-      "fingerprint": "blob:8a1b2c7f855968db544eed88d5e840ba17465397",
-      "lastAttemptAt": "2026-12-06T01:06:06.618Z"
+      "fingerprint": "blob:d4cb392209c322a49a8da9c7852bceeaae4a4639",
+      "lastAttemptAt": "2026-12-13T08:03:51.449Z"
     },
     "hoochanlon/hamuleite": {
       "active": true,
@@ -3665,8 +3667,8 @@
     "botiverse/bottega": {
       "active": true,
       "starredAt": "2026-12-01T12:22:16Z",
-      "lastAttemptAt": "2026-12-02T15:44:11.600Z",
-      "fingerprint": "blob:c83b0e9b38cd308ec86f7a43102bf366603ea4a7"
+      "lastAttemptAt": "2026-12-13T08:03:17.497Z",
+      "fingerprint": "blob:16b05867be51a3935f0f9023761beeb128d29498"
     },
     "Mintplex-Labs/anything-llm": {
       "active": true,

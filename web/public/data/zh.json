@@ -1390,28 +1390,29 @@
     "translatedAt": "2026-11-24T04:23:23.176Z"
   },
   "xx025/carrot": {
-    "positioning": "AI 工具导航大全，按场景分类帮你快速找到好用资源",
-    "summary": "该项目以开源清单形式维护一份中文 AI 工具导航，收录智能助手、智能搜索、Agent、模型 API、开发工具、创作与办公应用等数百个站点，并按十余个使用场景分类整理。通过 🆕/⭐/😄/🔑/✈️ 等标记标注最近更新、推荐、免费、需登录、需国际网络等属性，便于快速筛选比较，可通过 ai55.cc 在线浏览。",
+    "positioning": "按场景分类的 AI 工具导航大全，帮你快速找到免费实用的 AI 资源",
+    "summary": "AI55 收录数百个 AI 助手、智能搜索、Agent、开发工具、图像音视频创作及行业应用，按使用场景分为十余个分类，方便查找和比较。每个站点标注是否免费、是否需要登录、是否需国际网络等可用性信息，并持续更新。可通过 GitHub 仓库或在线导航网站浏览，点击站点名称即可访问。",
     "scenarios": [
-      "寻找免费可用的 AI 聊天助手",
-      "按场景挑选创作与办公工具",
-      "开发者查找模型与 API 平台",
-      "对比国内外主流 AI 智能体",
-      "发现 AI 编程与自动化工具"
+      "寻找免费好用的 AI 工具",
+      "对比各家大模型与 AI 助手",
+      "查找编程与开发类 AI 工具",
+      "了解各行业 AI 应用生态",
+      "为写作绘画挑选创作工具"
     ],
     "quickStart": "见 README",
     "categories": [
-      "人工智能",
-      "效率工具"
+      "效率工具",
+      "学习资源"
     ],
     "tags": [
-      "AI工具导航",
-      "资源合集",
+      "AI导航",
+      "工具合集",
       "ChatGPT",
-      "人工智能",
-      "效率工具"
+      "大模型",
+      "免费资源",
+      "AI助手"
     ],
-    "translatedAt": "2026-12-06T01:06:14.977Z"
+    "translatedAt": "2026-12-13T08:03:59.102Z"
   },
   "The-Vibe-Company/quivr": {
     "positioning": "开源内容流搜索引擎，将文档转为可检索知识与告警",
@@ -2439,28 +2440,28 @@
     "translatedAt": "2026-10-29T23:28:29.344Z"
   },
   "gauthierpiarrette/highball": {
-    "positioning": "在 Mac 上玩 Windows 游戏的开源 Wine 工具",
-    "summary": "Highball 是一款原生 macOS 应用（含 CLI），为 Apple Silicon Mac 自动配置 Wine、DXMT、D3DMetal 和 DXVK，一键安装 Steam 或接入 Epic、GOG 游戏库来运行 Windows 游戏。其核心特色是开放的 CC0 兼容性数据库：每款游戏都有经验证的渲染器结论、实际帧率和来源标注，并提前标记内核反作弊不可运行的游戏，下载前即可知道能不能玩。应用以 GPL-3.0 开源且无付费层，引擎由固定哈希校验的上游构建组装而成。",
+    "positioning": "Mac 上运行 Windows 游戏的开源工具，附开放兼容性数据库",
+    "summary": "Highball 是一款原生 macOS 应用（含 CLI），自动配置 Wine、DXMT、D3DMetal 和 DXVK，一键安装 Steam 或接入 Epic、GOG 游戏库。其核心是一份开放的 CC0 兼容性数据库，标注每个游戏的渲染器选择、实测帧率与内核级反作弊封锁情况，让你在下载前就知道游戏能否运行。引擎由校验过的上游组件拼装，应用 GPL-3.0 开源且承诺永不收费。",
     "scenarios": [
-      "在 Mac 上玩 Windows 游戏",
-      "下载前查询游戏兼容性",
-      "接入 Epic 和 GOG 游戏库",
-      "避开反作弊锁死的游戏",
-      "命令行管理 Wine 环境"
+      "在 Apple Silicon Mac 上玩 Steam 游戏",
+      "接入 Epic 和 GOG 游戏库与云存档",
+      "下载前查询游戏兼容性与实测帧率",
+      "运行单个 Windows 程序或 32 位应用",
+      "用 CLI 管理 Wine 引擎与容器"
     ],
-    "quickStart": "brew install --cask highball",
+    "quickStart": "brew install --cask highball\ngit clone https://github.com/gauthierpiarrette/highball && cd highball\nswift build -c release",
     "categories": [
-      "游戏娱乐",
-      "CLI工具"
+      "游戏娱乐"
     ],
     "tags": [
-      "Wine",
       "苹果芯片",
-      "macOS 游戏",
+      "Windows游戏",
+      "Wine",
       "Steam",
-      "兼容性数据库"
+      "游戏兼容性",
+      "macOS"
     ],
-    "translatedAt": "2026-12-06T01:06:20.751Z"
+    "translatedAt": "2026-12-13T08:03:41.964Z"
   },
   "Giammarco-Ferranti/deja": {
     "positioning": "zsh 智能命令预测补全工具，学习你的使用习惯",
@@ -2538,14 +2539,14 @@
     "translatedAt": "2026-12-09T04:13:31.573Z"
   },
   "hooosberg/AgentLimb": {
-    "positioning": "本地 MCP 桥接，让 AI 代理操控真实 Chrome",
-    "summary": "AgentLimb 是 MIT 开源的 Chrome 扩展与 100% 本地 MCP 桥接器，让 Claude Code、Cursor、Codex 等任意 MCP 客户端操控你日常使用的 Chrome 浏览器，保留所有登录态和 Cookie。支持多标签页后台并发控制而不抢占前台焦点、多浏览器配置路由，以及无需系统文件对话框的原生后台上传。全程本地运行，无云端中继、无遥测，零 npm 运行时依赖。",
+    "positioning": "让任意 AI 代理控制真实 Chrome 的本地 MCP 桥",
+    "summary": "AgentLimb 是 MIT 开源的 Chrome 扩展加本地 MCP 桥接，可让 Claude Code、Codex、Cursor 等任意 MCP 客户端控制你日常使用的 Chrome，完整保留登录态与 Cookie。它在后台标签组中并行操作多个页面而不抢占前台焦点，提供静默文件上传、多 Profile 路由、网络与控制台捕获等 17 个工具。全程 127.0.0.1 本地通信，无云端中转、无遥测、零 npm 运行时依赖。",
     "scenarios": [
-      "AI 代理自动化网页操作",
-      "批量内容发布与表单填写",
-      "复用已登录会话执行任务",
-      "多账号多浏览器并行管理",
-      "网页调试与网络请求采集"
+      "AI 自动填表与批量操作",
+      "多平台内容自动发布",
+      "复用登录态的网页自动化",
+      "多账号浏览器并行管理",
+      "页面调试与数据采集"
     ],
     "quickStart": "node --version\nbash scripts/install.sh --client-name \"WorkBuddy\" --client-kind \"workbuddy\"\npowershell -ExecutionPolicy Bypass -File scripts/install.ps1 --client-name WorkBuddy --client-kind workbuddy\nnode bin/agentlimb.mjs status",
     "categories": [
@@ -2557,10 +2558,9 @@
       "MCP",
       "Chrome扩展",
       "AI代理",
-      "本地优先",
-      "多标签页控制"
+      "本地优先"
     ],
-    "translatedAt": "2026-12-06T01:05:52.727Z"
+    "translatedAt": "2026-12-13T08:03:36.089Z"
   },
   "34306/vphone-aio": {
     "positioning": "一键脚本在 Mac 上运行已越狱的 iOS 虚拟手机",
@@ -3095,27 +3095,28 @@
     "translatedAt": "2026-10-21T17:39:27.210Z"
   },
   "Kami958/WhoShitsonMyC": {
-    "positioning": "对比磁盘快照，揪出吃掉 C 盘空间的元凶",
-    "summary": "WhoShitsOnMyC 是一款 Windows 平台的轻量磁盘空间对比工具。在空间正常时扫描生成基准快照，空间异常增长后再扫一次，通过对比两份快照直观显示哪些目录在变大、哪些文件新出现。单文件 exe 免安装、无常驻服务，支持 MFT 加速扫描、中英文与深浅色主题切换。",
+    "positioning": "Windows 磁盘空间变化对比工具，双快照定位新增占用",
+    "summary": "通过对比两份磁盘快照，直观展示哪些目录在增长、哪些是新冒出来的，解决 C 盘清理后空间再次骤减却找不到来源的问题。支持按增减量排序的对比树、批量删除、目录迁移（以目录联接保持原路径可用）与后台写入监控。单文件便携运行于 Windows 10/11，并提供 wsmc 命令行工具可接入 AI 助手自动化排查。",
     "scenarios": [
-      "排查 C 盘空间异常减少",
-      "清理后追踪新增垃圾来源",
-      "对比目录找出增长大户",
-      "手动精细管理磁盘空间"
+      "C 盘空间骤减后排查新增占用",
+      "定位系统更新后新出现的大目录",
+      "将大体积目录迁移至其他分区",
+      "监控后台进程频繁写入磁盘",
+      "AI 助手辅助自动化磁盘排查"
     ],
-    "quickStart": "见 README",
+    "quickStart": "前往官网 whoshitsonmyc.com 或 GitHub Releases 下载 .exe 直接运行\nnpm install -g whoshitsonmyc",
     "categories": [
-      "效率工具"
+      "效率工具",
+      "CLI工具"
     ],
     "tags": [
-      "磁盘空间",
+      "磁盘管理",
+      "Windows",
+      "C盘清理",
       "快照对比",
-      "Windows工具",
-      "系统清理",
-      "Python"
+      "目录迁移"
     ],
-    "sourceHash": "8478601b2caa05d2c5852bdc20f7983217b00e537f954103007b0c8610a7f389",
-    "translatedAt": "2026-10-30T23:06:01.872Z"
+    "translatedAt": "2026-12-13T08:03:36.093Z"
   },
   "90le/worker-rights-cn": {
     "positioning": "开源 AI 助手，帮劳动者整理证据、估算补偿、起草维权文书",
@@ -3923,28 +3924,29 @@
     "translatedAt": "2026-12-06T01:05:56.584Z"
   },
   "hanliang97/MatrixMedia": {
-    "positioning": "多平台视频矩阵批量发布工具，支持GUI、CLI与AI编排",
-    "summary": "基于 Electron 的自媒体矩阵工具，可向抖音、快手、小红书、哔哩哔哩、视频号等 8 个平台批量发布视频。提供 GUI、CLI、HTTP API 与 MCP 四种接入方式，支持登录态检测、发布记录查询、数据统计与评论互动，便于脚本和 AI 智能体编排调用。",
+    "positioning": "多平台视频矩阵批量发布工具，支持CLI与AI自动化",
+    "summary": "基于 Electron + Puppeteer 的自媒体矩阵发布工具，可将视频批量分发到抖音、快手、哔哩哔哩、小红书、视频号、头条等 8 个平台。提供 GUI、CLI、HTTP API 和 MCP Server 四种接入方式，退出码与 JSON 输出面向 AI 智能体编排设计，便于脚本化和自动化运营。",
     "scenarios": [
       "自媒体多账号矩阵运营",
-      "批量分发视频到多平台",
-      "AI 智能体自动发布内容",
-      "定时发布与发布台账管理",
-      "评论区批量回复互动"
+      "一条视频批量分发多平台",
+      "脚本化定时发布视频内容",
+      "AI 智能体自动化发布流程",
+      "批量查看发布记录与评论"
     ],
-    "quickStart": "yarn\nyarn dev\nyarn build",
+    "quickStart": "yarn\nyarn dev",
     "categories": [
       "效率工具",
       "CLI工具"
     ],
     "tags": [
-      "自媒体",
       "视频矩阵",
+      "自媒体",
       "批量发布",
+      "自动化",
       "Electron",
-      "自动化"
+      "CLI"
     ],
-    "translatedAt": "2026-12-05T01:58:46.947Z"
+    "translatedAt": "2026-12-13T08:03:28.514Z"
   },
   "luongnv89/claude-howto": {
     "positioning": "Claude Code 可视化实例教程，附可直接复制的实战模板",
@@ -4283,16 +4285,16 @@
     "translatedAt": "2026-11-14T00:26:09.039Z"
   },
   "Egonex-AI/Understand-Anything": {
-    "positioning": "将代码库转为可探索、可问答的交互式知识图谱的 AI 插件",
-    "summary": "基于 Claude Code 插件机制，通过多智能体流水线分析项目，把每个文件、函数、类和依赖构建成知识图谱，并提供交互式 Dashboard 进行可视化浏览、搜索与问答。结构分析由 Tree-sitter 保证确定性，语义摘要由 LLM 生成，支持增量更新、改动影响分析与团队共享图谱。兼容 Codex、Cursor、Copilot、Gemini CLI 等十余个 AI 编程平台。",
+    "positioning": "把代码库变成可探索交互式知识图谱的 AI 插件",
+    "summary": "通过多智能体流水线分析项目，将文件、函数、类和依赖构建成可搜索、可提问的知识图谱，并提供可视化仪表盘。支持引导式学习路径、语义搜索、改动影响分析，基于 Tree-sitter 静态解析与 LLM 语义总结的混合架构，且支持增量更新。可安装在 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等十余个 AI 编程平台。",
     "scenarios": [
-      "接手陌生大型代码库快速入门",
-      "新成员入职引导与培训",
-      "提交前分析代码改动影响",
+      "新成员快速上手陌生代码库",
+      "提交前分析改动影响范围",
+      "团队共享代码库知识图谱",
       "梳理业务领域与流程逻辑",
-      "Wiki 知识库图谱化浏览"
+      "将 wiki 转为可导航图谱"
     ],
-    "quickStart": "/plugin marketplace add Egonex-AI/Understand-Anything\n/plugin install understand-anything\n/understand\n/understand-dashboard",
+    "quickStart": "/plugin marketplace add Egonex-AI/Understand-Anything\n/plugin install understand-anything\n/understand\n/understand-dashboard\ncurl -fsSL https://raw.githubusercontent.com/Egonex-AI/Understand-Anything/main/install.sh | bash",
     "categories": [
       "人工智能",
       "效率工具"
@@ -4302,10 +4304,10 @@
       "代码分析",
       "AI编程",
       "Claude Code",
+      "代码可视化",
       "开发者工具"
     ],
-    "sourceHash": "ed0410dfa4dc00e5196bc35410b497c736ef05889bc5e52715edeba6113fcfc0",
-    "translatedAt": "2026-11-15T23:28:26.457Z"
+    "translatedAt": "2026-12-13T08:03:34.784Z"
   },
   "ianho7/maptoposter-online": {
     "positioning": "免安装的在线城市地图海报生成器",
@@ -4582,14 +4584,14 @@
     "translatedAt": "2026-10-27T23:04:13.172Z"
   },
   "yikart/AiToEarn": {
-    "positioning": "AI 内容营销智能体，一站式内容创作、分发与变现平台",
-    "summary": "AiToEarn 是面向一人公司与内容创作者的 AI 营销智能体，围绕 Monetize、Publish、Engage、Create 四大能力构建完整变现链路。支持一键分发内容到抖音、小红书、快手、TikTok、YouTube 等 14+ 国内外主流平台，可通过 MCP 协议接入 Claude、Cursor 等 AI 助手，并支持 Docker 私有化部署。",
+    "positioning": "AI 内容营销智能体，自动创作、发布并变现内容",
+    "summary": "AiToEarn 是面向一人公司与创作者的 AI 内容营销智能体，提供 Monetize、Publish、Engage、Create 四大 Agent 能力。它支持一键分发内容到抖音、小红书、TikTok 等 14+ 国内外平台，可自动生成视频图文、智能回复评论，并通过 CPS/CPE/CPM 等模式承接商家推广任务变现。项目支持网页版直接使用，兼容 Claude、Cursor 等支持 MCP 协议的 AI 助手，也可通过 Docker 私有化部署。",
     "scenarios": [
-      "多平台一键分发内容",
-      "AI 批量生成图文视频素材",
-      "自动回复评论挖掘转化商机",
-      "AI 助手集成自动发布内容",
-      "私有化部署内容运营平台"
+      "一键分发内容到多平台",
+      "AI 批量生成视频与图文",
+      "自动回复评论与互动运营",
+      "承接商家推广任务变现",
+      "矩阵账号规模化运营"
     ],
     "quickStart": "git clone https://github.com/yikart/AiToEarn.git\ncd AiToEarn\ndocker compose up -d",
     "categories": [
@@ -4600,11 +4602,11 @@
       "AI智能体",
       "内容营销",
       "多平台发布",
-      "自动化运营",
+      "内容变现",
       "MCP",
-      "自媒体变现"
+      "自动化运营"
     ],
-    "translatedAt": "2026-12-06T01:05:52.460Z"
+    "translatedAt": "2026-12-13T08:03:34.154Z"
   },
   "esengine/DeepSeek-Reasonix": {
     "positioning": "开源 AI 编程智能体，在终端读写代码并运行测试",
@@ -4633,30 +4635,29 @@
     "translatedAt": "2026-11-13T00:38:34.175Z"
   },
   "wuyoscar/GPT-Image2-Skill": {
-    "positioning": "GPT Image 提示词库，附 Agent 技能与图像生成 CLI",
-    "summary": "收录 171 条覆盖 31 个分类的 GPT Image 2/2.5/2.6 提示词画廊，每条附示例图、参数与来源标注。提供 gpt-image 和 get-prompt-from-image 两个 Agent 技能及同名 CLI，支持文生图、参考图编辑、蒙版重绘、精灵图切 GIF，以及从参考图反推提示词。兼容 Claude Code、Codex、OpenClaw 等技能型 Agent 运行时。",
+    "positioning": "OpenAI 图像提示词库，含智能体技能与生成编辑 CLI",
+    "summary": "收录 171 条编号提示词，覆盖动漫、游戏、信息图、科研图等 31 个类别，并提供 gpt-image 与 get-prompt-from-image 两个智能体技能及命令行工具。支持 GPT Image 2/2.5/2.6 多模型生成与编辑图像、组装 GIF 动画，还能从参考图反推可复用提示词，适配 Claude Code、Codex 等智能体运行时。",
     "scenarios": [
-      "为 Agent 安装图像生成技能",
-      "查找高质量图像提示词模板",
-      "命令行批量生成和编辑图片",
+      "生成海报、图标等设计素材",
       "从参考图反推可复用提示词",
-      "制作论文插图与信息图表"
+      "绘制论文与研究示意图",
+      "在智能体中集成图像生成能力",
+      "学习图像提示词写法技巧"
     ],
-    "quickStart": "/plugin marketplace add wuyoscar/gpt_image_2_skill\n/plugin install gpt-image@wuyoscar-skills\nnpx --yes skills@latest add wuyoscar/gpt_image_2_skill --skill gpt-image --skill get-prompt-from-image --agent codex --copy\nuvx --from git+https://github.com/wuyoscar/gpt_image_2_skill gpt-image --model gpt-image-2.6-flare -p \"a cat astronaut\"\ngpt-image --model gpt-image-2.6-flare -p \"a photorealistic convenience store at 10pm\" --size 1k --quality high -f store.png",
+    "quickStart": "uvx --from git+https://github.com/wuyoscar/gpt_image_2_skill gpt-image --model gpt-image-2.6-flare -p \"a cat astronaut\"\ncommand -v gpt-image >/dev/null || uv tool install git+https://github.com/wuyoscar/gpt_image_2_skill\ngpt-image --model gpt-image-2.6-flare -p \"a cat astronaut\"\nnpx --yes skills@latest add wuyoscar/gpt_image_2_skill --skill gpt-image get-prompt-from-image --agent codex --copy",
     "categories": [
       "人工智能",
-      "设计资源"
+      "CLI工具"
     ],
     "tags": [
-      "OpenAI",
       "图像生成",
+      "图像编辑",
       "提示词库",
-      "Agent技能",
+      "智能体技能",
       "CLI",
-      "Claude Code"
+      "OpenAI"
     ],
-    "sourceHash": "5711b826d5a2d868f8d0d35ed39d52237a65c242f97d36d738d8ab869419aa03",
-    "translatedAt": "2026-11-11T00:11:10.868Z"
+    "translatedAt": "2026-12-13T08:03:43.352Z"
   },
   "Fokkyp/SoftwareCopyright-Skill": {
     "positioning": "阅读本地项目自动生成软著申请材料的开源 Skill",
@@ -5303,29 +5304,27 @@
     "translatedAt": "2026-12-07T01:22:27.484Z"
   },
   "hacksider/Deep-Live-Cam": {
-    "positioning": "仅需一张照片即可实现实时换脸与一键视频换脸的开源AI工具",
-    "summary": "Deep-Live-Cam 是一款基于 Python 的实时换脸工具，只需一张人脸照片即可完成图片、视频换脸或摄像头实时换脸。支持口型保留、多人脸映射等特性，可借助 CUDA、CoreML、DirectML 等 GPU 加速运行，并内置内容安全检查，适合内容创作与直播表演等合规场景使用。",
+    "positioning": "只需一张图片即可实时换脸与视频深度伪造的开源AI工具",
+    "summary": "Deep-Live-Cam 支持用单张人脸图片对图像、视频或实时摄像头画面进行换脸，选脸、选摄像头、点 Live 三步即可开播。它提供嘴部遮罩保留原口型、多脸映射、发际线调整等功能，并支持 CUDA、CoreML、DirectML、OpenVINO 等多种 GPU 加速方案。项目内置内容安全检查，要求用户遵守法律与伦理规范。",
     "scenarios": [
-      "直播实时换脸表演",
-      "视频内容创作换脸",
-      "观看电影时实时换脸",
-      "制作创意表情包梗图",
-      "多张人脸同时映射替换"
+      "直播时实时更换出镜面部",
+      "单张图片生成换脸视频",
+      "多人画面分别映射不同面孔",
+      "制作趣味梗图与短视频",
+      "虚拟摄像头用于视频会议"
     ],
-    "quickStart": "git clone --depth 1 https://github.com/hacksider/Deep-Live-Cam.git\ncd Deep-Live-Cam\npip install -r requirements.txt\npython run.py",
+    "quickStart": "git clone --depth 1 https://github.com/hacksider/Deep-Live-Cam.git\ncd Deep-Live-Cam\npython3 -m venv venv\nsource venv/bin/activate\npip install -r requirements.txt\npython run.py",
     "categories": [
       "人工智能"
     ],
     "tags": [
       "换脸",
       "深度伪造",
-      "实时人脸替换",
-      "AI",
-      "视频处理",
-      "直播"
+      "实时视频",
+      "虚拟摄像头",
+      "AI创作"
     ],
-    "sourceHash": "28166872afe655c05bafafc9293814aa83e30ca416c1e670519531b9b340cd72",
-    "translatedAt": "2026-11-08T23:01:15.610Z"
+    "translatedAt": "2026-12-13T08:03:37.757Z"
   },
   "qiaoshouqing/drive-escape": {
     "positioning": "交互式驾车时间地图，5小时车程范围一目了然",
@@ -5503,29 +5502,28 @@
     "translatedAt": "2026-10-21T17:44:04.189Z"
   },
   "AlexsJones/llmfit": {
-    "positioning": "一条命令检测本地硬件，推荐能流畅运行的开源大模型",
-    "summary": "llmfit 是一款 Rust 编写的命令行工具，自动检测 CPU、内存、GPU 与显存配置，从数百个模型中筛选出本地能流畅运行的大模型。它按内存适配、速度、质量、上下文四个维度为模型打分，支持 GGUF、AWQ、GPTQ 等量化格式及多 GPU、MoE 架构。提供交互式 TUI、Web 面板与 REST API，还支持实测推理速度并分享基准数据。",
+    "positioning": "自动检测硬件，一键找出本地能流畅运行的大模型",
+    "summary": "llmfit 是用 Rust 编写的终端工具，自动探测 CPU、内存、GPU 与显存配置，并对数百个开源模型按内存占用、速度、质量和上下文四个维度打分，推荐最适合当前机器的模型与量化版本。它提供交互式 TUI、Web 仪表盘和 REST API，支持 GGUF、AWQ、GPTQ、EXL2 等格式以及多 GPU、MoE 架构，还可针对 Kubernetes/Ray 集群规划 vLLM 部署方案，并支持实测推理速度后分享基准数据。",
     "scenarios": [
-      "本地部署大模型前的选型",
-      "评估现有硬件能跑哪些模型",
-      "部署管道自动化模型推荐",
-      "多机集群容量规划评估",
-      "对比不同量化格式的资源占用"
+      "本地部署前评估模型兼容性",
+      "挑选匹配显存的量化版本",
+      "多 GPU 与集群部署规划",
+      "自动化流水线集成推荐接口",
+      "实测推理速度并贡献基准"
     ],
-    "quickStart": "brew install AlexsJones/llmfit/llmfit\nwinget install --exact --id AlexsJones.llmfit\nuv tool install -U llmfit\ndocker run -it --rm ghcr.io/alexsjones/llmfit --tui\nllmfit recommend",
+    "quickStart": "brew install AlexsJones/llmfit/llmfit\nwinget install --exact --id AlexsJones.llmfit\nuv tool install -U llmfit\ndocker run ghcr.io/alexsjones/llmfit\nllmfit          # interactive TUI: your hardware, every model, ranked\nllmfit recommend --json",
     "categories": [
       "人工智能",
       "CLI工具"
     ],
     "tags": [
       "大模型",
-      "本地部署",
+      "本地推理",
       "硬件检测",
       "模型推荐",
-      "量化",
-      "Rust"
+      "量化"
     ],
-    "translatedAt": "2026-11-24T04:23:00.066Z"
+    "translatedAt": "2026-12-13T08:03:36.641Z"
   },
   "hikariming/openkoto": {
     "positioning": "开源AI外语阅读学习工具，用感兴趣的内容学语言",
@@ -7062,28 +7060,29 @@
     "translatedAt": "2026-11-28T02:04:52.814Z"
   },
   "wshobson/agents": {
-    "positioning": "一次编写、多端适配的 AI 编程智能体插件库",
-    "summary": "收录 93 个插件、199 个智能体、185 个技能和 103 个命令，覆盖 Python/JavaScript 开发、代码审查、测试与安全等领域。组件以 Markdown 统一编写，由适配器自动生成 Claude Code、Codex CLI、Cursor 等各工具所需格式，并通过 CI 校验与评测保证质量。",
+    "positioning": "一次编写、多端适配的 AI 编程助手插件与技能库",
+    "summary": "为 Claude Code、Codex CLI、Cursor、OpenCode、GitHub Copilot 等七款 AI 编程工具提供统一的插件、智能体、技能与命令集合。所有组件用 Markdown 按同一格式编写一次，由适配器自动生成各工具所需格式，并通过 CI 校验和评测保证质量。内置 94 个插件、199 个智能体、186 个技能和 103 个命令，覆盖 Python/JavaScript 开发、代码审查、测试、安全扫描等领域。",
     "scenarios": [
-      "Python 项目开发与脚手架搭建",
+      "为 Claude Code 安装开发插件",
+      "跨多种 AI 编程工具复用技能",
+      "Python/JS 项目开发辅助",
       "代码审查与安全扫描",
-      "JavaScript 与 TypeScript 项目开发",
-      "统一配置多种 AI 编码工具",
-      "为指定工具安装单个技能"
+      "统一团队 AI 编程工作流"
     ],
-    "quickStart": "/plugin marketplace add wshobson/agents\n/plugin install python-development@claude-code-workflows\ncodex plugin marketplace add wshobson/agents\ncodex plugin add python-development@claude-code-workflows\ngh skill install wshobson/agents python-testing-patterns\nnpx skills add wshobson/agents --skill python-testing-patterns",
+    "quickStart": "/plugin marketplace add wshobson/agents\n/plugin install python-development@claude-code-workflows\ngh skill install wshobson/agents python-testing-patterns\nnpx skills add wshobson/agents --skill python-testing-patterns\nmake install-opencode\nmake install-copilot",
     "categories": [
       "人工智能",
       "效率工具"
     ],
     "tags": [
+      "AI编程",
       "Claude Code",
-      "AI 智能体",
+      "智能体",
       "插件市场",
-      "多端适配",
-      "代码审查"
+      "技能库",
+      "Cursor"
     ],
-    "translatedAt": "2026-11-30T01:31:01.081Z"
+    "translatedAt": "2026-12-13T08:03:50.141Z"
   },
   "EasyTier/EasyTier": {
     "positioning": "基于 Rust 的去中心化 Mesh VPN，支持 WireGuard",
@@ -8337,29 +8336,28 @@
     "translatedAt": "2026-12-06T01:06:00.416Z"
   },
   "vzhd1701/gridplayer": {
-    "positioning": "支持多个视频同屏并排播放的跨平台媒体播放器",
-    "summary": "GridPlayer 是一款可同时播放多个视频的开源媒体播放器，基于 MPV 和 VLC 引擎，支持几乎所有音视频格式。借助 yt-dlp 和 Streamlink，它还能直接播放 YouTube、Twitch、IPTV 等流媒体地址，并通过 SponsorBlock 自动跳过赞助片段。播放列表可保存每个视频的进度、音量、循环区间等设置，适合视频对比、动作研究和教学演示。",
+    "positioning": "基于 MPV/VLC 的多视频同屏并排播放器",
+    "summary": "GridPlayer 是一款可同时播放多个视频的桌面媒体播放器，基于 MPV 或 VLC 解码，支持几乎所有音视频格式，能播多少路仅受硬件限制。它还支持流媒体链接、Cookie 登录、SponsorBlock 跳过赞助片段，并可保存含播放位置、音量、循环等设置的播放列表，跨 Windows、macOS 和 Linux 平台。",
     "scenarios": [
-      "并排对比多机位或多条镜头",
-      "逐帧研究体育或舞蹈动作",
-      "同屏观看多个直播流",
-      "教学时同时展示多个视频片段",
-      "播放 YouTube 播放列表和 IPTV"
+      "并排对比不同镜头素材",
+      "逐帧研究体育舞蹈动作",
+      "同时观看多路直播流",
+      "课堂同时展示多个视频",
+      "观察动植物实验录像"
     ],
     "quickStart": "winget install -e --id vzhd1701.GridPlayer\nchoco install gridplayer\nscoop install gridplayer\nuv tool install gridplayer",
     "categories": [
-      "游戏娱乐",
       "效率工具"
     ],
     "tags": [
       "视频播放器",
-      "多画面播放",
+      "多画面",
       "流媒体",
-      "YouTube",
-      "直播",
-      "跨平台"
+      "MPV",
+      "VLC",
+      "直播"
     ],
-    "translatedAt": "2026-12-06T01:06:04.671Z"
+    "translatedAt": "2026-12-13T08:03:49.869Z"
   },
   "dgtlmoon/changedetection.io": {
     "positioning": "开源自托管的网页变更监控工具，变化即告警",
@@ -10252,29 +10250,28 @@
     "translatedAt": "2026-10-21T17:51:16.298Z"
   },
   "FluentRead/FluentRead": {
-    "positioning": "隐私优先的开源浏览器双语翻译扩展，支持本地AI引擎",
-    "summary": "FluentRead 是一款开源的浏览器双语翻译插件，支持网页双语对照、划词翻译和智能高亮，可接入免费翻译引擎、DeepL、各大 AI 服务或本地 Ollama 等模型。除网页翻译外，还提供 19 种格式的文档翻译、漫画与图片翻译、视频双语字幕、生词本与 Anki 同步等语言学习功能。数据默认保存在本地，云端翻译前会自动脱敏敏感信息，兼顾隐私与体验。",
+    "positioning": "开源浏览器双语翻译插件，支持网页、文档与视频字幕翻译",
+    "summary": "FluentRead 是一款开源、隐私优先的浏览器双语翻译插件，支持网页双语对照阅读、19 种格式文档翻译（含 300MB 大 PDF 与扫描件 OCR）、漫画图片翻译及视频会议双语字幕。可接入 DeepL、OpenAI、本地 Ollama 等多种翻译引擎，内置离线词典、生词本与 Anki 同步，默认本地运行、无需注册账号。",
     "scenarios": [
       "外文网页双语对照阅读",
-      "学术论文与长文档翻译",
-      "漫画生肉无缝连续阅读",
-      "视频与在线会议双语字幕",
-      "查词与生词本复习巩固"
+      "学术 PDF 等文档翻译",
+      "漫画与图片区域翻译",
+      "视频与会议双语字幕",
+      "外语学习与生词复习"
     ],
-    "quickStart": "nvm install\ncorepack pnpm install --frozen-lockfile\ncorepack pnpm dev",
+    "quickStart": "通过 Chrome / Edge / Firefox 商店安装扩展并刷新网页，点击 Translate page 或按 Alt+K 即可翻译；本地开发可用：\nnvm install\ncorepack pnpm install --frozen-lockfile",
     "categories": [
       "效率工具",
-      "学习资源"
+      "人工智能"
     ],
     "tags": [
       "浏览器插件",
       "双语翻译",
-      "AI翻译",
       "文档翻译",
-      "语言学习",
-      "隐私保护"
+      "隐私保护",
+      "外语学习"
     ],
-    "translatedAt": "2026-12-06T01:06:08.854Z"
+    "translatedAt": "2026-12-13T08:03:58.462Z"
   },
   "BuilderIO/gpt-crawler": {
     "positioning": "爬取网站生成知识文件，快速打造自定义 GPT",
@@ -10996,16 +10993,16 @@
     "translatedAt": "2026-11-03T01:49:24.120Z"
   },
   "schollz/croc": {
-    "positioning": "任意两台电脑间安全传输文件的命令行工具",
-    "summary": "croc 是一款用 Go 编写的开源文件传输工具，可在任意两台电脑间简单安全地传输文件和文件夹。它基于 PAKE 实现端到端加密，支持跨平台、多文件、断点续传，无需本地服务器或端口转发，并提供浏览器版本与 CLI 互通。",
+    "positioning": "安全便捷的点对点文件传输命令行工具",
+    "summary": "croc 让任意两台电脑通过一条口令即可安全传输文件和文件夹，采用 PAKE 实现端到端加密，点对点直连并在必要时回退中继。支持断点续传、多文件、管道与文本发送，无需本地服务器或端口转发，还提供浏览器版和自建中继能力。",
     "scenarios": [
-      "跨设备快速传输文件和文件夹",
-      "无公网 IP 环境下安全传文件",
-      "通过浏览器链接接收文件",
-      "远程协作时共享终端会话",
-      "脚本中通过管道传输数据"
+      "跨设备快速传文件",
+      "与他人安全分享大文件",
+      "无公网 IP 环境下互传",
+      "命令行发送文本和管道数据",
+      "自建中继服务器分发文件"
     ],
-    "quickStart": "brew install croc\ncroc send file.txt\ncroc code-phrase",
+    "quickStart": "curl https://getcroc.com | bash\nbrew install croc\ncroc send [file(s)-or-folder]\ncroc code-phrase",
     "categories": [
       "CLI工具",
       "安全隐私"
@@ -11015,9 +11012,10 @@
       "端到端加密",
       "点对点",
       "跨平台",
-      "自托管"
+      "命令行",
+      "文件共享"
     ],
-    "translatedAt": "2026-12-06T01:06:09.379Z"
+    "translatedAt": "2026-12-13T08:03:54.331Z"
   },
   "Code52/carnac": {
     "positioning": "Windows 键盘按键实时显示工具，适合演示与录屏",
@@ -11066,16 +11064,16 @@
     "translatedAt": "2026-10-21T17:52:18.154Z"
   },
   "localsend/localsend": {
-    "positioning": "开源跨平台 AirDrop 替代品，局域网内安全互传文件",
-    "summary": "LocalSend 是一款免费开源的跨平台应用，可在局域网内与附近设备安全共享文件和消息，无需联网和第三方服务器。它基于 REST API 与 HTTPS 加密实现通信，TLS 证书在设备端动态生成。支持 Windows、macOS、Linux、Android、iOS 等平台，还提供命令行客户端便于脚本化传输。",
+    "positioning": "开源跨平台 AirDrop 替代品，局域网内安全传文件",
+    "summary": "LocalSend 是免费开源的跨平台应用，可在附近设备间通过本地网络安全传输文件和消息，无需互联网连接。它基于 REST API 与 HTTPS 加密，TLS 证书在设备上即时生成，不依赖任何第三方服务器。支持 Windows、macOS、Linux、Android、iOS 等平台，并附赠命令行工具方便终端传输。",
     "scenarios": [
-      "手机与电脑间快速传文件",
-      "局域网内设备互发消息",
-      "无网环境下安全传输文件",
-      "命令行批量发送文件",
-      "跨平台替代 AirDrop"
+      "手机与电脑之间快速互传文件",
+      "无网络环境下设备间共享数据",
+      "跨系统平台替代 AirDrop 传输",
+      "终端批量向指定设备发送文件",
+      "局域网内发送文本消息与链接"
     ],
-    "quickStart": "brew update\nbrew install localsend-cli\nflutter pub get\nflutter run",
+    "quickStart": "brew update\nbrew install localsend-cli\ncd app\nflutter pub get\nflutter run",
     "categories": [
       "效率工具",
       "安全隐私"
@@ -11083,11 +11081,12 @@
     "tags": [
       "文件传输",
       "跨平台",
-      "局域网",
+      "局域网共享",
+      "AirDrop替代",
       "Flutter",
-      "AirDrop替代"
+      "加密传输"
     ],
-    "translatedAt": "2026-11-23T00:25:13.008Z"
+    "translatedAt": "2026-12-13T08:03:57.539Z"
   },
   "Jagailo/YetAnotherKeyDisplayer": {
     "positioning": "屏幕按键实时显示工具，支持 RTSS 游戏内叠加",
@@ -13891,30 +13890,28 @@
     "translatedAt": "2026-11-15T23:31:17.715Z"
   },
   "librespeed/speedtest": {
-    "positioning": "轻量自托管的 HTML5 网速测试工具",
-    "summary": "LibreSpeed 是一个纯 JavaScript 实现的自托管网速测试服务，基于 XMLHttpRequest 和 Web Workers，无需 Flash、Java 或 WebSocket。支持下载、上传、Ping、抖动测试，可显示 IP 与 ISP 信息，并提供遥测、结果分享、多测速点及连接稳定性测试等可选功能。兼容所有现代浏览器与移动端，提供 PHP、Go、Rust 等多种后端实现，并可通过 Docker 部署。",
+    "positioning": "轻量自托管网速测试服务，支持上下行、延迟与抖动测量",
+    "summary": "LibreSpeed 是用 JavaScript 实现的轻量级网速测试工具，基于 XMLHttpRequest 和 Web Workers，无需 Flash、Java 或 WebSocket。它支持下载、上传、延迟、抖动测量，可选遥测、结果分享、多测点以及带图表的连接稳定性测试。支持 PHP、Go、Rust 等多种后端，兼容所有现代浏览器和移动端，提供 Docker 与 Kubernetes 部署方案。",
     "scenarios": [
-      "自建专属网速测试服务器",
-      "家庭或企业内网带宽检测",
-      "多节点分布式测速部署",
-      "网络连接稳定性监测分析",
-      "ISP 网络质量对比评估"
+      "自建服务器网速检测",
+      "内网带宽性能评估",
+      "VPS 网络质量测试",
+      "多测点分布式测速",
+      "网络连接稳定性监控"
     ],
-    "quickStart": "见 README",
+    "quickStart": "helm upgrade --install librespeed oci://ghcr.io/librespeed/charts/librespeed --version 0.1.0",
     "categories": [
       "自托管服务",
       "DevOps运维"
     ],
     "tags": [
       "网速测试",
-      "自托管",
       "HTML5",
-      "Web Workers",
-      "Docker",
-      "多后端支持"
+      "自托管",
+      "网络诊断",
+      "Docker"
     ],
-    "sourceHash": "218816fa45340b45f94a4ae37d63ea1e5ed41c08ab96c55f4b5fe9d2e86f5288",
-    "translatedAt": "2026-11-13T00:42:04.672Z"
+    "translatedAt": "2026-12-13T08:04:03.014Z"
   },
   "excalidraw/excalidraw": {
     "positioning": "开源手绘风格虚拟白板，支持实时协作与端到端加密",
@@ -14039,14 +14036,14 @@
     "translatedAt": "2026-11-14T00:29:23.470Z"
   },
   "hoochanlon/fq-book": {
-    "positioning": "开源网络科普书，详解代理VPN原理与封锁机制",
-    "summary": "《这本书能让你连接互联网》系统讲解代理、隧道、VPN的运作过程，并对地址端口封锁、缓存投毒、证书攻击、SSL连接阻断等封锁策略做原理说明。书中还收录常见代理软件的上手配置、git与终端代理设置等实用技巧，基于docsify可在线或本地部署阅读。",
+    "positioning": "详解代理、VPN与网络封锁原理的开源电子书",
+    "summary": "《这本书能让你连接互联网》是一本讲解上网方式与信息获取技巧的开源电子书，内容涵盖代理、隧道、VPN的运作过程，并分析地址端口封锁、缓存投毒、数字证书攻击、SSL连接阻断等机制的原理。书中还收录了Git代理设置、DNS切换、证书报错排查等实用方案，基于docsify构建，支持在线部署与PDF导出。",
     "scenarios": [
       "学习代理与VPN工作原理",
-      "了解GFW封锁技术机制",
-      "快速上手代理软件配置",
-      "解决git与终端代理问题",
-      "搭建个人在线文档站点"
+      "排查SSL证书异常报错",
+      "配置Git及终端代理环境",
+      "了解DNS污染应对方法",
+      "参考docsify文档站点部署"
     ],
     "quickStart": "npm i docsify-cli -g\ndocsify init .\ndocsify serve",
     "categories": [
@@ -14054,14 +14051,14 @@
       "安全隐私"
     ],
     "tags": [
-      "科学上网",
+      "电子书",
+      "网络原理",
       "代理",
       "VPN",
-      "网络原理",
-      "docsify",
-      "开源书籍"
+      "DNS",
+      "docsify"
     ],
-    "translatedAt": "2026-12-06T01:06:18.869Z"
+    "translatedAt": "2026-12-13T08:04:03.937Z"
   },
   "opensourcewin/opensourcewin.github.io": {
     "positioning": "开源运动宣言与中国开源开发者英雄榜网站",
@@ -15424,14 +15421,14 @@
     "translatedAt": "2026-11-24T14:15:51.128Z"
   },
   "botiverse/bottega": {
-    "positioning": "状态存于应用而非上下文的AI代理，长期运行免压缩",
-    "summary": "Bottega 是一个 AI 代理框架，其状态保存在文件、聊天、笔记、计划等应用中，上下文只是一块可随时从应用状态重绘的\"屏幕\"，因此无需压缩记忆。它提供命令行、桌面应用和可嵌入其他程序的 serve 模式，能读写文件、执行命令、回复消息，并公开每个窗口的 token 成本。基准测试显示其在长周期团队协作中比传统压缩式代理更快更省。",
+    "positioning": "状态存于应用而非上下文的AI代理，永不需压缩记忆",
+    "summary": "Bottega 是一个 TypeScript 编写的 AI Agent，其状态保存在文件、终端、聊天、笔记等应用中，模型看到的上下文是由应用窗口组成的\"屏幕\"，可随时无损重建，因此无需压缩记忆。它支持命令行单任务求解、桌面应用和 JSON 驱动的 headless 会话，长任务运行不卡顿、每个窗口的 token 成本透明可查，还能通过 agent-app.json 接入 git、GitHub、Linear 等 CLI 或 MCP 应用。",
     "scenarios": [
-      "长周期自动化编程任务",
-      "团队聊天中的代理协作",
-      "嵌入自有程序的代理会话",
-      "优化大模型上下文成本",
-      "基于 CLI/MCP 定制代理应用"
+      "需要连续运行数天的编程任务",
+      "团队聊天中的自动化协作代理",
+      "成本敏感的 LLM 代理部署",
+      "在自有程序中嵌入代理会话",
+      "用小模型做长时间团队作业"
     ],
     "quickStart": "npm install -g @botiverse/bottega\nbottega solve --provider openrouter --model moonshotai/kimi-k3 \\\n  --workdir ~/some/project -- \"make the failing test pass, then tell me what was wrong\"",
     "categories": [
@@ -15442,11 +15439,11 @@
       "AI代理",
       "上下文工程",
       "LLM",
-      "TypeScript",
-      "桌面应用",
-      "Agent框架"
+      "长任务",
+      "命令行工具",
+      "TypeScript"
     ],
-    "translatedAt": "2026-12-02T15:44:41.918Z"
+    "translatedAt": "2026-12-13T08:03:29.154Z"
   },
   "Mintplex-Labs/anything-llm": {
     "positioning": "开源本地优先的一站式AI应用，文档对话加智能体",
