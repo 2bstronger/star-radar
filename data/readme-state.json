@@ -55,8 +55,8 @@
     "anywhere-labs/dsh-desktop": {
       "active": true,
       "starredAt": "2026-10-21T07:02:56Z",
-      "fingerprint": "blob:ea04d08645c0ea3f47fdbfa0a225a95c5d7ab11d",
-      "lastAttemptAt": "2026-12-07T01:22:15.824Z"
+      "fingerprint": "blob:22b12f83b05d6d231e882e37282f2dac82d31551",
+      "lastAttemptAt": "2026-12-14T08:40:54.448Z"
     },
     "wheresryan22/anatomy": {
       "active": true,
@@ -186,8 +186,8 @@
     "neopen/story-shot-agent": {
       "active": true,
       "starredAt": "2026-09-04T11:00:52Z",
-      "fingerprint": "blob:8d0c00c77c0d65c24e650bf580bb76e6eb818f35",
-      "lastAttemptAt": "2026-11-28T02:04:40.423Z"
+      "fingerprint": "blob:f358b8496f31f5f01cc0884b8cb489289a3f24f5",
+      "lastAttemptAt": "2026-12-14T08:40:55.034Z"
     },
     "LIUFelix2004/God-minmax-H3": {
       "active": true,
@@ -658,7 +658,8 @@
     "byoungd/up": {
       "active": true,
       "starredAt": "2026-05-28T11:00:27Z",
-      "fingerprint": "blob:f317cb974d174e7324aa7565f6c9bba9425fa845"
+      "fingerprint": "blob:e13305df7a0413547cfdb344f72e4ca342551a51",
+      "lastAttemptAt": "2026-12-14T08:40:57.352Z"
     },
     "jackwener/OpenCLI": {
       "active": true,
@@ -980,8 +981,8 @@
     "engigu/baihu-panel": {
       "active": true,
       "starredAt": "2026-03-05T09:20:15Z",
-      "newPending": false,
-      "fingerprint": "blob:8bb268bdda3031ba0b7a8fb5ec012d16087d49c9"
+      "fingerprint": "blob:b6b10b9fca397c0e2104ccb6049fd8767ac8a24c",
+      "lastAttemptAt": "2026-12-14T08:40:59.294Z"
     },
     "hikariming/openkoto": {
       "active": true,
@@ -1136,8 +1137,8 @@
     "pranshuparmar/witr": {
       "active": true,
       "starredAt": "2026-01-29T06:12:33Z",
-      "fingerprint": "blob:11de2d628ab718bfc83c07e7d728827546584131",
-      "lastAttemptAt": "2026-12-07T01:22:20.998Z"
+      "fingerprint": "blob:af50978ad76a1785423055e5d967e0a27307152b",
+      "lastAttemptAt": "2026-12-14T08:41:00.311Z"
     },
     "nicejade/gpt-wordbook": {
       "active": true,
@@ -1491,8 +1492,8 @@
     "GopeedLab/gopeed": {
       "active": true,
       "starredAt": "2025-03-20T12:42:00Z",
-      "fingerprint": "blob:3fb23e2482fb30d935001637b432e1205a19d199",
-      "lastAttemptAt": "2026-12-07T01:22:23.758Z"
+      "fingerprint": "blob:e7d9d2737f2cef462904fd3e2f54380941248832",
+      "lastAttemptAt": "2026-12-14T08:41:03.148Z"
     },
     "monkeyWie/gopeed-extension-bilibili": {
       "active": true,
@@ -2382,8 +2383,8 @@
     "nginx-proxy/nginx-proxy": {
       "active": true,
       "starredAt": "2023-07-28T19:03:54Z",
-      "fingerprint": "blob:ff85a7cfd5432b3c623a6822788280ef8c2d1efb",
-      "lastAttemptAt": "2026-12-07T01:22:31.284Z"
+      "fingerprint": "blob:8c3ba7889bcac09e560cfdd2c6a483e213bb7cf8",
+      "lastAttemptAt": "2026-12-14T08:41:10.838Z"
     },
     "nginx-proxy/acme-companion": {
       "active": true,
@@ -2904,8 +2905,8 @@
     "AdguardTeam/AdGuardHome": {
       "active": true,
       "starredAt": "2023-01-08T14:33:31Z",
-      "newPending": false,
-      "fingerprint": "blob:1dba24d23a305a0a15982fbc88f35c2b0ac9cea1"
+      "fingerprint": "blob:0f2397fa0465b7911dd21e33f28a3c0655cb6b36",
+      "lastAttemptAt": "2026-12-14T08:41:13.768Z"
     },
     "jeessy2/ddns-go": {
       "active": true,
@@ -2994,8 +2995,8 @@
     "wzshiming/bridge": {
       "active": true,
       "starredAt": "2022-11-16T04:42:17Z",
-      "newPending": false,
-      "fingerprint": "blob:2449aa22d1503857798effa816f9964d803161ad"
+      "fingerprint": "blob:52b5f566e5d6c5822c99d4fab2209cb09991335c",
+      "lastAttemptAt": "2026-12-14T08:41:14.296Z"
     },
     "DaoCloud/public-image-mirror": {
       "active": true,
@@ -3622,8 +3623,8 @@
     "jumpserver/jumpserver": {
       "active": true,
       "starredAt": "2021-09-23T01:00:10Z",
-      "newPending": false,
-      "fingerprint": "blob:42b445570ef13aa40ee9797867e76a720116c933"
+      "fingerprint": "blob:d860fb7bc0f0d1f31155a4827771708abe0dd1b3",
+      "lastAttemptAt": "2026-12-14T08:41:18.909Z"
     },
     "nicolargo/glances": {
       "active": true,

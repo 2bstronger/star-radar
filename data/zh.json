@@ -1116,14 +1116,13 @@
     "translatedAt": "2026-11-05T00:29:23.720Z"
   },
   "nginx-proxy/nginx-proxy": {
-    "positioning": "Docker 容器自动化 Nginx 反向代理，随容器启停自动更新配置",
-    "summary": "nginx-proxy 通过 docker-gen 监听 Docker 容器的启停，自动生成 Nginx 反向代理配置并热重载。只需为容器设置 VIRTUAL_HOST 环境变量，即可按域名自动路由流量，无需手动维护 Nginx 配置文件。",
+    "positioning": "Docker 容器自动化 Nginx 反向代理工具",
+    "summary": "nginx-proxy 在容器中运行 nginx 与 docker-gen，当容器启动或停止时自动生成反向代理配置并重载 nginx。只需为被代理容器设置 VIRTUAL_HOST 环境变量，即可按域名自动路由流量，无需手动维护配置文件。提供 Debian 与 Alpine 两种镜像版本。",
     "scenarios": [
-      "单机多容器按域名分流",
-      "本地开发环境多站点代理",
-      "自托管服务的统一入口网关",
-      "容器频繁增减的动态路由",
-      "替代手工维护 Nginx 配置"
+      "单主机多容器的域名路由部署",
+      "为 Docker 服务提供统一入口网关",
+      "自托管服务的域名自动接入",
+      "容器动态启停的代理配置自动化"
     ],
     "quickStart": "docker run --detach \\\n    --name nginx-proxy \\\n    --publish 80:80 \\\n    --volume /var/run/docker.sock:/tmp/docker.sock:ro \\\n    nginxproxy/nginx-proxy:1.11\n\ndocker run --detach \\\n    --name your-proxied-app \\\n    --env VIRTUAL_HOST=foo.bar.com \\\n    nginx",
     "categories": [
@@ -1134,10 +1133,10 @@
       "Docker",
       "Nginx",
       "反向代理",
-      "容器",
+      "容器化",
       "自动配置"
     ],
-    "translatedAt": "2026-12-07T01:22:36.425Z"
+    "translatedAt": "2026-12-14T08:41:20.085Z"
   },
   "phodal/understand-prompt": {
     "positioning": "基于编程、绘画、写作的 AI 提示词探索与总结教程",
@@ -1937,28 +1936,28 @@
     "translatedAt": "2026-11-30T01:30:51.607Z"
   },
   "anywhere-labs/dsh-desktop": {
-    "positioning": "DeepSeek Harness 开源桌面客户端，一切皆插件",
-    "summary": "DSH Desktop 将 DeepSeek Harness 的本地 Web UI、Host 服务与插件系统集成到原生桌面应用，覆盖 Windows、macOS 和 Linux，无需安装 Node.js 即可开箱使用。桌面壳本身也作为一个 DSH 插件接入，与上游能力遵循同一套插件组合机制，并内置插件市场和手机远程控制。项目由社区独立维护，与深度求索无隶属关系。",
+    "positioning": "基于 DeepSeek Harness 的开源跨平台桌面客户端",
+    "summary": "DSH Desktop 将 DeepSeek Harness 的本地 Web UI、Host 服务与插件系统集成到原生桌面应用中，支持 Windows、macOS 和 Linux，无需安装 Node.js 或执行命令即可使用。项目遵循「万物皆插件」理念，桌面壳本身也作为插件接入运行时，内置插件市场与手机远程控制能力，由社区独立维护。",
     "scenarios": [
-      "在桌面端运行 DSH 智能体",
-      "手机远程控制电脑 Agent",
-      "可视化发现与安装插件",
-      "开发与桌面能力集成的插件",
-      "参与共建开放插件生态"
+      "桌面端使用 DSH 智能体",
+      "免命令行一键安装使用",
+      "手机远程控制桌面 Agent",
+      "插件发现、安装与管理",
+      "开发与组合 DSH 插件"
     ],
     "quickStart": "sudo apt install ./DSH-NEXT-<版本>-amd64.deb\nchmod +x DSH-NEXT-<版本>-x86_64.AppImage\ngit submodule update --init --recursive\ncorepack yarn install --immutable\ncorepack yarn dev",
     "categories": [
-      "人工智能",
-      "效率工具"
+      "人工智能"
     ],
     "tags": [
       "DeepSeek",
       "桌面客户端",
-      "插件生态",
-      "智能体",
-      "跨平台"
+      "插件化",
+      "跨平台",
+      "AI编程",
+      "开源"
     ],
-    "translatedAt": "2026-12-07T01:22:42.094Z"
+    "translatedAt": "2026-12-14T08:41:08.084Z"
   },
   "qingjian-team/qingjian": {
     "positioning": "开源跨平台智能输入法，整句纠错全程本地离线完成",
@@ -2213,29 +2212,29 @@
     "translatedAt": "2026-11-14T23:13:27.576Z"
   },
   "neopen/story-shot-agent": {
-    "positioning": "剧本转分镜与视频提示词的 LLM 智能体，保障跨镜头一致性",
-    "summary": "基于 LangGraph 多智能体协作，将电影、动漫、短剧、小说等任意格式剧本自动解析为镜头级分镜，生成 Sora、Veo、Runway、可灵等模型可直接使用的文生视频提示词。通过三级记忆、RAG 知识库与向量检索保障角色、场景与剧情跨片段一致，输出中英双语画面描述、负面提示词与音频提示词。提供 Python SDK、MCP、REST API、Function Calling、A2A 等多种集成方式。",
+    "positioning": "剧本分镜智能体：把剧本拆解为 AI 视频模型可用的连贯提示词",
+    "summary": "PenShot 是基于 LangGraph 编排的分镜规划引擎，可将短剧、电影、小说等剧本解析为镜头、不超过 5 秒的片段及双语画面提示词，适配 Sora、Veo、Runway 等文生视频模型。所有入口输出统一的 FilmPlan 契约，并内置质量门禁与角色、场景、风格等连续性检查，保证跨片段一致性。支持 Python SDK、CLI、REST 与 MCP 多端接入，规则路径无需 LLM 密钥即可离线运行。",
     "scenarios": [
-      "短剧、动漫的批量分镜制作",
-      "AI 视频生成的提示词编写",
-      "小说改编剧本的视觉化预演",
+      "AI 短剧与短片的分镜前期规划",
+      "为 Sora/Veo 生成连贯视频提示词",
+      "小说或剧本的自动化分镜拆解",
       "集成到自动化视频生产流水线",
-      "作为 LangGraph 分镜节点接入"
+      "通过 REST/MCP 接入现有工作流"
     ],
-    "quickStart": "pip install penshot\ndocker pull neotems/penshot",
+    "quickStart": "pip install penshot\npenshot breakdown \"早晨，一个女孩在咖啡馆读书。\" --sync -o out.json\npip install \"penshot[rest]\"\npenshot serve-rest --port 8000",
     "categories": [
       "人工智能",
       "效率工具"
     ],
     "tags": [
-      "AI视频生成",
+      "智能体",
+      "AI视频",
       "分镜",
-      "剧本解析",
-      "LLM智能体",
       "提示词工程",
-      "LangGraph"
+      "LangGraph",
+      "剧本解析"
     ],
-    "translatedAt": "2026-11-28T02:04:52.671Z"
+    "translatedAt": "2026-12-14T08:41:11.607Z"
   },
   "Tencent/teamai-cli": {
     "positioning": "基于 Git 管理团队 AI 智能体资源并自动同步的 CLI 工具",
@@ -4383,29 +4382,28 @@
     "translatedAt": "2026-12-05T01:58:44.821Z"
   },
   "byoungd/up": {
-    "positioning": "AI时代中英双语终身学习指南，写给普通人的进阶之书",
-    "summary": "这是韩先凯撰写的一部开放内容书稿，以“失败—恢复—重新学习”为主线，覆盖英语学习、AI 使用、创业与人生选择等主题。全书提供可复测的学习方法、配套工作表和九十天实践路径，支持在线阅读及中英双语 EPUB/PDF 下载，正文采用 CC BY-NC 4.0 授权。",
+    "positioning": "中英双语终身学习指南，教你重新学习并验证成长",
+    "summary": "一本中英双语的开放内容书籍，从一个普通人的失败与恢复写起，记录重新学习英语、审慎使用 AI、把学习变成可交付作品的全过程。书中提供可复测的学习方法、可复制的工作表，以及从五分钟起步、按章节复测、九十天回望的实践路径。正文采用 CC BY-NC 4.0 协议，支持在线阅读与 EPUB/PDF 下载。",
     "scenarios": [
-      "经历低谷后重新开始",
-      "用英语完成真实任务",
-      "借AI学习而不外包判断",
-      "制定九十天行动计划",
-      "家长陪孩子自主学习"
+      "想从低谷重新开始的自学者",
+      "需要用英语完成真实任务",
+      "想审慎使用 AI 辅助学习",
+      "家长陪伴孩子学习的参考",
+      "寻找可复测学习方法的读者"
     ],
     "quickStart": "见 README",
     "categories": [
-      "学习资源",
-      "人工智能"
+      "学习资源"
     ],
     "tags": [
       "终身学习",
-      "中英双语",
-      "AI素养",
       "英语学习",
-      "自我成长",
-      "开放教育"
+      "AI协作",
+      "学习方法",
+      "开放内容",
+      "双语"
     ],
-    "translatedAt": "2026-11-24T04:22:43.927Z"
+    "translatedAt": "2026-12-14T08:41:08.978Z"
   },
   "op7418/guizang-social-card-skill": {
     "positioning": "AI Agent 社交图文技能，生成小红书图文与公众号封面",
@@ -5681,14 +5679,14 @@
     "translatedAt": "2026-10-21T17:44:13.969Z"
   },
   "engigu/baihu-panel": {
-    "positioning": "轻量高性能定时任务面板，支持多语言脚本调度运行",
-    "summary": "白虎面板是一款基于 Go + Vue3 的轻量级定时任务调度系统，专注低内存与低 CPU 占用，适合在低配服务器上运行。它深度集成 Mise 运行时管理，支持 Python、Node.js、Go、Rust、PHP 等主流语言的动态安装与多版本切换，并内置在线代码编辑器、WebSocket 终端、消息推送、机密加密管理和远程 Agent 执行等能力。支持 Docker/Compose 一键部署，可作为青龙面板的轻量替代方案。",
+    "positioning": "轻量级定时任务面板，支持多语言运行时动态安装切换",
+    "summary": "白虎面板是基于 Go + Vue3 的轻量高性能定时任务管理面板，资源占用低，适合低配服务器。深度集成 Mise，支持 Python、Node.js、Go、Rust、PHP 等主流语言环境动态安装与多版本切换，并提供在线编辑器、实时终端、消息推送、机密加密管理与远程 Agent 执行等能力，Docker/Compose 一键部署开箱即用。",
     "scenarios": [
-      "低配服务器定时执行脚本",
-      "替代青龙面板托管脚本",
-      "多语言运行时统一管理",
-      "定时任务失败消息告警",
-      "远程 Agent 分发任务执行"
+      "低配服务器定时跑脚本",
+      "多语言环境统一管理",
+      "任务失败自动告警推送",
+      "多节点远程任务执行",
+      "青龙仓库脚本迁移同步"
     ],
     "quickStart": "docker run -d \\\n  --name baihu \\\n  -p 8052:8052 \\\n  -v $(pwd)/data:/app/data \\\n  -v $(pwd)/envs:/app/envs \\\n  -e TZ=Asia/Shanghai \\\n  -e BH_SERVER_PORT=8052 \\\n  -e BH_SERVER_HOST=0.0.0.0 \\\n  -e BH_DB_TYPE=sqlite \\\n  -e BH_DB_PATH=/app/data/baihu.db \\\n  -e BH_DB_TABLE_PREFIX=baihu_ \\\n  -e BAIHU_SECRET_KEY=your_secret_key_here \\\n  --restart unless-stopped \\\n  ghcr.io/engigu/baihu:latest",
     "categories": [
@@ -5698,13 +5696,11 @@
     "tags": [
       "定时任务",
       "任务调度",
-      "脚本管理",
-      "Docker部署",
+      "轻量级",
       "多语言运行时",
-      "自动化运维"
+      "Docker部署"
     ],
-    "sourceHash": "756572e0681b2595b1bc4cf47dfc908243c69c139dd2a410cadcea0bccfacd14",
-    "translatedAt": "2026-11-14T23:14:44.386Z"
+    "translatedAt": "2026-12-14T08:41:17.830Z"
   },
   "sunnyyoung/WeChatTweak": {
     "positioning": "微信 macOS 客户端增强工具，支持防撤回与多开",
@@ -6256,29 +6252,29 @@
     "translatedAt": "2026-10-28T23:25:42.704Z"
   },
   "pranshuparmar/witr": {
-    "positioning": "一条命令追溯进程、端口、容器的启动来源",
-    "summary": "witr 是一个用 Go 编写的诊断工具，能将任意进程、端口、容器或文件追溯到启动它的完整因果链，直接回答\"它为什么在运行\"。支持 Linux、macOS、Windows 和 FreeBSD，输出人类可读报告、稳定的 JSON 或交互式 TUI 面板，并提供有意义的退出码，便于脚本、CI 流水线和 AI 编码代理集成。",
+    "positioning": "追溯进程、端口、容器启动来源的命令行工具",
+    "summary": "witr 旨在回答“为什么它在运行”，可将任意进程、端口、容器或文件追溯到启动它的完整调用链，涵盖 systemd、PM2、Docker、SSH 会话等多种来源。支持人类可读报告、机器可读 JSON 和交互式 TUI 面板，适配 Linux、macOS、Windows 和 FreeBSD，可直接用于脚本、CI 流水线和 AI 编程代理。",
     "scenarios": [
-      "排查端口被哪个进程占用",
-      "追踪进程的启动来源链",
-      "定位容器背后的宿主进程",
-      "CI 中诊断端口冲突与残留进程",
-      "AI 代理的进程诊断工具"
+      "排查端口被谁占用",
+      "追踪进程启动链路",
+      "服务器故障应急响应",
+      "CI 流水线失败定位",
+      "AI 代理自动化诊断"
     ],
-    "quickStart": "curl -fsSL https://raw.githubusercontent.com/pranshuparmar/witr/main/install.sh | bash\nbrew install witr\nnpm install -g @pranshuparmar/witr\ngo install github.com/pranshuparmar/witr/cmd/witr@latest",
+    "quickStart": "brew install witr\nnpm install -g @pranshuparmar/witr\ngo install github.com/pranshuparmar/witr/cmd/witr@latest",
     "categories": [
       "CLI工具",
       "DevOps运维"
     ],
     "tags": [
-      "进程诊断",
+      "进程管理",
       "故障排查",
+      "端口诊断",
       "容器",
-      "TUI",
-      "可观测性",
-      "系统管理"
+      "系统监控",
+      "TUI"
     ],
-    "translatedAt": "2026-12-07T01:22:36.697Z"
+    "translatedAt": "2026-12-14T08:41:10.348Z"
   },
   "lyhxx/photography-station": {
     "positioning": "个人摄影作品展示站，支持 Live Photo 与 HDR 照片",
@@ -7814,14 +7810,14 @@
     "translatedAt": "2026-12-05T01:58:53.007Z"
   },
   "GopeedLab/gopeed": {
-    "positioning": "开源高速下载器，支持 HTTP、BT、磁力、HLS 等多协议",
-    "summary": "Gopeed 是用 Golang 和 Flutter 构建的跨平台下载管理器，覆盖 Windows、macOS、Linux、Android、iOS 和 Web。它支持 HTTP/HTTPS、FTP、HLS、BitTorrent、磁力链接和 ed2k 协议，原生界面无 Electron 依赖，并提供浏览器扩展、JavaScript 插件、REST API 与 AI 代理集成能力。",
+    "positioning": "Go+Flutter 构建的跨平台高速下载器，支持多协议",
+    "summary": "Gopeed 是一款开源高速下载器，支持 HTTP/HTTPS、FTP、HLS、BitTorrent、磁力链接和 ed2k 协议，基于 Go 与 Flutter 构建，覆盖 Windows、macOS、Linux、Android、iOS 和 Web 全平台。它提供多连接并发加速、完整的 BT 功能（DHT、选择性下载、做种限制）、浏览器扩展接管下载、JavaScript 扩展生态，并可通过 REST API、CLI 和 MCP 接口实现自动化与 AI 代理集成。",
     "scenarios": [
-      "HTTP 多连接高速下载",
-      "BT 种子与磁力链接下载",
-      "m3u8 视频片段合并下载",
-      "浏览器接管下载任务",
-      "Docker 自托管下载服务"
+      "多协议文件高速下载",
+      "种子与磁力链接下载",
+      "m3u8 视频分段合并下载",
+      "Docker 自托管下载服务",
+      "脚本 API 自动化下载"
     ],
     "quickStart": "gopeed -D ./downloads https://example.com/demo.zip",
     "categories": [
@@ -7829,13 +7825,13 @@
       "自托管服务"
     ],
     "tags": [
-      "下载工具",
-      "多协议",
+      "下载器",
       "BitTorrent",
+      "磁力链接",
       "跨平台",
-      "浏览器扩展"
+      "Flutter"
     ],
-    "translatedAt": "2026-12-07T01:22:37.599Z"
+    "translatedAt": "2026-12-14T08:41:26.198Z"
   },
   "sjqzhang/go-fastdfs": {
     "positioning": "基于HTTP的分布式文件系统，免维护、易扩展",
@@ -11965,14 +11961,14 @@
     "translatedAt": "2026-11-15T23:31:12.975Z"
   },
   "AdguardTeam/AdGuardHome": {
-    "positioning": "全网广告与跟踪拦截 DNS 服务器，一次部署保护全部设备",
-    "summary": "AdGuard Home 是免费开源的网络级广告与跟踪拦截 DNS 服务器，部署后可覆盖家中所有联网设备，无需安装任何客户端。它将跟踪域名重定向到\"黑洞\"来阻止设备连接广告服务器，内置 DHCP、加密 DNS 上游（DoH/DoT/DNSCrypt）、家长控制和自定义过滤规则等能力，且不收集任何使用数据。",
+    "positioning": "网络级广告与跟踪拦截 DNS 服务器，覆盖全屋设备",
+    "summary": "AdGuard Home 是一个部署在路由器或服务器上的全网广告与跟踪拦截 DNS 服务，配置一次即可保护家中所有设备，无需安装任何客户端。它通过将跟踪域名重定向到\"黑洞\"来阻断请求，内置 DHCP 服务器、加密 DNS 上游（DNS-over-HTTPS/TLS/DNSCrypt）、家长控制、恶意域名拦截和查询日志监控等功能，并提供 Web 管理界面与 REST API。项目基于 AdGuard 公共 DNS 服务的同源代码构建，不收集任何使用统计数据。",
     "scenarios": [
-      "家庭网络全网去广告",
-      "智能电视等 IoT 设备拦截广告",
-      "家长控制与成人内容过滤",
-      "自建加密 DNS 上游解析",
-      "路由器级网络活动监控"
+      "全屋设备去广告防跟踪",
+      "保护智能电视等 IoT 设备",
+      "自建加密 DNS 上游",
+      "家庭网络家长控制",
+      "监控局域网 DNS 查询"
     ],
     "quickStart": "curl -s -S -L https://raw.githubusercontent.com/AdguardTeam/AdGuardHome/master/scripts/install.sh | sh -s -- -v\nwget --no-verbose -O - https://raw.githubusercontent.com/AdguardTeam/AdGuardHome/master/scripts/install.sh | sh -s -- -v",
     "categories": [
@@ -11983,11 +11979,11 @@
       "广告拦截",
       "DNS",
       "隐私保护",
+      "DNS-over-HTTPS",
       "家长控制",
-      "自托管"
+      "自建DNS"
     ],
-    "sourceHash": "6f78d40aacc49585bece19c11b5c6ed57fbf6acac91b80f80b496e5374c4363b",
-    "translatedAt": "2026-11-14T00:28:53.251Z"
+    "translatedAt": "2026-12-14T08:41:26.652Z"
   },
   "lencx/ChatGPT": {
     "positioning": "基于 Tauri 的 ChatGPT 跨平台桌面客户端",
@@ -12434,30 +12430,27 @@
     "translatedAt": "2026-12-01T09:03:07.680Z"
   },
   "wzshiming/bridge": {
-    "positioning": "支持多协议、多级代理链的 TCP 代理工具",
-    "summary": "Bridge 是一个用 Go 编写的 TCP 代理工具，支持 Socks4/4a/5/5h、HTTP(S)、Shadowsocks、SSH 等多种代理协议。它可将远程端口映射到本地，支持串联多级代理链，还能作为 SSH ProxyCommand 通过跳板机访问目标主机。",
+    "positioning": "支持多协议多级链路的 TCP 代理工具",
+    "summary": "Bridge 是用 Go 编写的多级代理工具，支持 Socks4/5、HTTP(S)、Shadowsocks、SSH 等多种协议，并可将多级代理串联成链路。它既能做本地端口到远程地址的 TCP 映射，也能以代理协议方式对外提供服务，还可作为 SSH 的 ProxyCommand 使用。",
     "scenarios": [
-      "远程端口映射到本地",
-      "SSH 跳板机穿透访问内网",
-      "串联多级代理链转发流量",
-      "本地搭建 HTTP/SOCKS 代理",
-      "作为 SSH ProxyCommand 使用"
+      "本地端口映射转发到远程",
+      "串联多级代理链路",
+      "作为 SSH ProxyCommand 跳板",
+      "经 SSH/HTTP/Socks 代理访问目标",
+      "以代理协议对外提供服务"
     ],
     "quickStart": "go install github.com/wzshiming/bridge/cmd/bridge@latest",
     "categories": [
-      "CLI工具",
-      "安全隐私"
+      "CLI工具"
     ],
     "tags": [
       "代理",
-      "TCP",
-      "SSH",
-      "SOCKS5",
-      "网络工具",
-      "Go"
+      "TCP转发",
+      "多级代理",
+      "Socks5",
+      "SSH"
     ],
-    "sourceHash": "f8c52763559b1af2358e771f368ef561899f15ce79e47b99e77436fe21a42c95",
-    "translatedAt": "2026-10-21T17:54:13.199Z"
+    "translatedAt": "2026-12-14T08:41:21.998Z"
   },
   "wg-easy/wg-easy": {
     "positioning": "WireGuard VPN 一键部署与网页可视化管理面板",
@@ -14880,29 +14873,29 @@
     "translatedAt": "2026-10-21T17:57:32.063Z"
   },
   "jumpserver/jumpserver": {
-    "positioning": "开源特权访问管理平台，统一安全接入运维资产",
-    "summary": "JumpServer 是开源的特权访问管理（PAM）平台，也称堡垒机，并内置 AI 能力。它为 DevOps 和 IT 团队提供统一工作空间，可安全接入 SSH、RDP、Kubernetes、数据库、网站、RemoteApp 等多种资产，支持会话记录、多会话管理和终端 AI 辅助。",
+    "positioning": "开源堡垒机与特权访问管理平台，统一安全接入各类资产",
+    "summary": "JumpServer 是一款开源自托管的特权访问管理（PAM）平台，即堡垒机。它为 DevOps 与 IT 团队提供统一工作台，可安全接入 SSH、RDP、Kubernetes、数据库、网站、RemoteApp 等多种资产，并内置 AI 助手辅助终端操作。平台支持会话录像审计，完全离线运行且无运行时遥测。",
     "scenarios": [
-      "企业服务器运维统一入口",
-      "运维操作审计与会话回放",
-      "数据库与 Kubernetes 安全接入",
-      "替代商业堡垒机方案",
-      "远程桌面与多协议集中管控"
+      "企业服务器统一运维入口",
+      "SSH/RDP 资产安全托管",
+      "数据库与 Kubernetes 访问管控",
+      "运维会话审计与录像追溯",
+      "内网资产隔离访问"
     ],
     "quickStart": "curl -sSL https://github.com/jumpserver/jumpserver/releases/latest/download/quick_start.sh | bash",
     "categories": [
       "安全隐私",
-      "DevOps运维"
+      "自托管服务"
     ],
     "tags": [
       "堡垒机",
       "特权访问管理",
-      "安全审计",
-      "运维安全",
-      "AI助手"
+      "运维审计",
+      "自托管",
+      "AI助手",
+      "Kubernetes"
     ],
-    "sourceHash": "8f3107b72e980b64e5d1a831f75b44aefe32e9bca5923517352f9ae6be11f308",
-    "translatedAt": "2026-11-14T23:17:15.799Z"
+    "translatedAt": "2026-12-14T08:41:30.855Z"
   },
   "DocsHome/nginx-docs": {
     "positioning": "Nginx 官方文档中文翻译版，方便中文开发者学习查阅",
