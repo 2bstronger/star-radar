@@ -22,7 +22,8 @@
     "semaphoreui/semaphore": {
       "active": true,
       "starredAt": "2026-10-31T05:38:22Z",
-      "fingerprint": "blob:17596bae3b919b1ff5e997d4c0fa3a57f2d2ab84"
+      "fingerprint": "blob:de7658d069eefd71180fcb5915ae6d60254c19d4",
+      "lastAttemptAt": "2026-12-17T00:59:59.731Z"
     },
     "orionsheep/wordlink": {
       "active": true,
@@ -682,8 +683,8 @@
     "BigPizzaV3/CodexPlusPlus": {
       "active": true,
       "starredAt": "2026-05-26T09:18:01Z",
-      "fingerprint": "blob:556428de12bab2b62fff61f8264800583b7d7bb7",
-      "lastAttemptAt": "2026-12-09T04:13:13.303Z"
+      "fingerprint": "blob:1afff6e488f3e372c3d2aea91b1768d38b7732c7",
+      "lastAttemptAt": "2026-12-17T01:00:04.369Z"
     },
     "colbymchenry/codegraph": {
       "active": true,
@@ -1299,8 +1300,8 @@
     "Maciek-roboblog/Claude-Code-Usage-Monitor": {
       "active": true,
       "starredAt": "2025-09-08T09:32:20Z",
-      "newPending": false,
-      "fingerprint": "blob:270b9dc93445e38aca76b9443e91b1a29a8ecdb4"
+      "fingerprint": "blob:bdc90feeae65bccb8c20f0b3799772ce2c9e1c1f",
+      "lastAttemptAt": "2026-12-17T01:00:09.294Z"
     },
     "musistudio/claude-code-router": {
       "active": true,
@@ -1393,7 +1394,8 @@
     "moeru-ai/airi": {
       "active": true,
       "starredAt": "2025-07-02T01:43:19Z",
-      "fingerprint": "blob:87ad7517af750692b035c43099f87549199cd96f"
+      "fingerprint": "blob:4c96add11f4a61da34747c42124695cb602df222",
+      "lastAttemptAt": "2026-12-17T01:00:10.153Z"
     },
     "zyronon/TypeWords": {
       "active": true,
@@ -2008,7 +2010,7 @@
       "lastAttemptAt": "2026-12-08T06:31:07.005Z"
     },
     "lollipopkit/flutter_server_box": {
-      "active": true,
+      "active": false,
       "starredAt": "2024-01-25T09:05:10Z",
       "fingerprint": "blob:cc97361873b82fb8a414e3b58c3f70b18014a68a",
       "lastAttemptAt": "2026-12-10T08:27:58.332Z"
@@ -2182,8 +2184,8 @@
     "moonD4rk/HackBrowserData": {
       "active": true,
       "starredAt": "2023-11-04T16:44:57Z",
-      "newPending": false,
-      "fingerprint": "blob:286bdb0759a7347c40c5d771c7e3993d27622738"
+      "fingerprint": "blob:7d341a69df513bf7d0ecda58adbfe72109e753e5",
+      "lastAttemptAt": "2026-12-17T01:00:17.471Z"
     },
     "lookscanned/lookscanned.io": {
       "active": true,
@@ -2271,8 +2273,8 @@
     "lissy93/dashy": {
       "active": true,
       "starredAt": "2023-09-25T15:59:11Z",
-      "newPending": false,
-      "fingerprint": "blob:752c4d062d6394d9102f2872bacab40147fd1e01"
+      "fingerprint": "blob:de287ed1be78f98f40f8df70db44ac4fc7b53033",
+      "lastAttemptAt": "2026-12-17T01:00:18.387Z"
     },
     "webmeshproj/webmesh": {
       "active": true,
@@ -2566,8 +2568,8 @@
     "Foundry376/Mailspring": {
       "active": true,
       "starredAt": "2023-06-04T04:05:30Z",
-      "newPending": false,
-      "fingerprint": "blob:7a81afd76e64dbc713f526be785d9ee410b76b86"
+      "fingerprint": "blob:5fd722b9cd3c975a57a7fb6798766d043b66583c",
+      "lastAttemptAt": "2026-12-17T01:00:21.136Z"
     },
     "vernesong/OpenClash": {
       "active": true,
@@ -3707,6 +3709,24 @@
       "starredAt": "2026-05-26T01:01:56Z",
       "lastAttemptAt": "2026-12-15T14:45:51.607Z",
       "fingerprint": "blob:08a25c3ee000a57bf7bae777aac4a72aeab3b65b"
+    },
+    "7788dev/PandaTv": {
+      "active": true,
+      "starredAt": "2026-12-16T14:36:31Z",
+      "lastAttemptAt": "2026-12-17T00:59:59.226Z",
+      "fingerprint": "blob:e72259499a37404daf045a71f6ba63e0c56f07b5"
+    },
+    "LewisOrton/tailremote": {
+      "active": true,
+      "starredAt": "2026-12-16T14:33:42Z",
+      "lastAttemptAt": "2026-12-17T00:59:59.217Z",
+      "fingerprint": "blob:0c9d922cc403091e29a4e6becee666bd29b839a2"
+    },
+    "lollipopkit/ServerBox": {
+      "active": true,
+      "starredAt": "2024-01-25T09:05:10Z",
+      "lastAttemptAt": "2026-12-17T01:00:15.641Z",
+      "fingerprint": "blob:1b85a10d0b34b0c2188df36c7740657bab5f1def"
     }
   }
 }

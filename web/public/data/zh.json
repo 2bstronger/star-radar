@@ -169,30 +169,28 @@
     "translatedAt": "2026-10-21T17:31:34.140Z"
   },
   "moonD4rk/HackBrowserData": {
-    "positioning": "解密导出20款浏览器密码、Cookie等数据的取证工具",
-    "summary": "HackBrowserData 是一个用 Go 编写的命令行工具，支持 Windows、macOS 和 Linux 上的 Chrome、Edge、Firefox、Safari 等 20 款浏览器，可解密并导出密码、Cookie、浏览历史、书签、信用卡等数据。它还支持跨主机解密：在原始主机导出主密钥后，可在任意主机离线解密浏览器数据副本。适用于授权安全研究、应急响应与数字取证（DFIR）。",
+    "positioning": "解密导出20款浏览器数据的取证命令行工具",
+    "summary": "HackBrowserData 是用 Go 编写的命令行工具，可从 Windows、macOS 和 Linux 上的 20 余款浏览器（Chromium 系、Firefox、Safari）中解密并导出密码、Cookie、历史记录、书签、信用卡等数据。它支持跨主机离线解密，只需在原主机导出主密钥与数据包，即可在任意主机上还原，适用于授权安全研究、应急响应与数字取证。",
     "scenarios": [
-      "渗透测试信息收集",
-      "应急响应事件调查",
-      "数字取证 DFIR 分析",
+      "应急响应与事件取证",
+      "授权渗透测试数据采集",
+      "数字取证现场分析",
       "跨主机离线解密浏览器数据",
-      "授权安全研究与评估"
+      "安全研究凭据提取"
     ],
-    "quickStart": "git clone https://github.com/moonD4rk/HackBrowserData\ncd HackBrowserData\ngo build ./cmd/hack-browser-data/\nhack-browser-data dump -b chrome -c password,cookie",
+    "quickStart": "git clone https://github.com/moonD4rk/HackBrowserData\ncd HackBrowserData\ngo build ./cmd/hack-browser-data/",
     "categories": [
       "安全隐私",
       "CLI工具"
     ],
     "tags": [
       "数字取证",
-      "浏览器安全",
+      "密码解密",
       "渗透测试",
       "应急响应",
-      "密码解密",
-      "命令行工具"
+      "浏览器数据导出"
     ],
-    "sourceHash": "9aa21e9a1f21c2a586575e49de6daa8dc19d214b11b8e41cd47885a37c40708d",
-    "translatedAt": "2026-11-13T00:40:49.997Z"
+    "translatedAt": "2026-12-17T01:00:30.142Z"
   },
   "lookscanned/lookscanned.io": {
     "positioning": "纯前端工具，让 PDF 一键变成扫描件效果",
@@ -593,30 +591,29 @@
     "translatedAt": "2026-11-15T23:30:27.754Z"
   },
   "lissy93/dashy": {
-    "positioning": "高度可定制的自托管个人仪表盘，集中管理服务入口与状态",
-    "summary": "Dashy 是一款高度可定制的自托管仪表盘，常被用作 Homelab 的主页。它支持服务实时状态检测、动态小组件、丰富主题与图标包，配置可通过 YAML 文件或内置 UI 编辑器完成。此外还提供多用户认证与 SSO、30+ 种语言、云端备份同步，以及工作区视图和浏览器起始页等多种模式。",
+    "positioning": "可自托管的个人仪表盘，打造 Homelab 专属导航主页",
+    "summary": "Dashy 是一款高度可定制的自托管仪表盘，适用于 Homelab 与个人服务导航。支持实时状态监控、动态小部件、多主题与图标包、UI 可视化编辑，并提供多用户认证、SSO、云端加密备份等安全功能。配置简单，通过 YAML 文件或界面即可管理，支持 Docker 一键部署。",
     "scenarios": [
-      "Homelab 服务导航主页",
-      "自托管服务状态监测",
+      "Homelab 服务统一导航入口",
+      "自托管应用在线状态监控",
       "浏览器个性化起始页",
-      "团队内部工具入口聚合",
-      "多服务统一访问与管理"
+      "多应用聚合工作台视图",
+      "内部工具与链接门户"
     ],
-    "quickStart": "docker run -p 4000:8080 lissy93/dashy\n\ndocker run -d \\\n  -p 4000:8080 \\\n  -v /path/to/your/user-data:/app/user-data \\\n  --name my-dashboard \\\n  --restart=always \\\n  lissy93/dashy:latest",
+    "quickStart": "docker run -p 4000:8080 lissy93/dashy\ndocker run -d \\\n  -p 4000:8080 \\\n  -v /path/to/your/user-data:/app/user-data \\\n  --name my-dashboard \\\n  --restart=always \\\n  lissy93/dashy:latest",
     "categories": [
       "自托管服务",
       "效率工具"
     ],
     "tags": [
-      "仪表盘",
       "自托管",
-      "Homelab",
+      "仪表盘",
       "导航主页",
-      "状态监控",
-      "Docker"
+      "Homelab",
+      "Docker",
+      "Vue"
     ],
-    "sourceHash": "24ae1910e79065f800bb430a7824659f435efa59d0bdd018ba74b882c4f30f4a",
-    "translatedAt": "2026-11-15T23:30:23.600Z"
+    "translatedAt": "2026-12-17T01:00:25.709Z"
   },
   "imDazui/Tvlist-awesome-m3u-m3u8": {
     "positioning": "IPTV直播源资源汇总，提供海量m3u/m3u8播放列表",
@@ -4482,14 +4479,14 @@
     "translatedAt": "2026-12-06T01:06:00.038Z"
   },
   "BigPizzaV3/CodexPlusPlus": {
-    "positioning": "统一管理 AI 编程 Agent 的增强工具，让 Codex 等更好用",
-    "summary": "Codex++ 是 AI 编程 Agent 的统一管理应用，基于 Rust 与 Tauri 构建，支持 Codex、Claude Code、Claude Desktop、Grok 等 50 多个 Agent。内置本地网关让多个 Agent 共用一份供应商列表，支持按模型名路由、多账号轮换与出错自动切换上游，并提供用量统计、会话管理与桌面控制共享。采用「万物皆拓展」架构，界面、命令、工具与钩子均可由拓展接管，还能在 Codex 对话里说一句需求，让 agent 自动写出拓展并热重载。",
+    "positioning": "AI 编程 Agent 统一管理增强工具，让 Codex 更顺手",
+    "summary": "Codex++ 是基于 Rust 与 Tauri 构建的 AI 编程 Agent 统一管理应用，支持 Codex、Claude Code、Claude Desktop、Grok 等 50 多个 Agent。内置本地网关让各 Agent 共用一份供应商列表，按模型名路由、多 Key 轮换并自动故障转移。界面、命令、钩子与模型请求均可由拓展接管，还能在 Codex 对话中说一句话自动生成拓展并热重载。",
     "scenarios": [
-      "统一管理多家模型供应商",
-      "多账号多 Key 轮换容灾",
-      "定制增强 Codex 界面功能",
-      "集中统计各 Agent 用量费用",
-      "多 Agent 协作与桌面控制共享"
+      "统一管理多个 AI 编程 Agent",
+      "多供应商 API Key 聚合轮换",
+      "中转站账号自动故障切换",
+      "Codex 界面增强与主题定制",
+      "跨 Agent 会话与用量统计"
     ],
     "quickStart": "见 README",
     "categories": [
@@ -4497,13 +4494,14 @@
       "效率工具"
     ],
     "tags": [
-      "AI Agent",
+      "AI编程",
+      "Agent管理",
+      "API网关",
       "Codex",
       "Claude",
-      "本地网关",
       "拓展系统"
     ],
-    "translatedAt": "2026-12-09T04:13:45.815Z"
+    "translatedAt": "2026-12-17T01:00:17.778Z"
   },
   "tradecatlabs/vibe-coding-cn": {
     "positioning": "中文 Vibe Coding 提示词与工作流工具箱",
@@ -6831,30 +6829,28 @@
     "translatedAt": "2026-12-09T04:13:50.956Z"
   },
   "Maciek-roboblog/Claude-Code-Usage-Monitor": {
-    "positioning": "终端实时监控 Claude Code 用量，预测限额耗尽时间",
-    "summary": "基于 Python 的命令行工具，实时追踪 Claude Code 的 Token、消息数和费用消耗，支持 P90 智能限额检测、燃烧速率分析与耗尽预测，并在接近限额时发出警告。v4 版本引入官方 statusline 数据捕获、机器可读的 JSON 快照输出，以及可选的本地用量仓库，可长期保存被 Claude 30 天清理机制抹除的历史数据。",
+    "positioning": "终端里的 Claude Code 用量实时监控与限额预警工具",
+    "summary": "基于 Python 和 Rich 的终端工具，实时展示 Claude Code 的 token 消耗、成本和 5 小时会话窗口使用情况，支持 P90 自动检测限额、燃烧率分析与到期预测。可通过 --statusline 捕获官方 rate_limits 数据，提供 JSON/CSV 导出与可选的本地用量仓库，历史记录可超过 Claude 30 天清理周期保存。",
     "scenarios": [
-      "实时监控 5 小时会话用量",
-      "重度用户预估限额耗尽时间",
-      "脚本与状态栏读取 JSON 快照",
-      "本地留存长期用量历史",
-      "规划重活避开会话重置时段"
+      "监控 5 小时会话 token 消耗",
+      "管理订阅套餐用量限额",
+      "规划会话节奏避开限额",
+      "导出用量数据做长期分析",
+      "为脚本提供机器可读快照"
     ],
     "quickStart": "uv tool install claude-monitor\nclaude-monitor",
     "categories": [
-      "人工智能",
-      "CLI工具"
+      "CLI工具",
+      "人工智能"
     ],
     "tags": [
-      "用量监控",
       "Claude Code",
+      "用量监控",
       "终端工具",
-      "Token追踪",
-      "限额预警",
-      "数据预测"
+      "token统计",
+      "限额预警"
     ],
-    "sourceHash": "8c4710a05977958e4577ade22e185bcb7f39294e58a6c85bb1c8a33b39b746b8",
-    "translatedAt": "2026-10-21T17:46:01.011Z"
+    "translatedAt": "2026-12-17T01:00:20.162Z"
   },
   "nickrunning/wechat-selkies": {
     "positioning": "Docker容器化的网页版微信/QQ，浏览器直接使用，支持AI操作",
@@ -7355,29 +7351,29 @@
     "translatedAt": "2026-12-10T08:28:28.045Z"
   },
   "moeru-ai/airi": {
-    "positioning": "开源自托管 AI 虚拟伙伴，实时语音聊天还能陪你玩游戏",
-    "summary": "AIRI 是一个致敬 Neuro-sama 的开源数字生命项目，支持 VRM 和 Live2D 模型驱动的 AI 伴侣，具备实时语音识别与多供应商语音合成能力。它能连接 Discord、Telegram 等平台聊天，甚至可以自己玩 Minecraft 和 Factorio。基于 WebGPU、CUDA、Metal 等技术，可在浏览器、Windows、macOS 及移动端运行，并兼容 OpenAI、Claude、Gemini、Ollama 等数十种 LLM 服务。",
+    "positioning": "开源 AI 数字生命容器，实时语音陪伴还能陪你玩游戏",
+    "summary": "AIRI 是复刻 Neuro-sama 的开源 AI 伙伴项目，让你轻松拥有属于自己的数字生命。它支持实时语音对话、VRM 与 Live2D 虚拟形象驱动，能玩 Minecraft、Factorio 等游戏，也可在 Discord、Telegram、iMessage 中聊天。项目基于 WebGPU 等 Web 技术构建，桌面端可调用 CUDA/Metal 加速，覆盖浏览器、Windows、macOS 与移动端，并接入 OpenAI、Claude、DeepSeek 等数十家 LLM 服务商。",
     "scenarios": [
-      "打造个人专属 AI 虚拟主播",
-      "桌面实时语音聊天陪伴",
-      "AI 自动游玩 Minecraft/Factorio",
-      "接入 Discord、Telegram 聊天",
-      "驱动 VRM/Live2D 虚拟形象"
+      "打造个人 AI 虚拟主播",
+      "桌面端 AI 语音陪伴",
+      "AI 陪玩 Minecraft 与 Factorio",
+      "Discord、Telegram 群聊互动",
+      "Live2D 与 VRM 形象展示"
     ],
-    "quickStart": "brew install --cask airi\nwinget install MoeruAI.AIRI\nnix run github:moeru-ai/airi",
+    "quickStart": "winget install MoeruAI.AIRI\nbrew install --cask airi\nnix run github:moeru-ai/airi",
     "categories": [
       "人工智能",
       "游戏娱乐"
     ],
     "tags": [
-      "AI伴侣",
+      "AI伙伴",
       "虚拟主播",
-      "数字生命",
+      "实时语音",
       "Live2D",
       "VRM",
-      "语音聊天"
+      "数字生命"
     ],
-    "translatedAt": "2026-11-24T04:23:02.733Z"
+    "translatedAt": "2026-12-17T01:00:26.522Z"
   },
   "pipecat-ai/pipecat": {
     "positioning": "开源 Python 框架，构建实时语音与多模态 AI 智能体",
@@ -10520,14 +10516,14 @@
     "translatedAt": "2026-10-21T17:51:33.738Z"
   },
   "Foundry376/Mailspring": {
-    "positioning": "美观快速的跨平台开源邮件客户端，支持 IMAP",
-    "summary": "Mailspring 是 Nylas Mail 的继任版本，用 C++ 同步引擎替代原有 JavaScript 实现，内存与 CPU 占用减半，对电池续航更友好。它提供统一收件箱、延后提醒、定时发送、邮件规则与模板等功能，且所有功能均在本地客户端运行，邮箱凭据不会上传云端。UI 基于 Electron、React 与 TypeScript 构建，采用插件架构，便于扩展主题和插件。",
+    "positioning": "跨平台开源邮件客户端，支持AI自定义视图与日历集成",
+    "summary": "Mailspring 是一款支持 Mac、Windows 和 Linux 的开源邮件客户端，由 TypeScript + Electron 构建，本地 C++ 同步引擎直连邮件服务商，凭据不上传云端。它集邮件、日历、联系人于一体，内置统一收件箱、稍后处理、定时发送、邮件规则、模板和 MCP 服务器，2.0 版本新增沙箱化 Views 插件系统，可用一句话生成自定义侧边栏与工作流，兼容 Gmail、Office 365 及任意 IMAP 服务。",
     "scenarios": [
-      "多邮箱统一收件箱管理",
-      "Windows、macOS、Linux 跨平台使用",
-      "注重隐私的本地邮件处理",
-      "定时发送与邮件延后提醒",
-      "Electron 插件与主题开发"
+      "多账户统一收件箱管理",
+      "跨平台桌面邮件收发",
+      "日历与联系人协同管理",
+      "插件主题定制工作流",
+      "本地AI摘要提取邮件"
     ],
     "quickStart": "npm install\nnpm start",
     "categories": [
@@ -10538,10 +10534,10 @@
       "跨平台",
       "Electron",
       "IMAP",
+      "日历",
       "插件扩展"
     ],
-    "sourceHash": "9804a0f0df224ddc2b141a443bea7f2dabea97328c8cb4f39e4e9f878d74d389",
-    "translatedAt": "2026-11-14T23:16:30.861Z"
+    "translatedAt": "2026-12-17T01:00:27.889Z"
   },
   "kubevela/kubevela": {
     "positioning": "基于 Kubernetes 的应用交付控制平面，简化平台工程",
@@ -15164,29 +15160,29 @@
     "translatedAt": "2026-11-06T00:28:36.657Z"
   },
   "semaphoreui/semaphore": {
-    "positioning": "DevOps 工具的现代 Web 管理界面",
-    "summary": "Semaphore UI 是为 Ansible、Terraform/OpenTofu/Terragrunt、PowerShell 等 DevOps 工具提供的现代化 Web 界面和强大 API。它可以轻松运行 Ansible 剧本、Terraform 代码以及 Bash 和 PowerShell 脚本，支持任务模板复用、定时调度执行，并提供失败任务通知和部署系统的访问权限控制。项目基于 Go 开发，通过 Docker 即可快速部署。",
+    "positioning": "为 Ansible、Terraform 等 DevOps 工具提供现代 Web 管理界面",
+    "summary": "Semaphore UI 是一款开源的 DevOps 工具 Web 界面，可轻松运行 Ansible playbook、Terraform/OpenTofu 代码以及 Bash 和 PowerShell 脚本。它提供任务模板、定时调度、主机清单和变量组管理，支持失败任务通知与访问权限控制，适合项目规模增长后替代终端部署。基于 Go 开发，支持 Docker、Snap、二进制包等多种部署方式。",
     "scenarios": [
-      "团队统一管理 Ansible 剧本",
-      "图形化运行 Terraform 代码",
+      "团队集中管理 Ansible 部署任务",
+      "替代终端执行 Terraform 代码",
       "定时调度自动化运维脚本",
       "控制部署系统访问权限",
-      "替代终端手动部署流程"
+      "自托管轻量级 CI/CD 平台"
     ],
     "quickStart": "docker run -p 3000:3000 --name semaphore \\\n\t-e SEMAPHORE_DB_DIALECT=sqlite \\\n\t-e SEMAPHORE_ADMIN=admin \\\n\t-e SEMAPHORE_ADMIN_PASSWORD=changeme \\\n\t-e SEMAPHORE_ADMIN_NAME=Admin \\\n\t-e SEMAPHORE_ADMIN_EMAIL=admin@localhost \\\n\t-d semaphoreui/semaphore:latest",
     "categories": [
-      "自托管服务",
-      "DevOps运维"
+      "DevOps运维",
+      "自托管服务"
     ],
     "tags": [
       "Ansible",
       "Terraform",
       "DevOps",
-      "自动化运维",
+      "自动化部署",
       "Web界面",
       "自托管"
     ],
-    "translatedAt": "2026-11-18T01:45:13.123Z"
+    "translatedAt": "2026-12-17T01:00:08.206Z"
   },
   "Yu9191/wloc": {
     "positioning": "修改 Apple 网络定位坐标，实现 iOS 免越狱虚拟定位",
@@ -15581,5 +15577,80 @@
       "可视化"
     ],
     "translatedAt": "2026-12-15T14:45:59.558Z"
+  },
+  "LewisOrton/tailremote": {
+    "positioning": "极轻量远程桌面主机，浏览器直连超低延迟串流屏幕",
+    "summary": "TailRemote 是体积仅 0.5 MB 的原生远程桌面主机，支持 macOS、Windows 和 Omarchy（Arch Linux · Hyprland）。它采用自研纯 C 的 WebRTC 引擎，硬件 HEVC 编码最高 120fps，观看端无需安装任何客户端，在浏览器打开链接或扫二维码即可直连。串流通过 Tailscale WireGuard 隧道或局域网点对点传输，无需云账号与厂商中转，AGPL-3.0 开源。",
+    "scenarios": [
+      "居家远程操控办公电脑",
+      "通过 Tailscale 管理内网设备",
+      "无头主机虚拟显示远程访问",
+      "手机平板浏览器远程使用桌面",
+      "CLI 供 AI 代理自动化调用"
+    ],
+    "quickStart": "sudo pacman -U tailremote-*.pkg.tar.zst\nsystemctl --user enable --now tailremote-host.service",
+    "categories": [
+      "自托管服务",
+      "效率工具"
+    ],
+    "tags": [
+      "远程桌面",
+      "WebRTC",
+      "Tailscale",
+      "自托管",
+      "低延迟",
+      "HEVC"
+    ],
+    "translatedAt": "2026-12-17T01:00:15.171Z"
+  },
+  "7788dev/PandaTv": {
+    "positioning": "开源跨平台影视播放器，支持多彩弹幕与TVBox自定义线路",
+    "summary": "Panda 是一款覆盖 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad 的开源影视播放客户端，各端共享 React 界面与 Canvas 2D 弹幕引擎，自动适配桌面、平板与手机三种交互形态。支持 TVBox 单仓/多仓自定义线路、多线路探测自动换线、HLS 广告切片过滤、DLNA/AirPlay 投屏与局域网扫码推送，收藏与观看进度全部保存在本地设备，无云端账号绑定。",
+    "scenarios": [
+      "手机平板追剧看多彩实时弹幕",
+      "电视端观看自定义 TVBox 线路",
+      "桌面端多线路观影与弹幕互动",
+      "局域网扫码推送管理电视线路",
+      "DLNA、AirPlay 投屏大屏播放"
+    ],
+    "quickStart": "npm ci\nnpm run dev",
+    "categories": [
+      "游戏娱乐",
+      "移动开发"
+    ],
+    "tags": [
+      "影视播放",
+      "弹幕",
+      "跨平台",
+      "TVBox",
+      "Android TV",
+      "投屏"
+    ],
+    "translatedAt": "2026-12-17T01:00:18.650Z"
+  },
+  "lollipopkit/ServerBox": {
+    "positioning": "跨平台服务器监控管理应用，覆盖SSH到Docker运维",
+    "summary": "ServerBox 是一款基于 Flutter 与 Rust 的跨平台服务器监控管理应用，覆盖 iOS、Android、macOS、Windows 和 Linux。它提供 SSH/Mosh 终端、SFTP 文件管理、Docker/Podman 容器、Proxmox VE 与 BMC 管理、实时状态图表与告警推送，并内置 AI Agent 和自托管 Monitor 网页面板。支持生物识别锁、加密备份同步与 17 种语言界面。",
+    "scenarios": [
+      "VPS 与云服务器日常巡检",
+      "Homelab 服务器集中管理",
+      "手机上远程 SSH 运维",
+      "容器与虚拟机统一管理",
+      "不暴露 SSH 端口的监控"
+    ],
+    "quickStart": "brew install --cask server-box\nwinget install lollipopkit.serverbox\nscoop bucket add extras && scoop install extras/serverbox\nnpx skills add lollipopkit/ServerBox",
+    "categories": [
+      "DevOps运维",
+      "自托管服务"
+    ],
+    "tags": [
+      "服务器监控",
+      "SSH客户端",
+      "SFTP",
+      "Docker",
+      "跨平台",
+      "自托管"
+    ],
+    "translatedAt": "2026-12-17T01:00:28.456Z"
   }
 }
