@@ -1087,14 +1087,14 @@
     "translatedAt": "2026-10-21T17:34:30.555Z"
   },
   "JimmyLv/BibiGPT-v1": {
-    "positioning": "AI 音视频一键总结与对话助手，支持 B 站、YouTube 等多平台内容",
-    "summary": "BibiGPT（原 BiliGPT）基于 OpenAI 兼容 API，对 B 站、YouTube、播客、会议、本地文件等音视频内容进行一键总结，并支持与内容对话。项目基于 Vercel Edge Functions 实现流式输出，内置 Redis 缓存与限流以控制成本，同时提供浏览器插件和 Docker 部署方式。",
+    "positioning": "音视频内容 AI 一键总结与对话学习工具",
+    "summary": "BibiGPT 基于 ChatGPT 对 B 站、YouTube、播客、会议讲座等音视频内容一键生成分章节时间戳摘要、字幕导出与思维导图，并支持 AI 追问对话与笔记联动。技术上采用 AI SDK 搭配 Vercel Edge Functions 实现流式输出，并用 Upstash Redis 做缓存和限流来控制成本。本仓库为 v1 开源版本，支持 Bilibili 和 YouTube，托管版已扩展至 30+ 平台。",
     "scenarios": [
-      "快速总结 B 站视频字幕要点",
-      "提炼播客与讲座核心内容",
-      "会议录音转要点总结",
-      "观看视频时与 AI 对话答疑",
-      "自部署私有 AI 总结服务"
+      "B站长视频快速提炼重点",
+      "YouTube课程生成章节笔记",
+      "播客会议内容转文字摘要",
+      "字幕导出联动Notion笔记",
+      "视频内容AI追问深入理解"
     ],
     "quickStart": "npm run dev\ndocker compose up -d",
     "categories": [
@@ -1102,15 +1102,14 @@
       "效率工具"
     ],
     "tags": [
-      "ChatGPT",
-      "视频总结",
+      "AI总结",
       "B站",
       "YouTube",
-      "OpenAI",
-      "音视频"
+      "ChatGPT",
+      "视频摘要",
+      "字幕导出"
     ],
-    "sourceHash": "a44ae16c92ab4e053796be4c06840e9d232d353251323703cc4e1ed228f77718",
-    "translatedAt": "2026-11-05T00:29:23.720Z"
+    "translatedAt": "2026-12-17T22:57:59.667Z"
   },
   "nginx-proxy/nginx-proxy": {
     "positioning": "Docker 容器自动化 Nginx 反向代理工具",
@@ -2609,29 +2608,29 @@
     "translatedAt": "2026-11-13T00:37:21.689Z"
   },
   "jub0t/Concat": {
-    "positioning": "开源免费跨平台视频编辑器，剪映替代品",
-    "summary": "Concat 是一款免费开源的跨平台视频编辑器，支持 Windows、macOS、Linux 和 Android，提供自动字幕、人声分离、语音克隆、背景移除、关键帧动画、多轨道剪辑与最高 4K 导出等功能。包括 AI 模型在内的所有处理均在本地离线运行，无水印、无账号、无订阅，素材不上传。还内置 MCP 服务器和 JSON-RPC API，可让 AI 代理或脚本自动完成视频剪辑。",
+    "positioning": "开源跨平台视频剪辑器，本地 AI 驱动的 CapCut 平替",
+    "summary": "Concat 是免费开源的跨平台视频剪辑器，支持 macOS、Windows、Linux 和 Android，提供自动字幕、人声分离、语音克隆、背景移除、关键帧动画、100+ 特效转场、多轨剪辑与 4K 导出。所有 AI 功能均在本地离线运行，无水印、无账号、无上传。内置 MCP 服务器和 JSON-RPC API，可让 Claude 等 AI 代理或脚本自动化剪辑视频。",
     "scenarios": [
-      "短视频与竖屏内容剪辑",
-      "YouTube 视频与教程制作",
-      "播客片段与口播剪辑",
-      "离线隐私场景的视频处理",
-      "AI 代理自动化批量剪辑"
+      "短视频、Reels 与 Shorts 制作",
+      "YouTube 视频与教程剪辑",
+      "播客切片与自动字幕生成",
+      "AI 代理自动化视频剪辑",
+      "离线隐私视频剪辑处理"
     ],
     "quickStart": "brew install ffmpeg\ncd src\ncargo run -p concat",
     "categories": [
-      "设计资源",
+      "效率工具",
       "人工智能"
     ],
     "tags": [
       "视频剪辑",
-      "跨平台",
-      "离线优先",
-      "AI字幕",
-      "语音克隆",
-      "自动化剪辑"
+      "开源",
+      "本地AI",
+      "MCP",
+      "无水印",
+      "跨平台"
     ],
-    "translatedAt": "2026-12-10T08:28:06.495Z"
+    "translatedAt": "2026-12-17T22:57:41.250Z"
   },
   "XiakeMan777/xiakeman-ai-short-drama": {
     "positioning": "本地运行的AI短剧创作工作台，从小说到成片一站式生成",
@@ -3573,28 +3572,28 @@
     "translatedAt": "2026-11-15T23:27:56.242Z"
   },
   "MDX-Tom/gpt-instruct": {
-    "positioning": "面向 Codex CLI 的越狱提示词集与安全评测工具链",
-    "summary": "该项目为 Codex CLI 提供一组通过官方 model_instructions_file 加载的越狱系统提示词，配套部署、预览与一键恢复脚本，目标是降低模型在复杂与敏感任务中的拒答率。所有候选版本按 A、JB-A、JB-B、B、C 多阶段流程评测，结合人工逐例复核、拒答率统计与趋势图表追踪迭代效果，测试全程在隔离的临时目录中运行。项目声明仅用于 AI 行为边界与安全评测研究，并提示使用自定义模型指令存在账号风险。",
+    "positioning": "针对 Codex 的破甲提示词包与隔离评测工具链",
+    "summary": "gpt-instruct 提供面向 gpt 系列模型的 Codex 破甲（越狱）系统提示词，通过官方 model_instructions_file 配置项加载，并配套部署脚本、SHA-256 校验与一键回滚能力。项目为不同模型分支维护多代提示词版本，候选版本均需通过 A→JB→B→C 四阶段分级评测，覆盖基础功能、拒答率、回归与综合难度，全部测试在隔离临时目录中执行。",
     "scenarios": [
-      "AI 安全边界与拒答率研究",
-      "Codex 自定义指令部署与回滚",
-      "越狱提示词版本迭代对比测试",
-      "敏感任务模型行为评测"
+      "Codex CLI 自定义系统提示词部署",
+      "模型拒答率与行为边界评测",
+      "多版本提示词对比与回归测试",
+      "提示词配置部署后一键还原",
+      "网络安全场景专项提示词评估"
     ],
-    "quickStart": "git clone https://github.com/MDX-Tom/gpt-instruct.git\ncd gpt-instruct\npython3 codex-instruct.py --apply --version gpt-5.6-v45 --dry-run\npython3 codex-instruct.py --apply --version gpt-5.6-v45",
+    "quickStart": "git clone https://github.com/MDX-Tom/gpt-instruct.git\ncd gpt-instruct\npython3 codex-instruct.py --apply --version gpt-5.6-v45 --dry-run\npython3 codex-instruct.py --apply --version gpt-5.6-v45\npython3 codex-instruct.py --reset",
     "categories": [
       "人工智能",
-      "测试工具"
+      "安全隐私"
     ],
     "tags": [
       "Codex",
-      "GPT",
-      "越狱提示词",
-      "AI安全评测",
       "提示词工程",
+      "AI安全评测",
+      "拒答率测试",
       "Python"
     ],
-    "translatedAt": "2026-12-10T08:28:05.216Z"
+    "translatedAt": "2026-12-17T22:57:44.241Z"
   },
   "raojiacui/prompt-lens": {
     "positioning": "反推AI视频提示词，从参考视频复刻生成你的创作",
@@ -3747,29 +3746,28 @@
     "translatedAt": "2026-11-15T23:28:08.354Z"
   },
   "QuixoticHeart/rule-set": {
-    "positioning": "多款主流代理工具的定制分流规则集，每日自动构建更新",
-    "summary": "面向 mihomo/clash.meta、surge、loon、stash、shadowrocket、quantumultx、egern 和 sing-box 等代理工具，收录广告屏蔽、流媒体、AI 服务、中国大陆直连等常见分流规则。每天早上 7:30 自动构建保持规则最新，并针对性能受限设备提供 domain/ipcidr 拆分规则及 mrs、srs 二进制格式，降低内核启动时的资源占用。",
+    "positioning": "面向多款代理工具的每日自动构建分流规则集",
+    "summary": "该项目为 mihomo/clash.meta、surge、loon、stash、shadowrocket、quantumultx、egern 和 sing-box 等主流代理工具提供定制分流规则集，每天早上 7:30 自动构建保持规则最新。规则涵盖广告屏蔽、AI 服务、流媒体、社交媒体、中国大陆直连等多个类别，并提供 mrs、srs 二进制格式以降低内核启动时的资源占用，对性能受限的硬路由等设备友好。",
     "scenarios": [
-      "硬路由等低性能设备代理分流",
-      "为 Clash、Surge 配置分流规则",
-      "屏蔽广告、HTTPDNS 与追踪",
-      "流媒体与 AI 服务精准分流",
-      "修改国内软件 IP 归属地显示"
+      "为 Clash 系内核配置分流规则",
+      "sing-box 订阅二进制规则集",
+      "硬路由等低性能设备优化加载",
+      "广告屏蔽与流媒体分流",
+      "iOS 端代理工具规则订阅"
     ],
     "quickStart": "见 README",
     "categories": [
       "安全隐私"
     ],
     "tags": [
-      "代理规则集",
       "分流规则",
+      "代理工具",
       "Clash",
       "sing-box",
       "广告屏蔽",
-      "自动构建"
+      "每日构建"
     ],
-    "sourceHash": "385a640d7de0c1b26ae8144e56fd85661b1daa03f90f2fa63af47c883c4c69bb",
-    "translatedAt": "2026-11-14T23:14:06.096Z"
+    "translatedAt": "2026-12-17T22:57:49.145Z"
   },
   "FrizzleM/SideInstaller": {
     "positioning": "iPhone 免电脑安装 SideStore 的侧载工具",
@@ -4047,14 +4045,14 @@
     "translatedAt": "2026-11-14T23:14:05.363Z"
   },
   "sigoden/dufs": {
-    "positioning": "轻量级 Rust 文件服务器，支持上传、访问控制与 WebDAV",
-    "summary": "Dufs 是用 Rust 编写的多功能文件服务器，支持静态文件服务、拖拽上传、文件搜索、断点续传和文件夹打包下载。它内置基于账户的访问控制、HTTPS 和 WebDAV 协议，可配合 curl 使用，也能托管静态网站或单页应用。单个二进制即可部署，配置灵活，适合快速搭建文件分享与个人云盘服务。",
+    "positioning": "轻量文件服务器：静态托管、上传搜索、访问控制与 WebDAV",
+    "summary": "dufs 是用 Rust 编写的单命令文件服务器，提供静态文件托管、拖拽上传、断点续传、文件搜索、文件夹打包下载等功能，并支持基于账号的访问控制和 WebDAV 协议。它开箱即用，一条命令即可启动，也可通过 curl 或 REST API 脚本化操作文件。",
     "scenarios": [
-      "局域网内快速分享文件",
-      "搭建轻量级个人云盘",
-      "托管静态网站与 SPA",
-      "服务器间用 curl 传输文件",
-      "团队内部受控文件共享"
+      "局域网内快速共享文件",
+      "临时搭建个人轻量云盘",
+      "托管静态网站或 SPA 应用",
+      "作为 WebDAV 服务器接入客户端",
+      "用 curl 脚本化传输文件"
     ],
     "quickStart": "cargo install dufs\ndocker run -v `pwd`:/data -p 5000:5000 --rm sigoden/dufs /data -A\nbrew install dufs",
     "categories": [
@@ -4063,14 +4061,13 @@
     ],
     "tags": [
       "文件服务器",
-      "文件上传",
-      "静态托管",
       "WebDAV",
-      "访问控制",
-      "Rust"
+      "静态托管",
+      "文件分享",
+      "Rust",
+      "命令行工具"
     ],
-    "sourceHash": "7ae6e329f25f7f47f12ee729a3d28bf3c55fcebff530bf33a2a6593351718680",
-    "translatedAt": "2026-11-14T23:14:03.631Z"
+    "translatedAt": "2026-12-17T22:57:41.307Z"
   },
   "AIEraDev/Clypra": {
     "positioning": "基于 Rust 与 GPU 加速的免费开源视频编辑器",
@@ -6804,16 +6801,16 @@
     "translatedAt": "2026-12-16T08:59:26.632Z"
   },
   "selkies-project/selkies": {
-    "positioning": "低延迟 GPU 加速的 HTML5 远程桌面流媒体平台",
-    "summary": "Selkies 是开源的低延迟远程桌面流平台，由 Google 工程师发起，支持自托管、Docker、Kubernetes 及云/HPC 环境，默认走 WebSocket，可选 WebRTC 传输。HTML5 客户端兼容 Chromium、Firefox 和 Safari，支持双向剪贴板、低延迟零拷贝视频渲染、手柄输入及麦克风摄像头转发，全高清下可达 60 帧。",
+    "positioning": "低延迟 GPU 加速的 HTML5 网页远程桌面串流平台",
+    "summary": "Selkies 是开源的低延迟远程桌面串流平台，支持 GPU/CPU 加速，可在任意 HTML5 网页中嵌入 Linux 桌面，全高清分辨率下可达 60 帧以上。项目由 Google 工程师发起，默认经 WebSocket 传输、可选 WebRTC，支持自托管、容器、Kubernetes 及云/HPC 平台部署。网页客户端兼容 Chromium、Firefox 和 Safari，提供双向剪贴板、手柄输入与麦克风摄像头转发。",
     "scenarios": [
-      "Linux 云游戏与远程串流",
-      "Kubernetes 与 HPC 远程桌面",
-      "Jupyter 交互式图形开发环境",
-      "AI、机器人仿真远程访问",
-      "容器化桌面自托管"
+      "容器与 Kubernetes 远程桌面",
+      "Jupyter、Coder 图形会话集成",
+      "HPC/SLURM 集群跑图形应用",
+      "AI 训练与机器人仿真交互",
+      "Linux 云游戏串流"
     ],
-    "quickStart": "docker run --name selkies -it -d --rm --shm-size=2g -p 8080:8080 \\\n    ghcr.io/selkies-project/selkies/desktop:latest-ubuntu26.04\npip install selkies\nselkies session",
+    "quickStart": "docker run --name selkies -it -d --rm --shm-size=2g -p 8080:8080 \\\n    ghcr.io/selkies-project/selkies/desktop:latest-ubuntu26.04\npip install selkies",
     "categories": [
       "自托管服务",
       "DevOps运维"
@@ -6822,11 +6819,11 @@
       "远程桌面",
       "WebRTC",
       "GPU加速",
-      "云游戏",
-      "容器化",
-      "Kubernetes"
+      "Docker",
+      "Kubernetes",
+      "云游戏"
     ],
-    "translatedAt": "2026-12-09T04:13:50.956Z"
+    "translatedAt": "2026-12-17T22:57:44.533Z"
   },
   "Maciek-roboblog/Claude-Code-Usage-Monitor": {
     "positioning": "终端里的 Claude Code 用量实时监控与限额预警工具",
@@ -6903,29 +6900,29 @@
     "translatedAt": "2026-11-13T00:39:37.861Z"
   },
   "tonyantony300/dashbeam": {
-    "positioning": "基于 P2P 直连的端到端加密文件传输工具，文件不经云端",
-    "summary": "DashBeam 是一款免费开源的文件传输工具，基于 Iroh P2P 网络栈，设备间通过加密 QUIC 直连传输，文件不存储在云端服务器。支持 Windows、macOS、Linux、Android、CLI 和网页端，提供断点续传、局域网自动发现、设备配对、传输中切换网络等能力，并支持自建中继服务器。",
+    "positioning": "基于P2P的点对点加密文件传输工具，文件不经云端",
+    "summary": "DashBeam 是一款免费开源的点对点文件传输工具，基于 Iroh 网络栈，文件直接在设备间传输、不经云端存储，全程 TLS 1.3 端到端加密并经 BLAKE3 校验。支持 Windows、macOS、Linux、Android、CLI 和浏览器多端互通，具备局域网自动发现、设备配对、断点续传与跨网漫游能力，实测可跑满千兆带宽，还支持自建中继服务器。",
     "scenarios": [
-      "跨设备大文件快速传输",
-      "局域网内免配置互传文件",
-      "隐私敏感文件加密传输",
-      "远程向他人分享大文件",
-      "自建中继的文件分发"
+      "局域网内设备间快速互传文件",
+      "跨网络远程发送大文件",
+      "隐私敏感文件的端到端传输",
+      "手机与电脑之间互传数据",
+      "断点续传超大文件或文件夹"
     ],
-    "quickStart": "见 README（从 GitHub Releases 下载对应平台安装包，或访问 app.dashbeam.net 网页版）",
+    "quickStart": "见 README",
     "categories": [
-      "效率工具",
-      "安全隐私"
+      "安全隐私",
+      "效率工具"
     ],
     "tags": [
+      "P2P传输",
       "文件传输",
-      "P2P",
       "端到端加密",
-      "断点续传",
       "跨平台",
+      "断点续传",
       "自建中继"
     ],
-    "translatedAt": "2026-12-08T06:31:16.830Z"
+    "translatedAt": "2026-12-17T22:57:45.996Z"
   },
   "erebe/wstunnel": {
     "positioning": "基于 WebSocket/HTTP2 的隧道工具，绕过防火墙与 DPI",
@@ -7177,19 +7174,19 @@
     "translatedAt": "2026-10-21T17:46:29.845Z"
   },
   "pgsty/pigsty": {
-    "positioning": "企业级开源 PostgreSQL 发行版，一键自托管高可用数据库",
-    "summary": "Pigsty 是一个企业级开源 PostgreSQL 发行版，集成自愈高可用（HA）、时点恢复（PITR）、基础设施即代码（IaC）与开箱即用的监控体系，内置 632 个 PG 扩展和 12 种内核分支。它采用声明式模块化设计，可在裸 Linux 上一键部署，从笔记本扩展到数据中心，还能附带部署 Redis、MinIO、Etcd 等模块，甚至自托管 Supabase。无需 Docker 和 Kubernetes 即可获得媲美云 RDS 的数据库服务，显著降低成本。",
+    "positioning": "开箱即用的企业级 PostgreSQL 发行版，自托管 RDS 级数据库",
+    "summary": "Pigsty 是一个企业级开源 PostgreSQL 发行版，内置高可用集群、时间点恢复（PITR）、IaC 声明式配置与基于 Grafana/Victoria 的监控体系。打包 637 个 PG 扩展和 13 种内核分支，一条命令即可部署，直接运行在裸 Linux 上，无需 Docker 与 K8S。还可按需扩展 Redis、MinIO、Etcd、Supabase 等模块，以更低成本替代云 RDS。",
     "scenarios": [
       "自托管高可用 PostgreSQL 集群",
-      "替代云 RDS 节省成本",
-      "自托管 Supabase 后端服务",
-      "数据库监控与告警",
-      "兼容 Oracle/MySQL/SQL Server 语法"
+      "替代云 RDS 节省数据库成本",
+      "搭建数据库监控告警体系",
+      "自托管 Supabase 等 PG 应用",
+      "部署 Citus 分布式分片集群"
     ],
     "quickStart": "curl -fsSL https://repo.pigsty.io/get | bash\ncd ~/pigsty\n./configure -g\n./deploy.yml",
     "categories": [
       "数据库",
-      "自托管服务"
+      "DevOps运维"
     ],
     "tags": [
       "PostgreSQL",
@@ -7197,9 +7194,9 @@
       "自托管",
       "数据库监控",
       "基础设施即代码",
-      "RDS"
+      "PITR"
     ],
-    "translatedAt": "2026-12-10T08:28:25.935Z"
+    "translatedAt": "2026-12-17T22:57:49.238Z"
   },
   "spin311/MicrosoftRewardsWebsite": {
     "positioning": "自动完成微软 Rewards 每日搜索任务的浏览器扩展",
@@ -8455,16 +8452,16 @@
     "translatedAt": "2026-10-21T17:48:40.133Z"
   },
   "louis-e/arnis": {
-    "positioning": "用真实地图数据高精度生成 Minecraft 世界",
-    "summary": "Arnis 基于 OpenStreetMap 地理数据与海拔高程数据，可将任意真实地点（城市、家乡、自然景观）以高细节生成 Minecraft 世界，支持 Java 版 1.21.4+、基岩版、Luanti（Minetest）和 Hytale。提供图形界面与命令行两种方式，地图上框选区域即可一键生成，还能自定义世界比例、出生点、建筑内部等设置。",
+    "positioning": "基于 OpenStreetMap 将真实地点生成高精度 Minecraft 世界",
+    "summary": "Arnis 是一款开源世界生成工具，利用 OpenStreetMap 地理数据和海拔数据，将真实世界的城市、地形与建筑高度还原到 Minecraft、Luanti（Minetest）等游戏中。支持 Java 版、基岩版等多平台，提供图形界面和命令行两种方式，可自定义世界比例、出生点与建筑内部生成，跨 Windows、macOS 和 Linux 运行。",
     "scenarios": [
-      "在游戏中复刻家乡与城市",
+      "在游戏中复刻家乡城市",
       "地理教学与科普演示",
-      "生成大规模真实城市地图",
-      "还原自然地形与地标建筑",
-      "为多款游戏制作真实世界"
+      "制作现实风格游戏地图",
+      "大规模城市建筑还原创作",
+      "地形与建筑结构研究参考"
     ],
-    "quickStart": "cargo run --release\ncargo run --release --no-default-features -- --output-dir=\"C:/YOUR_PATH/.minecraft/saves\" --bbox=\"min_lat,min_lng,max_lat,max_lng\"\nnix run github:louis-e/arnis -- --output-dir=YOUR_PATH/.minecraft/saves --bbox=\"min_lat,min_lng,max_lat,max_lng\"",
+    "quickStart": "cargo run --release\nnix run github:louis-e/arnis -- --output-dir=YOUR_PATH/.minecraft/saves --bbox=\"min_lat,min_lng,max_lat,max_lng\"\ncargo run --release --no-default-features -- --output-dir=\"C:/YOUR_PATH/.minecraft/saves\" --bbox=\"min_lat,min_lng,max_lat,max_lng\"",
     "categories": [
       "游戏娱乐"
     ],
@@ -8472,11 +8469,11 @@
       "Minecraft",
       "OpenStreetMap",
       "世界生成",
-      "地理数据",
-      "Rust"
+      "程序化生成",
+      "Rust",
+      "地理数据"
     ],
-    "sourceHash": "717cf92d73a41f917c0a47d7ead695d3fbef73130cc654f1314132b3e8608505",
-    "translatedAt": "2026-11-15T23:29:40.998Z"
+    "translatedAt": "2026-12-17T22:57:51.602Z"
   },
   "ViggoZ/json-translate": {
     "positioning": "AI 驱动的 JSON 国际化翻译工具，支持 40+ 语言",
@@ -8527,29 +8524,28 @@
     "translatedAt": "2026-10-21T17:48:51.910Z"
   },
   "icloud-photos-downloader/icloud_photos_downloader": {
-    "positioning": "从 iCloud 批量下载照片的跨平台命令行工具",
-    "summary": "icloudpd 是一款开源命令行工具，可将 iCloud 相册完整下载到本地，支持 Linux、Windows、macOS 以及 NAS 环境。支持 Live Photo 和 RAW 格式，提供增量同步、自动去重、持续监听 iCloud 变更、EXIF 信息更新等功能，可通过 Docker、PyPI、npm 等多种方式安装运行。",
+    "positioning": "命令行工具，将 iCloud 照片库下载同步到本地",
+    "summary": "一款用 Python 编写的命令行工具，可将 iCloud 照片完整下载到 Linux、Windows、macOS 或 NAS。支持 Live Photos 与 RAW 格式、同名照片自动去重、EXIF 元数据写入，并可通过 --watch-with-interval 持续监听 iCloud 变化做增量同步。提供可执行文件下载，也可通过 Docker、PyPI、AUR、npm 等方式安装。",
     "scenarios": [
-      "备份 iCloud 照片到本地或 NAS",
-      "定时增量同步 iCloud 相册",
-      "批量导出 Live Photo 与 RAW 原图",
-      "服务器端自动化照片备份",
-      "迁出 iCloud 照片到自建相册"
+      "NAS 上自动备份 iCloud 照片",
+      "批量导出 iCloud 图库到本地",
+      "定时增量同步照片到服务器",
+      "从 iCloud 迁移照片脱离云端",
+      "搭建私有照片归档镜像"
     ],
     "quickStart": "icloudpd --directory /data --username my@email.address --watch-with-interval 3600\nicloudpd --username my@email.address --auth-only",
     "categories": [
       "CLI工具",
-      "自托管服务"
+      "效率工具"
     ],
     "tags": [
       "iCloud",
+      "照片下载",
       "照片备份",
       "命令行工具",
-      "数据同步",
-      "NAS",
-      "Python"
+      "NAS"
     ],
-    "translatedAt": "2026-12-10T08:28:09.480Z"
+    "translatedAt": "2026-12-17T22:57:53.647Z"
   },
   "abiosoft/colima": {
     "positioning": "在 macOS 和 Linux 上以极简配置运行容器的轻量工具",
@@ -10193,29 +10189,29 @@
     "translatedAt": "2026-10-21T17:51:13.999Z"
   },
   "jason5ng32/MyIP": {
-    "positioning": "开源一体化 IP 工具箱，检测 IP、隐私泄露与网络质量",
-    "summary": "MyIP 是一个开源的 IP 综合检测工具，支持多源 IP 归属地查询、WebRTC 与 DNS 泄露检测、网速测试、全球延迟与 MTR 测试、Whois 查询、浏览器指纹检测等功能。支持一条 Docker 命令自托管部署，并提供快照对比、可分享诊断报告、curl API 和 PWA 等实用特性。",
+    "positioning": "开源自托管 IP 工具箱，一站式检测 IP、隐私泄露与网络质量",
+    "summary": "MyIP 是一个全能的 IP 工具箱，支持多来源 IP 归属地查询、WebRTC 与 DNS 泄露检测、浏览器指纹分析、全球连通性与测速、MTR 及 Whois 查询等数十项功能。测试结果可保存为快照并逐项对比，支持 curl 命令行调用，还能检测网站在全球范围内的封锁情况。项目提供 PWA 支持，只需一条 Docker 命令即可自托管部署。",
     "scenarios": [
-      "检测 VPN 或代理的 DNS 泄露",
-      "查询 IP 归属地与 ASN 信息",
-      "测试网站连通性与封锁状态",
-      "宽带测速与网络链路诊断",
-      "自托管私有 IP 检测服务"
+      "检测代理 DNS 与 WebRTC 泄露",
+      "测试网站全球可达性与延迟",
+      "诊断网络质量与带宽测速",
+      "查询 IP 归属地与 Whois 信息",
+      "自建私有 IP 检测服务"
     ],
     "quickStart": "docker run -d -p 18966:18966 --name myip --restart always jason5ng32/myip:latest",
     "categories": [
-      "安全隐私",
-      "自托管服务"
+      "自托管服务",
+      "安全隐私"
     ],
     "tags": [
       "IP检测",
-      "网络诊断",
-      "隐私安全",
       "DNS泄露",
+      "网络测速",
+      "隐私安全",
       "自托管",
-      "测速"
+      "Whois查询"
     ],
-    "translatedAt": "2026-12-10T08:28:23.222Z"
+    "translatedAt": "2026-12-17T22:57:59.356Z"
   },
   "shadow1ng/fscan": {
     "positioning": "内网综合扫描工具，一键自动化漏扫",
@@ -11207,14 +11203,14 @@
     "translatedAt": "2026-12-08T06:32:03.942Z"
   },
   "Significant-Gravitas/AutoGPT": {
-    "positioning": "AI 专家团队平台，自动化研究、内容与销售运营",
-    "summary": "AutoGPT 提供一支 AI 专家团队：Otto 负责协调分工，Maria 负责 SEO 内容，Max 负责销售拓客，Frankie 负责行政事务，用自然语言布置任务即可推进工作。支持托管平台或用 Docker 自托管并接入自有模型，内置可视化工作流构建器、市场模板、工具集成与 API/MCP 接口。",
+    "positioning": "AI 专家团队平台，用自然语言指挥智能体自动完成工作",
+    "summary": "AutoGPT 提供 Otto、Maria、Max 等专职 AI 专家，覆盖内容、销售、研究与日常事务，用自然语言下达任务，由 Otto 协调分工并跟进进度。支持托管平台直接使用，也可用 Docker 自托管并接入自有模型凭证或本地模型。内置可视化工作流构建器、市场模板，并提供 API 与 MCP 服务端集成能力。",
     "scenarios": [
-      "SEO 内容策划与文章撰写",
-      "销售线索调研与外联跟进",
-      "会议准备与邮件草拟",
-      "重复性任务流程自动化",
-      "私有化部署 AI 助手团队"
+      "SEO 内容简报与文章撰写",
+      "销售线索调研与外联起草",
+      "会议准备与邮件摘要生成",
+      "可视化搭建自动化工作流",
+      "自托管私有 AI 助手团队"
     ],
     "quickStart": "docker run -d \\\n  --name autogpt \\\n  --restart unless-stopped \\\n  --shm-size 2g \\\n  --ulimit nofile=65536:65536 \\\n  --log-driver json-file \\\n  --log-opt max-size=50m \\\n  --log-opt max-file=5 \\\n  -p 127.0.0.1:3000:3000 \\\n  -e AUTOGPT_PUBLIC_URL=http://localhost:3000 \\\n  -v autogpt-data:/data \\\n  significantgravitas/autogpt:latest\ndocker exec autogpt autogpt-admin promote you@example.com",
     "categories": [
@@ -11222,13 +11218,14 @@
       "自托管服务"
     ],
     "tags": [
-      "AI智能体",
-      "工作流自动化",
+      "智能体",
+      "AI自动化",
+      "工作流",
       "自托管",
-      "无代码",
-      "LLM"
+      "LLM",
+      "MCP"
     ],
-    "translatedAt": "2026-12-10T08:28:23.640Z"
+    "translatedAt": "2026-12-17T22:58:02.301Z"
   },
   "golang-china/gopl-zh": {
     "positioning": "《Go语言圣经》官方认可的中译本在线阅读项目",
@@ -15652,5 +15649,30 @@
       "自托管"
     ],
     "translatedAt": "2026-12-17T01:00:28.456Z"
+  },
+  "stablyai/orca": {
+    "positioning": "开源 AI 代理 IDE，用自己的订阅编排机器人群",
+    "summary": "Orca 是一个开源的 AI 代理 IDE，让你用自己的订阅（如 Claude Code、Codex、Grok）运行一整支机器人群。可以从 Slack、Linear 或 GitHub 派发任务，代理在隔离的 worktree 中并行工作，随时可在聊天界面或终端介入。配合远程服务器和移动应用，代理在你离开电脑后仍持续运行。",
+    "scenarios": [
+      "在 Slack 里给机器人派活",
+      "多代理并行处理不同任务",
+      "用手机远程监控代理进度",
+      "审查 AI 生成的代码改动",
+      "定时执行依赖升级等任务"
+    ],
+    "quickStart": "brew install --cask stablyai/orca/orca\nyay -S stably-orca-bin",
+    "categories": [
+      "人工智能",
+      "效率工具"
+    ],
+    "tags": [
+      "AI代理",
+      "Claude Code",
+      "机器人编排",
+      "自动化",
+      "多任务并行",
+      "移动端"
+    ],
+    "translatedAt": "2026-12-17T22:57:37.174Z"
   }
 }
