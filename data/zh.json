@@ -1582,14 +1582,14 @@
     "translatedAt": "2026-10-21T17:36:02.704Z"
   },
   "rockbenben/ChatGPT-Shortcut": {
-    "positioning": "5000+ 现成 AI 提示词库，搜索复制即用",
-    "summary": "AiShort 收录 5000+ 条精选与社区贡献的提示词，覆盖写作、编程、办公、学习、设计等场景，支持标签筛选、快捷键搜索和占位符填充，一键复制到 ChatGPT、Claude、Gemini、Cursor 等任意 AI 工具。提供 Chrome/Edge/Firefox 浏览器扩展和 18 种语言界面，登录后可收藏、自定义、导入导出个人提示词库，并支持 Vercel、Docker 等方式自部署，还有面向离线内网的离线版。",
+    "positioning": "多模型通用 AI 提示词库，搜索即用、一键复制",
+    "summary": "AiShort 收录 5000 余条精选与社区提示词，覆盖 ChatGPT、Claude、Gemini、Cursor 等主流 AI，支持标签筛选、快捷键搜索和一键复制，带占位符的提示词可填空后直接使用。提供 Chrome/Edge/Firefox 浏览器扩展，以侧边栏随时调用；登录后可自建提示词库、自定义标签排序并导入导出备份。支持 Vercel、Cloudflare Pages、Docker 自部署，另有免后端的离线版适配内网环境，界面支持 18 种语言。",
     "scenarios": [
-      "快速查找写作办公提示词",
-      "为 Cursor 等编程工具配提示词",
+      "写作、编程等场景找现成提示词",
+      "浏览器侧边栏随时调用提示词",
       "收藏整理个人常用提示词库",
-      "离线内网环境自部署使用",
-      "社区分享投票优质提示词"
+      "团队或企业内网自托管提示词库",
+      "浏览社区分享并参与投票讨论"
     ],
     "quickStart": "见 README",
     "categories": [
@@ -1598,13 +1598,12 @@
     ],
     "tags": [
       "提示词库",
-      "ChatGPT",
-      "AI工具",
+      "提示词管理",
       "浏览器扩展",
-      "提示词工程",
+      "AI工具",
       "自部署"
     ],
-    "translatedAt": "2026-12-10T08:28:36.636Z"
+    "translatedAt": "2026-12-18T22:58:38.812Z"
   },
   "webtorrent/wormhole-crypto": {
     "positioning": "基于RFC 8188的JavaScript流式加密库",
@@ -2963,14 +2962,14 @@
     "translatedAt": "2026-12-15T14:46:03.006Z"
   },
   "DietrichGebert/ponytail": {
-    "positioning": "让 AI 编码智能体像最懒的资深工程师，只写必要代码",
-    "summary": "Ponytail 是一套可直接装入 Claude Code、Codex、Cursor 等 20 多种 AI 编码智能体的提示词技能，通过“复用现有代码→标准库→平台能力→最小实现”的阶梯原则抑制过度设计。基准测试显示代码量减少 53%、成本和耗时显著下降，同时 98% 的高风险逻辑仍附带测试。附带 /ponytail-review 代码审查、/ponytail-audit 全仓审计和成本统计面板。",
+    "positioning": "让 AI 编程代理像最'懒'的资深工程师，只写必要代码",
+    "summary": "Ponytail 是一个面向 Claude Code、Codex、Cursor 等约 20 种 AI 编程代理的提示词插件，通过阶梯式决策让代理优先复用现有代码、标准库和平台能力，只实现任务真正需要的最少代码。基准测试显示代码量减少 53%、成本降低 26%，同时高风险逻辑的测试覆盖率反而升至 98%。还提供 /ponytail-review 代码评审、/ponytail-audit 全仓库审计、任务自动转 PR 等命令。",
     "scenarios": [
-      "给 Claude Code 安装精简编码规则",
-      "抑制 AI 过度设计与冗余实现",
-      "审查 diff 中的缺陷与安全风险",
-      "全仓库代码审计并排序修复项",
-      "统计 AI 编码成本与 token 消耗"
+      "精简 AI 生成的冗余代码",
+      "评审当前分支代码变更",
+      "全仓库代码质量审计排序",
+      "任务工单自动转 GitHub PR",
+      "降低 AI 编程 token 成本"
     ],
     "quickStart": "/plugin marketplace add DietrichGebert/ponytail\n/plugin install ponytail@ponytail\ncodex plugin marketplace add DietrichGebert/ponytail\ncodex plugin add ponytail@ponytail",
     "categories": [
@@ -2978,14 +2977,14 @@
       "效率工具"
     ],
     "tags": [
-      "AI智能体",
+      "AI代理",
+      "ClaudeCode",
       "提示词工程",
-      "代码精简",
-      "代码审查",
       "YAGNI",
-      "ClaudeCode"
+      "代码精简",
+      "开发者工具"
     ],
-    "translatedAt": "2026-12-11T09:49:45.061Z"
+    "translatedAt": "2026-12-18T22:58:13.801Z"
   },
   "Blue-B/WhisperSubTranslate": {
     "positioning": "本地离线的视频字幕生成与翻译桌面应用",
@@ -3844,29 +3843,28 @@
     "translatedAt": "2026-11-15T23:28:17.231Z"
   },
   "shanraisshan/claude-code-best-practice": {
-    "positioning": "Claude Code 最佳实践库，从氛围编程到智能体工程",
-    "summary": "系统梳理 Claude Code 的核心概念（Subagents、Commands、Skills、Hooks、MCP、记忆与设置等），并收录官方团队与社区实战心得。仓库提供 Command → Agent → Skill 编排工作流、十余种主流开发工作流对比、跨模型协作方案，以及来自 Boris Cherny 等人的 84 条使用技巧，是 Claude Code 用户的进阶学习资料。",
+    "positioning": "Claude Code 最佳实践知识库，助你从氛围编程进阶到智能体工程",
+    "summary": "系统梳理 Claude Code 的核心概念与实践，覆盖 Agents、Commands、Skills、Hooks、MCP、内存与设置等模块，并汇总社区主流开发工作流方案与跨模型协作方法。收录来自 Claude Code 作者 Boris Cherny 及社区的 84 条使用技巧，配有可运行的命令到智能体到技能编排示例。",
     "scenarios": [
-      "系统学习 Claude Code 概念",
-      "优化 CLAUDE.md 项目记忆配置",
-      "搭建命令-智能体-技能工作流",
-      "提升提示词与上下文管理",
-      "配置 Claude 与其他模型协作"
+      "学习 Claude Code 核心概念配置",
+      "搭建团队 AI 编程工作流",
+      "优化 CLAUDE.md 与上下文管理",
+      "对比选型社区工作流方案",
+      "参考智能体编排模式实践"
     ],
     "quickStart": "claude\n/weather-orchestrator",
     "categories": [
-      "学习资源",
-      "人工智能"
+      "人工智能",
+      "学习资源"
     ],
     "tags": [
       "Claude Code",
-      "AI编程",
       "最佳实践",
-      "智能体工程",
-      "提示词",
-      "开发工作流"
+      "智能体工作流",
+      "AI 编程",
+      "提示工程"
     ],
-    "translatedAt": "2026-12-01T09:02:36.340Z"
+    "translatedAt": "2026-12-18T22:58:15.462Z"
   },
   "dominostars/playtranslate": {
     "positioning": "安卓屏幕实时翻译应用，玩游戏看漫画边玩边学外语",
@@ -5051,28 +5049,29 @@
     "translatedAt": "2026-11-14T00:26:22.130Z"
   },
   "VoltAgent/awesome-design-md": {
-    "positioning": "让 AI 编码代理生成品牌风格 UI 的设计规范文档合集",
-    "summary": "收录 134 份从知名网站提取的 DESIGN.md 设计系统文档，覆盖 AI 平台、开发者工具、金融科技、电商、汽车等领域。将文档复制到项目根目录，AI 编码代理即可依据其中的配色、字体、组件样式与布局规则生成风格一致的界面。每个文档遵循 Stitch DESIGN.md 规范，包含设计令牌、组件状态、响应式策略和现成提示词指南。",
+    "positioning": "知名品牌设计系统文档合集，让 AI 生成风格一致的 UI",
+    "summary": "收录 130 余份从真实网站提取的 DESIGN.md 设计系统文档，涵盖 Anthropic、Stripe、Notion、Airbnb 等品牌，内容包含配色、字体层级、组件样式、布局原则与响应式规则。将文件放入项目根目录后，AI 编程代理即可按该设计语言生成视觉一致的高质量界面。每个条目还附带明暗两版 preview.html 可视化预览。",
     "scenarios": [
-      "用 AI 生成品牌风格一致的页面",
-      "为 vibe coding 提供设计上下文",
-      "学习知名产品的设计系统细节",
-      "快速搭建视觉统一的原型",
-      "参照规则校验现有 UI 风格"
+      "AI 生成风格一致的前端界面",
+      "快速复刻知名网站视觉风格",
+      "Vibe coding 项目设计参考",
+      "设计系统与设计令牌学习",
+      "落地页营销页快速搭建"
     ],
     "quickStart": "见 README",
     "categories": [
       "设计资源",
-      "学习资源"
+      "人工智能"
     ],
     "tags": [
       "设计系统",
+      "AI编程",
+      "DESIGN.md",
       "设计令牌",
-      "AI 编程",
-      "UI 生成",
-      "awesome 合集"
+      "Vibe Coding",
+      "UI生成"
     ],
-    "translatedAt": "2026-12-11T09:49:53.296Z"
+    "translatedAt": "2026-12-18T22:58:15.415Z"
   },
   "OpenBMB/ChatDev": {
     "positioning": "零代码多智能体编排平台，配置即搭建 LLM 协作系统",
@@ -5224,14 +5223,14 @@
     "translatedAt": "2026-11-14T23:14:32.280Z"
   },
   "Wei-Shaw/sub2api": {
-    "positioning": "AI 订阅额度转 API 的自托管中转网关，支持拼车共享",
-    "summary": "Sub2API 是一个开源 AI API 网关平台，可将 Claude、OpenAI、Gemini、Grok 等订阅账号的额度统一转为 API Key 分发使用。平台提供多账号管理、智能调度、Token 级计费、并发与限流控制，并内置支付系统和管理后台。支持脚本或 Docker Compose 一键部署，兼容 Claude Code、Codex 等原生工具。",
+    "positioning": "开源AI订阅转API网关，统一接入并拼车分摊订阅成本",
+    "summary": "Sub2API 是基于 Go 与 Vue 3 构建的开源 AI API 网关平台，可将 Claude、OpenAI、Gemini、Grok 等 AI 订阅额度转换为统一的 API Key 分发给用户使用。平台负责鉴权、Token 级计费、负载均衡与请求转发，内置支付系统、并发限流、智能调度和管理后台，支持脚本或 Docker Compose 一键部署。",
     "scenarios": [
-      "团队拼车共享 AI 订阅额度",
-      "自建 API 中转站运营",
-      "统一管理多个上游账号",
-      "为 Claude Code 等工具供 Key",
-      "Token 级用量计费与统计"
+      "团队共享AI订阅额度",
+      "拼车分摊Claude与GPT订阅成本",
+      "多账号统一管理与智能调度",
+      "自建AI API中转服务",
+      "AI用量计费与额度监控"
     ],
     "quickStart": "curl -sSL https://raw.githubusercontent.com/Wei-Shaw/sub2api/main/deploy/install.sh | sudo bash\nmkdir -p sub2api-deploy && cd sub2api-deploy\ncurl -sSL https://raw.githubusercontent.com/Wei-Shaw/sub2api/main/deploy/docker-deploy.sh | bash\ndocker compose up -d",
     "categories": [
@@ -5242,11 +5241,11 @@
       "AI网关",
       "API中转",
       "订阅共享",
+      "拼车分摊",
       "Claude",
-      "Gemini",
-      "计费管理"
+      "Gemini"
     ],
-    "translatedAt": "2026-12-10T08:28:23.934Z"
+    "translatedAt": "2026-12-18T22:58:19.990Z"
   },
   "wechaty/wechaty": {
     "positioning": "对话式 RPA SDK，一套代码多平台运行聊天机器人",
@@ -5723,14 +5722,14 @@
     "translatedAt": "2026-10-21T17:44:18.514Z"
   },
   "github/gh-aw": {
-    "positioning": "用 Markdown 定义 AI 智能体工作流的 GitHub CLI 扩展",
-    "summary": "gh-aw 是 GitHub 官方的 CLI 扩展，开发者用 Markdown 加 YAML frontmatter 编写自动化流程，编译为标准 GitHub Actions 运行 AI 智能体。内置支持 Copilot、Claude Code、Codex、Gemini 等引擎，智能体任务默认只读且沙箱隔离，写入操作经 safe-outputs 校验后以最小权限执行，与现有 CI/CD 互补而非替代。",
+    "positioning": "在 GitHub Actions 中安全运行 Markdown 定义的 AI 代理工作流",
+    "summary": "gh-aw 是一个 GitHub CLI 扩展，让开发者用带 YAML frontmatter 的 Markdown 编写 AI 驱动的仓库自动化，并编译为标准 GitHub Actions 工作流执行。内置 Copilot、Claude Code、Codex、Gemini 等引擎，代理任务默认只读并在沙箱中运行，写操作通过受限权限的 safe-outputs 作业校验后应用。适合 issue 分诊、PR 评审、CI 故障排查等需要推理的任务，与现有 CI/CD 互补而非替代。",
     "scenarios": [
-      "Issue 自动分类分诊",
-      "Pull Request 代码审查",
-      "CI 失败原因调查分析",
-      "文档维护与依赖分析",
-      "仓库状态报告生成"
+      "Issue 自动分诊与分类",
+      "Pull Request 智能评审",
+      "CI 失败原因排查分析",
+      "文档自动维护与更新",
+      "依赖分析与仓库报告"
     ],
     "quickStart": "gh extension install github/gh-aw",
     "categories": [
@@ -5738,14 +5737,14 @@
       "DevOps运维"
     ],
     "tags": [
-      "GitHub",
-      "AI 智能体",
+      "GitHub Actions",
+      "AI代理",
       "CI/CD",
-      "CLI 扩展",
-      "仓库自动化",
-      "安全沙箱"
+      "自动化",
+      "CLI扩展",
+      "工作流"
     ],
-    "translatedAt": "2026-12-11T09:49:53.301Z"
+    "translatedAt": "2026-12-18T22:58:21.658Z"
   },
   "hzpt-inet-club/english-note": {
     "positioning": "面向程序员从零开始的英语语法开源学习笔记",
@@ -5972,13 +5971,14 @@
     "translatedAt": "2026-10-21T17:44:39.743Z"
   },
   "Lakr233/vphone-cli": {
-    "positioning": "在 Apple Silicon Mac 上运行虚拟 iPhone",
-    "summary": "vphone-cli 基于 Apple Virtualization.framework 与 PCC 研究虚拟机，在 Apple Silicon Mac 上启动 iOS 虚拟机。它面向安全研究、逆向工程和调试场景，提供多语言文档站，并支持让 Claude Code 等编码代理读取技能文件自动完成环境安装。",
+    "positioning": "在 Apple Silicon Mac 上运行虚拟 iPhone 的 CLI 工具",
+    "summary": "vphone-cli 基于 Hypervisor.framework 在 Apple Silicon Mac 上运行 iOS 和 cloudOS 虚拟机，面向安全研究、逆向工程与调试场景。它支持在完整系统完整性保护（Full SIP）下运行，无需修改 Recovery 或 AMFI，并提供中英日韩多语言文档。",
     "scenarios": [
-      "iOS 安全研究与漏洞分析",
-      "逆向工程与动态调试",
-      "在 Mac 上运行 iOS 环境",
-      "固件与启动链研究"
+      "iOS 应用安全研究与逆向分析",
+      "iOS 恶意软件行为分析",
+      "本地搭建 iOS 调试测试环境",
+      "cloudOS 系统本地运行验证",
+      "自动化 iOS 研究环境搭建"
     ],
     "quickStart": "见 README",
     "categories": [
@@ -5986,15 +5986,13 @@
       "CLI工具"
     ],
     "tags": [
-      "iOS 虚拟机",
-      "Apple Silicon",
+      "虚拟机",
+      "iOS 模拟",
       "逆向工程",
       "安全研究",
-      "虚拟化",
-      "调试"
+      "命令行工具"
     ],
-    "sourceHash": "e5653531b844a621c678d7e43061425034c03b270d14256c3672ff413f010ef2",
-    "translatedAt": "2026-11-15T23:28:44.573Z"
+    "translatedAt": "2026-12-18T22:58:17.801Z"
   },
   "rustfs/rustfs": {
     "positioning": "Rust 编写的高性能 S3 兼容分布式对象存储",
@@ -7126,28 +7124,29 @@
     "translatedAt": "2026-10-21T17:46:20.653Z"
   },
   "fishjar/kiss-translator": {
-    "positioning": "简约开源的网页双语对照翻译扩展与油猴脚本",
-    "summary": "KISS Translator 是一款开源的双语对照翻译工具，同时提供浏览器扩展和油猴脚本两种形态。支持网页对照翻译、划词查词、输入框翻译、YouTube 双语字幕，以及 PDF、EPUB、图片等多格式文件翻译。内置 Google、DeepL、OpenAI、Gemini、Ollama 等主流翻译与 AI 服务，并支持本地 AI 离线推理、自定义规则和跨设备配置同步。",
+    "positioning": "简约开源的双语对照网页翻译扩展与油猴脚本",
+    "summary": "KISS Translator 是一款开源双语翻译工具，支持网页对照翻译、划词查词、输入框即时翻译、YouTube 双语字幕，以及 PDF、EPUB、Markdown 和图片等多格式文件翻译。它内置 Google、DeepL、OpenAI、Gemini 等海量翻译与 AI 服务，支持本地 AI 离线推理、自定义接口插件和跨设备配置同步。",
     "scenarios": [
-      "外文网页双语对照阅读",
-      "YouTube 视频双语字幕",
-      "PDF、EPUB 电子书翻译",
-      "划词查词与生词收藏",
-      "本地离线 AI 保护隐私翻译"
+      "网页双语对照阅读外文内容",
+      "翻译 PDF、EPUB 电子书与文档",
+      "YouTube 双语字幕辅助学外语",
+      "划词查词与输入框即时翻译",
+      "隐私敏感内容的本地离线翻译"
     ],
-    "quickStart": "git clone https://github.com/fishjar/kiss-translator.git\ncd kiss-translator\ngit checkout dev\npnpm install\npnpm build:chrome",
+    "quickStart": "见 README",
     "categories": [
       "效率工具",
       "人工智能"
     ],
     "tags": [
-      "翻译",
       "浏览器扩展",
       "油猴脚本",
+      "翻译",
       "双语对照",
-      "开源"
+      "AI翻译",
+      "本地AI"
     ],
-    "translatedAt": "2026-12-11T09:50:17.717Z"
+    "translatedAt": "2026-12-18T22:58:29.331Z"
   },
   "9001/copyparty": {
     "positioning": "单文件便携文件服务器，支持断点续传与多协议共享",
@@ -7200,26 +7199,27 @@
   },
   "spin311/MicrosoftRewardsWebsite": {
     "positioning": "自动完成微软 Rewards 每日搜索任务的浏览器扩展",
-    "summary": "这是支持 Chrome 和 Firefox 的开源浏览器扩展，可在浏览器启动时自动完成 Microsoft Rewards 的每日 Bing 搜索、每日任务集和积分领取，也支持手动一键运行。搜索次数可按账户等级自动匹配，搜索间隔、标签页存活时间等均可配置，另有 Android 应用可在手机上运行并提供每日提醒。",
+    "summary": "开源浏览器扩展，在浏览器启动时自动运行每日 Bing 搜索，完成每日任务集并领取可领积分，可按账户等级自动设定搜索次数。基于 WXT 和 React 构建，一套代码同时产出 Chrome (MV3) 与 Firefox (MV2) 版本，另有 Android 应用。仅申请 storage 和 alarms 权限，无分析追踪代码，支持 8 种语言。",
     "scenarios": [
-      "每日自动完成 Bing 搜索积分",
-      "自动领取每日任务和积分",
-      "跨浏览器同步任务设置",
-      "手机端每日积分提醒",
-      "自定义搜索次数和间隔"
+      "自动完成每日必应搜索积分",
+      "自动领取每日任务集奖励",
+      "按账户等级自动设定搜索次数",
+      "多浏览器同步任务设置",
+      "开发者学习 WXT 扩展开发"
     ],
-    "quickStart": "cd wxt\nnpm install\nnpm run dev\nnpm run build\nnpm run build:firefox",
+    "quickStart": "cd wxt\nnpm install\nnpm run dev\nnpm run build",
     "categories": [
       "效率工具"
     ],
     "tags": [
       "浏览器扩展",
+      "微软Rewards",
+      "必应搜索",
       "自动化",
-      "微软奖励",
-      "Chrome",
-      "Firefox"
+      "开源",
+      "TypeScript"
     ],
-    "translatedAt": "2026-12-11T09:49:55.366Z"
+    "translatedAt": "2026-12-18T22:58:26.917Z"
   },
   "clemcer/LoggiFly": {
     "positioning": "监控 Docker 容器日志关键词并实时推送通知的轻量工具",
@@ -7373,28 +7373,27 @@
     "translatedAt": "2026-12-17T01:00:26.522Z"
   },
   "pipecat-ai/pipecat": {
-    "positioning": "开源 Python 框架，构建实时语音与多模态 AI 智能体",
-    "summary": "Pipecat 是由 Daily 维护的开源 Python 框架，用于构建实时语音和多模态对话智能体。它支持语音识别、文本转语音、LLM 等数十种 AI 服务的即插即用编排，通过 WebRTC/WebSocket 实现超低延迟交互。既可构建单一语音助手，也能搭建支持任务移交、并行分发和分布式部署的多智能体系统。",
+    "positioning": "开源实时语音与多模态 AI 智能体 Python 框架",
+    "summary": "Pipecat 是由 Daily 维护的开源 Python 框架，用于构建实时语音和多模态对话智能体。它将语音识别、大模型、语音合成等服务编排进可组合的流水线，支持单智能体或多智能体协作（交接、并行、分布式部署），并通过 WebRTC/WebSocket 实现低延迟交互。",
     "scenarios": [
       "构建语音助手与电话客服机器人",
-      "搭建多智能体协作系统",
-      "开发语音视频多模态交互应用",
-      "客户接待与业务引导流程",
-      "交互式故事与创意生成工具"
+      "开发多智能体协作对话系统",
+      "打造多模态音视频交互应用",
+      "搭建结构化业务对话流程",
+      "开发 AI 陪伴与互动故事应用"
     ],
-    "quickStart": "curl -LsSf https://astral.sh/uv/install.sh | sh\nuv tool install \"pipecat-ai[cli]\"\npipecat init\nuv add pipecat-ai\npip install pipecat-ai",
+    "quickStart": "curl -LsSf https://astral.sh/uv/install.sh | sh\nuv tool install \"pipecat-ai[cli]\"\npipecat init",
     "categories": [
       "人工智能"
     ],
     "tags": [
       "语音智能体",
-      "多模态AI",
+      "实时AI",
+      "多模态",
       "Python框架",
-      "实时交互",
-      "语音助手",
-      "多智能体"
+      "语音助手"
     ],
-    "translatedAt": "2026-12-03T20:16:37.287Z"
+    "translatedAt": "2026-12-18T22:58:25.678Z"
   },
   "murtaza-nasir/speakr": {
     "positioning": "自托管的 AI 音频转写与智能笔记平台",
@@ -8025,14 +8024,14 @@
     "translatedAt": "2026-10-21T17:48:08.601Z"
   },
   "lobehub/lobehub": {
-    "positioning": "接入团队聊天工具、自主承担工作的AI超级智能体平台",
-    "summary": "LobeHub 是一个开源 AI 智能体协作平台，可将超级智能体接入 Discord、Slack、Telegram、微信、飞书等团队已有的聊天工具。智能体能自主认领任务、并行处理多项工作，并通过记忆与反馈持续积累专业能力。平台还提供智能体、MCP 服务器和技能的应用市场，支持 Docker Compose 自托管。",
+    "positioning": "接入团队聊天的自主智能体平台，支持自托管",
+    "summary": "LobeHub 是一个开源智能体平台，可将\"超级智能体\"接入 Discord、Slack、Telegram、微信、飞书等团队聊天工具。智能体能主动认领任务、并行工作，并通过 GitHub PR 集成与记忆系统在纠错中持续积累经验。平台还提供智能体、MCP 服务器与技能市场，支持 Docker Compose 一键自托管。",
     "scenarios": [
-      "团队聊天中接入智能体协作",
-      "接入Discord、Slack等IM机器人",
-      "自动认领并处理团队任务",
-      "多智能体并行执行工作流",
-      "私有化部署AI助手平台"
+      "在团队 IM 中接入智能体协作",
+      "自动认领聊天中的功能请求",
+      "通过 PR 评审接收智能体成果",
+      "自托管私有 AI 助手平台",
+      "发布和发现 MCP 服务器与技能"
     ],
     "quickStart": "mkdir lobehub && cd lobehub\nbash <(curl -fsSL https://lobe.li/setup.sh) -l en\ndocker compose up -d",
     "categories": [
@@ -8040,14 +8039,14 @@
       "自托管服务"
     ],
     "tags": [
-      "AI智能体",
+      "智能体",
       "多智能体协作",
       "MCP",
+      "IM机器人",
       "自托管",
-      "即时通讯集成",
-      "任务自动化"
+      "团队协作"
     ],
-    "translatedAt": "2026-12-11T09:49:56.498Z"
+    "translatedAt": "2026-12-18T22:58:26.130Z"
   },
   "authelia/authelia": {
     "positioning": "开源认证授权服务器，为 Web 应用提供单点登录与多因素认证",
@@ -12716,29 +12715,28 @@
     "translatedAt": "2026-11-20T01:24:31.456Z"
   },
   "qier222/YesPlayMusic": {
-    "positioning": "开源跨平台桌面音乐播放器，插件聚合多音乐源，界面精致",
-    "summary": "基于 Flutter 从零重写的开源桌面音乐播放器，支持 macOS、Windows 和 Linux。开箱即用播放本地音乐，在线音源、歌词、评论等功能全部由沙箱插件提供，官方支持 Emby、Jellyfin、Plex、Subsonic、WebDAV 等服务。内置唱片架式曲库、3D Coverflow、歌词翻译、10 段均衡器与间隙播放，并提供 MCP 接口让 AI 助手搜歌和管理播放队列。",
+    "positioning": "跨平台开源桌面音乐播放器，插件扩展多音源",
+    "summary": "YesPlayMusic 是一款支持 macOS、Windows 和 Linux 的开源桌面音乐播放器，基于 Go 与 MyGo 重写。它不内置任何在线音乐服务，开箱即播本地音乐（支持 FLAC 等多种格式），在线曲库、歌词、评论等能力全部由沙箱插件提供，官方插件覆盖 Emby、Jellyfin、Plex、Subsonic、WebDAV 等自建音源。内置 3D Coverflow、封面取色、无缝播放、10 段均衡器、歌词翻译，并提供 MCP 服务让 Claude、Cursor 等 AI 助手替你搜歌和管理队列。",
     "scenarios": [
-      "播放本地 FLAC 无损音乐库",
-      "连接 Navidrome 等 NAS 音乐服务",
-      "Emby/Jellyfin 媒体库桌面听歌",
-      "通过插件接入 WebDAV 网盘音乐",
-      "让 AI 助手搜索并控制播放"
+      "管理和播放本地无损音乐库",
+      "连接 Emby/Jellyfin 家庭媒体服务器",
+      "通过 Navidrome 或 WebDAV 播 NAS 音乐",
+      "让 AI 助手帮忙搜歌点播",
+      "需要歌词翻译和无缝播放体验"
     ],
-    "quickStart": "git clone https://github.com/qier222/YesPlayMusic.git\ncd YesPlayMusic\nflutter pub get\nflutter run -d macos      # or windows / linux",
+    "quickStart": "git clone https://github.com/qier222/YesPlayMusic.git\ncd YesPlayMusic/mygo\ngo run .",
     "categories": [
-      "游戏娱乐",
-      "自托管服务"
+      "游戏娱乐"
     ],
     "tags": [
       "音乐播放器",
-      "Flutter",
-      "跨平台",
-      "插件扩展",
-      "NAS音乐",
-      "MCP"
+      "桌面应用",
+      "插件系统",
+      "自托管音源",
+      "MCP",
+      "本地音乐"
     ],
-    "translatedAt": "2026-12-09T04:14:26.522Z"
+    "translatedAt": "2026-12-18T22:58:39.069Z"
   },
   "huiyadanli/RevokeMsgPatcher": {
     "positioning": "Windows 下微信/QQ/TIM 防撤回补丁工具",
@@ -13536,29 +13534,29 @@
     "translatedAt": "2026-10-21T17:55:44.201Z"
   },
   "ccfos/nightingale": {
-    "positioning": "开源自托管监控告警平台，内置 AI 助手与 MCP 服务",
-    "summary": "Nightingale（夜莺）是开源自托管告警系统，可直接对接已有的 Prometheus、VictoriaMetrics、Elasticsearch、Loki、ClickHouse 等数据源，无需迁移数据或更换采集器。它将告警规则、事件处理和通知路由集中到一处，支持 Slack、PagerDuty 等多种通知渠道，并提供规则评估记录与通知送达追踪。项目还内置 AI 助手和 MCP 服务器，可通过对话排查告警、生成规则和仪表盘。",
+    "positioning": "开源自托管告警平台，统一管理指标、日志与数据库告警",
+    "summary": "夜莺（Nightingale）是开源自托管告警平台，可直连 Prometheus、VictoriaMetrics、Loki、ClickHouse、Elasticsearch 等现有数据源，将告警规则、事件处理与通知路由集中到一处，无需迁移已有的采集器和存储。支持按业务组管理规则与权限，通过 UI 和 API 协作，内置 AI 智能体可排查告警、生成规则和看板，并提供 MCP Server 供外部助手调用。核心告警功能不依赖 AI，支持分布式评估与 n9e-edge 边缘部署。",
     "scenarios": [
-      "统一管理多数据源告警",
-      "替代 Alertmaster 集中告警路由",
-      "按业务组划分告警权限",
-      "AI 辅助排查告警根因",
-      "企业自建监控告警平台"
+      "统一管理多数据源告警规则",
+      "替代 Alertmanager 集中告警",
+      "多机房边缘告警评估",
+      "AI 辅助告警排查与规则生成",
+      "按团队分组的告警权限管理"
     ],
     "quickStart": "git clone https://github.com/ccfos/nightingale.git\ncd nightingale/docker/compose-bridge\ndocker compose up -d",
     "categories": [
       "DevOps运维",
-      "自托管服务"
+      "人工智能"
     ],
     "tags": [
       "监控告警",
       "可观测性",
       "Prometheus",
-      "AI助手",
       "自托管",
-      "SRE"
+      "AI智能体",
+      "MCP"
     ],
-    "translatedAt": "2026-12-05T01:59:08.913Z"
+    "translatedAt": "2026-12-18T22:58:39.660Z"
   },
   "chai2010/advanced-go-programming-book": {
     "positioning": "《Go语言高级编程》开源图书，深入CGO与分布式等高阶主题",
@@ -15455,14 +15453,14 @@
     "translatedAt": "2026-12-11T09:49:39.286Z"
   },
   "D1ngtalk/iap2loc": {
-    "positioning": "基于 iAP2 协议的跨平台 iOS 虚拟定位客户端",
-    "summary": "iap2loc 是一款跨平台 iOS 虚拟定位客户端，支持 Windows、macOS、Android 与 iOS，通过 iAP2 协议经蓝牙向设备下发 NMEA 定位数据。它提供本地 Web 控制台，支持地图选点、GPX 路径回放、坐标随机化与多设备管理。使用需合法取得的 MFi 配件身份完成认证，兼容 iOS 12 至 27 的版本。",
+    "positioning": "跨平台 iOS 虚拟定位客户端，经 iAP2 协议下发定位",
+    "summary": "支持在 iPhone/iPad 上直接修改本机定位，也可在 Windows、macOS、Android 上通过蓝牙控制其他 iOS 设备，无需越狱。提供地图选点、GPX 导入与移动轨迹模拟，桌面版附带本地 Web 控制台和命令行，便于多设备管理与脚本自动化。",
     "scenarios": [
-      "iOS 应用定位功能测试",
-      "位置服务调试与验证",
-      "iAP2 协议研究学习",
-      "轨迹模拟与路径回放",
-      "LBS 场景合规测试"
+      "定位类应用开发调试",
+      "路线回放与轨迹模拟",
+      "自有 iOS 设备测试",
+      "地理围栏功能验证",
+      "无需电脑的设备本机改定位"
     ],
     "quickStart": "./iap2loc devices\n./iap2loc serve --port 8737\n./iap2loc run --transport bt --mac AA:BB:CC:DD:EE:FF --lat 31.2304 --lon 121.4737",
     "categories": [
@@ -15472,12 +15470,12 @@
     "tags": [
       "iOS",
       "虚拟定位",
-      "iAP2协议",
+      "路径模拟",
+      "GPX",
       "蓝牙",
-      "跨平台",
-      "NMEA"
+      "命令行"
     ],
-    "translatedAt": "2026-12-11T09:49:40.483Z"
+    "translatedAt": "2026-12-18T22:58:15.498Z"
   },
   "linjiejim/ohmwork": {
     "positioning": "交互式电子电路学堂，动手拨仿真学电路",
@@ -15503,39 +15501,40 @@
     "translatedAt": "2026-12-12T10:13:35.414Z"
   },
   "fullstorydev/grpcurl": {
-    "positioning": "gRPC 版 curl，命令行调用与调试 gRPC 服务",
-    "summary": "grpcurl 是一款用于与 gRPC 服务器交互的命令行工具，接受 JSON 格式请求并自动转换为 protobuf 二进制编码发送。它支持一元、流式及双向流式 RPC，兼容 TLS 与 mTLS，并可通过服务器反射、proto 源文件或 protoset 文件解析服务定义、浏览服务 schema。",
+    "positioning": "像 curl 一样调用与调试 gRPC 服务的命令行工具",
+    "summary": "grpcurl 是 gRPC 版的 curl，可在命令行直接调用 gRPC 服务的方法，输入 JSON 后自动转换为 protobuf 二进制格式。它支持通过服务端反射、proto 源文件或 protoset 文件解析服务定义，可列出服务、查看接口描述，支持流式（含双向流）、TLS 与 mTLS。项目还提供 Go 库包，可用于构建动态调用 gRPC 端点的其他工具。",
     "scenarios": [
       "命令行调试 gRPC 接口",
-      "列出服务与方法定义",
-      "脚本化调用 RPC 请求",
-      "交互式测试流式 RPC",
-      "导出服务的 proto 描述"
+      "探索服务端服务定义",
+      "脚本中调用 RPC 做验证",
+      "免写客户端快速测试服务",
+      "学习 gRPC 与 protobuf"
     ],
-    "quickStart": "brew install grpcurl\ndocker pull ghcr.io/fullstorydev/grpcurl:latest\ngo install github.com/fullstorydev/grpcurl/cmd/grpcurl@latest\nsnap install grpcurl",
+    "quickStart": "brew install grpcurl\ngo install github.com/fullstorydev/grpcurl/cmd/grpcurl@latest\ndocker pull ghcr.io/fullstorydev/grpcurl:latest\ndocker run ghcr.io/fullstorydev/grpcurl api.grpc.me:443 list",
     "categories": [
       "CLI工具"
     ],
     "tags": [
       "gRPC",
-      "命令行工具",
       "protobuf",
-      "API调试",
-      "Go"
+      "命令行工具",
+      "调试",
+      "Go",
+      "接口测试"
     ],
-    "translatedAt": "2026-12-11T09:49:36.416Z"
+    "translatedAt": "2026-12-18T22:58:12.564Z"
   },
   "Blue-B/Cueaxis": {
-    "positioning": "本地离线生成并翻译视频字幕的免费桌面应用",
-    "summary": "Cueaxis 基于 whisper.cpp 在本地将视频/音频语音识别为 SRT 字幕，再用腾讯 Hy-MT3 离线翻译或 DeepL、OpenAI 等在线引擎译成 15 种语言。无需注册、不上传媒体，支持 CUDA/Vulkan/Metal 加速、多种模型规格与字幕同步修复，Windows 提供免安装 ZIP。",
+    "positioning": "本地生成视频SRT字幕并离线翻译的免费桌面应用",
+    "summary": "基于 Electron 的桌面工具，用 Whisper 在本地将视频或音频转写为 SRT 字幕，并可通过腾讯 Hy-MT3 模型完全离线翻译成 15 种语言，无需注册、不上传媒体。也支持 DeepL、OpenAI 等在线引擎，可直接翻译已有 SRT 文件，提供 GPU 加速、模型按需下载与便携模式。",
     "scenarios": [
-      "为无字幕视频生成多语言字幕",
-      "离线批量翻译已有 SRT 文件",
-      "隐私敏感素材的本地字幕制作",
-      "外语视频本地化观看与学习",
-      "播客音频转文字字幕"
+      "为无字幕视频生成外挂字幕",
+      "离线翻译已有 SRT 字幕",
+      "制作多语言双语视频字幕",
+      "隐私敏感素材本地转写翻译",
+      "给视频课程批量配字幕"
     ],
-    "quickStart": "Windows 用户：从 Releases 下载最新 ZIP，完整解压后运行 Cueaxis.exe\n开发者：\nnpm ci\nnpm start\nLinux：\nsudo apt install cmake build-essential git ffmpeg\nnpm ci\nnpm start",
+    "quickStart": "npm ci\nnpm start",
     "categories": [
       "人工智能",
       "效率工具"
@@ -15543,12 +15542,12 @@
     "tags": [
       "字幕生成",
       "语音识别",
-      "机器翻译",
-      "离线运行",
-      "隐私保护",
-      "桌面应用"
+      "离线翻译",
+      "Whisper",
+      "桌面应用",
+      "隐私"
     ],
-    "translatedAt": "2026-12-11T09:49:44.791Z"
+    "translatedAt": "2026-12-18T22:58:17.185Z"
   },
   "KnowifyLab/Understand-Anything": {
     "positioning": "将代码库转为可交互知识图谱的 AI 编程助手插件",
