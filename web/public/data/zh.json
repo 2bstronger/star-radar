@@ -964,18 +964,19 @@
     "translatedAt": "2026-10-26T23:18:22.434Z"
   },
   "zauberzeug/nicegui": {
-    "positioning": "纯 Python 编写 Web 界面的易用 UI 框架",
-    "summary": "NiceGUI 是一个基于 Python 的易用 UI 框架，界面直接在浏览器或原生窗口中呈现。它内置按钮、对话框、图表、3D 场景、地图、表格等丰富组件，支持数据绑定、自动热重载和定时刷新。框架基于 FastAPI、Vue 和 Quasar 构建，无需编写前端代码即可快速搭建界面。",
+    "positioning": "用纯 Python 编写网页界面的易用 UI 框架",
+    "summary": "NiceGUI 是一个基于 Python 的 Web UI 框架，提供按钮、对话框、图表、3D 场景等丰富组件，支持数据绑定与代码修改后自动重载。它基于 FastAPI 和 Vue/Quasar 构建，适合开发微 Web 应用、仪表盘、机器人项目和智能家居方案。",
     "scenarios": [
-      "搭建数据仪表盘",
-      "机器人与硬件控制界面",
+      "数据仪表盘开发",
+      "机器人项目控制界面",
       "智能家居管理面板",
-      "机器学习算法调试调参",
-      "快速开发小型 Web 应用"
+      "机器学习算法调参界面",
+      "快速搭建微 Web 应用"
     ],
-    "quickStart": "python3 -m pip install nicegui\npython3 main.py",
+    "quickStart": "python3 -m pip install nicegui\nuv add nicegui",
     "categories": [
-      "前端开发"
+      "前端开发",
+      "效率工具"
     ],
     "tags": [
       "Python",
@@ -984,7 +985,7 @@
       "仪表盘",
       "数据绑定"
     ],
-    "translatedAt": "2026-11-20T01:24:07.192Z"
+    "translatedAt": "2026-12-19T22:27:27.178Z"
   },
   "krahets/hello-algo": {
     "positioning": "动画图解、一键运行的开源数据结构与算法教程",
@@ -2408,30 +2409,29 @@
     "translatedAt": "2026-11-10T02:20:39.129Z"
   },
   "chen2he/orange-cloud": {
-    "positioning": "开源原生 Cloudflare 移动客户端，OAuth 免 Token 管理域名",
-    "summary": "Orange Cloud 是面向 iPhone、iPad 与 Apple Watch 的第三方 Cloudflare 管理客户端，通过 OAuth 2.0 + PKCE 官方流程登录，无需手动粘贴 API Token，Token 仅存 Keychain。功能覆盖 DNS 记录管理、Workers/Pages 部署与实时日志、R2/D1/KV 存储、WAF 规则和流量分析，并深度集成小组件、Siri、灵动岛等系统能力，支持 13 种语言。另有 Kotlin + Jetpack Compose 的 Android 版；自编译构建添加 OPENSOURCE_UNLOCKED 编译条件即可免费解锁全部 Pro 功能。",
+    "positioning": "开源原生 Cloudflare 客户端，OAuth 免 Token 登录",
+    "summary": "Orange Cloud 是开源的原生 Cloudflare 第三方管理客户端，覆盖 iPhone、iPad、Apple Watch、Android 与 HarmonyOS，通过官方 OAuth 2.0 + PKCE 流程登录，无需粘贴 API Token。支持 DNS 记录增删改查、Workers/Pages 创建部署与实时日志、R2/D1/KV 存储管理、WAF 规则和流量分析，并深度集成小组件、Siri 捷径与 Apple Watch 应用。项目采用 AGPL-3.0 + Commons Clause 许可，自行编译时添加 OPENSOURCE_UNLOCKED 编译条件即可解锁全部 Pro 功能。",
     "scenarios": [
-      "手机管理 Cloudflare DNS 记录",
-      "移动端部署 Workers 看实时日志",
-      "随时随地管理 R2 与 D1 存储",
-      "手表查看域名与 24 小时流量",
-      "多账号并管多个 Cloudflare 域名"
+      "手机管理域名与 DNS 记录",
+      "随时查看 Workers 实时日志",
+      "移动端管理 R2、D1、KV 存储",
+      "Apple Watch 查看域名流量",
+      "自编译解锁全部 Pro 功能"
     ],
     "quickStart": "见 README",
     "categories": [
-      "移动开发",
+      "DevOps运维",
       "效率工具"
     ],
     "tags": [
       "Cloudflare",
-      "iOS",
-      "SwiftUI",
-      "DNS管理",
-      "OAuth",
-      "Apple Watch"
+      "移动客户端",
+      "DNS 管理",
+      "Workers",
+      "OAuth 登录",
+      "多端适配"
     ],
-    "sourceHash": "8944e14ceb457707513ab6f0ce28a26ef2f571229f004b72fe786b40823b7cc2",
-    "translatedAt": "2026-10-29T23:28:29.344Z"
+    "translatedAt": "2026-12-19T22:30:52.765Z"
   },
   "gauthierpiarrette/highball": {
     "positioning": "Mac 上运行 Windows 游戏的开源工具，附开放兼容性数据库",
@@ -3166,30 +3166,29 @@
     "translatedAt": "2026-10-21T17:39:42.321Z"
   },
   "YTwsy/OpenSurge-for-Mac": {
-    "positioning": "把 Mac 变成可按设备分流的全屋透明代理网关",
-    "summary": "OpenSurge for Mac 是开源的 Surge 风格 macOS 网关与控制面，底层由 dnsmasq 提供 DHCP/DNS、mihomo 作为代理引擎。支持旁路由、局域网 DHCP 接管和独立下游 LAN 三种接入模式，可为每台登记设备配置独立出口策略，并提供 Web GUI 与菜单栏 App 实时查看各设备连接与流量。此外支持实验性下游 IPv6 接管、Tailscale 出站，以及面向 AI Agent 的验证工作区。",
+    "positioning": "把 Mac 变成 Surge 风格全屋透明代理网关，按设备分流",
+    "summary": "OpenSurge for Mac 是开源的 Surge 风格 macOS 网关与控制面，底层由 mihomo 提供透明代理、dnsmasq 提供 DHCP/DNS。支持旁路由、局域网 DHCP 接管和独立下游 LAN 三种接入模式，可为手机、游戏机、电视等设备配置独立出口策略，并提供 Web GUI 与菜单栏 App 实时查看每台设备的连接与流量。",
     "scenarios": [
-      "手机电视游戏机按设备分流",
-      "主路由不动旁路由接入指定设备",
-      "局域网设备自动接入透明代理",
-      "电视走流媒体节点游戏连美服",
-      "AI Agent 辅助的网络工程验证"
+      "全屋设备透明代理分流",
+      "游戏机连接特定区服节点",
+      "电视走流媒体专用节点",
+      "局域网 DHCP 自动接管",
+      "按设备配置独立出口策略"
     ],
-    "quickStart": "make web-install\nmake control-build\n./bin/opensurge-control --config examples/config.example.yaml\nmake desktop-production-build",
+    "quickStart": "go run ./cmd/omg doctor --config examples/config.example.yaml\nsudo go run ./cmd/omg start --config examples/config.example.yaml --format json",
     "categories": [
       "自托管服务",
       "安全隐私"
     ],
     "tags": [
+      "macOS",
       "透明代理",
-      "旁路由",
-      "全屋网关",
-      "按设备分流",
       "mihomo",
-      "macOS"
+      "全屋网关",
+      "旁路由",
+      "DHCP"
     ],
-    "sourceHash": "14b0a849a293d128a2d9b99feb3e8e29eabea64aac8a28dc36e474e2408fe0ca",
-    "translatedAt": "2026-11-15T23:28:02.481Z"
+    "translatedAt": "2026-12-19T22:28:04.628Z"
   },
   "justlovemaki/LumaRescue": {
     "positioning": "面向 Codex/豆包桌面版的 AI 废片修复与美化技能",
@@ -4167,28 +4166,28 @@
   },
   "hicccc77/WeFlow": {
     "positioning": "全本地的微信聊天记录导出与年度报告生成工具",
-    "summary": "WeFlow 是一款面向 Windows x64 的桌面应用，支持微信聊天记录浏览与导出，可整理图片、语音、视频、表情等媒体内容，并生成个人年度报告和双人互动统计报告。所有解析、检索、统计与导出均在本地完成，不上传聊天数据与隐私信息。",
+    "summary": "WeFlow 是一款全本地运行的微信聊天记录浏览、导出与统计分析桌面工具，支持 Windows、macOS 与 Linux。它可导出聊天记录及图片、语音、视频、表情等媒体内容，并生成个人年度报告与双人互动报告。所有解析、检索与统计均在本地完成，聊天数据不上传，注重隐私保护。",
     "scenarios": [
-      "导出备份微信聊天记录",
+      "微信聊天记录备份导出",
       "生成个人年度聊天报告",
-      "查看双人互动统计分析",
+      "生成双人互动统计报告",
       "本地整理聊天媒体文件",
-      "隐私敏感的数据统计分析"
+      "隐私敏感的记录分析"
     ],
-    "quickStart": "前往 GitHub Releases 下载最新的 WeFlow-Lite-*-x64.zip\n解压到本地目录后运行 WeFlow-Lite.exe\n首次使用保持电脑版微信登录，按界面引导连接账号并获取图片密钥\n系统要求：Windows 10 / Windows 11（64 位）\n\n本地开发：\ncorepack pnpm install --frozen-lockfile\npython -m pip install grpcio-tools==1.80.0\nnpm run contracts:ts\nnpm run dev",
+    "quickStart": "corepack pnpm install --frozen-lockfile\npython -m pip install grpcio-tools==1.80.0\nnpm run contracts:ts\nnpm run dev",
     "categories": [
-      "数据可视化",
-      "效率工具"
+      "效率工具",
+      "数据可视化"
     ],
     "tags": [
       "微信",
       "聊天记录导出",
       "年度报告",
       "数据分析",
-      "本地运行",
+      "隐私保护",
       "桌面应用"
     ],
-    "translatedAt": "2026-12-01T09:02:29.324Z"
+    "translatedAt": "2026-12-19T22:27:33.142Z"
   },
   "k8sgpt-ai/k8sgpt": {
     "positioning": "AI 驱动的 Kubernetes 集群诊断工具，用自然语言解释集群问题",
@@ -7532,14 +7531,14 @@
     "translatedAt": "2026-10-21T17:46:54.811Z"
   },
   "runjuu/InputSourcePro": {
-    "positioning": "开源 macOS 输入源管理工具，按应用与网站自动切换输入法",
-    "summary": "Input Source Pro 是一款免费开源的 macOS 效率工具，能根据当前活跃的应用、甚至正在浏览的具体网站自动切换输入源。它还提供屏幕输入源指示器、按应用强制英文标点、功能键模式切换以及修饰键快捷切换等功能，为多语言用户免去手动切换输入法的麻烦。",
+    "positioning": "macOS 输入法自动切换工具，按应用和网站智能切换",
+    "summary": "Input Source Pro 是一款免费开源的 macOS 输入法管理工具，可根据当前活跃的应用甚至正在浏览的网站自动切换输入法，专为多语言用户打造。它还提供屏幕输入法指示器、按应用强制英文标点、按应用切换功能键模式以及自定义快捷键等增强功能，显著提升打字体验。",
     "scenarios": [
-      "多语言用户频繁切换输入法",
-      "浏览器内按网站定制输入源",
-      "编程时终端编辑器固定英文输入",
-      "IDE 与游戏使用标准功能键",
-      "需要屏幕显示当前输入法状态"
+      "多语言写作与翻译场景",
+      "浏览器内按网站切换输入法",
+      "代码编辑器固定英文标点",
+      "IDE 中使用标准功能键",
+      "终端保持英文符号输出"
     ],
     "quickStart": "brew install --cask input-source-pro",
     "categories": [
@@ -7549,10 +7548,11 @@
       "macOS",
       "输入法",
       "自动切换",
-      "开源软件",
-      "效率工具"
+      "多语言",
+      "效率工具",
+      "开源"
     ],
-    "translatedAt": "2026-11-21T00:55:01.539Z"
+    "translatedAt": "2026-12-19T22:26:46.559Z"
   },
   "NodePassProject/Anywhere": {
     "positioning": "iOS/tvOS/macOS 原生代理客户端，纯 Swift 实现",
@@ -7605,29 +7605,29 @@
     "translatedAt": "2026-10-21T17:47:01.506Z"
   },
   "voideditor/void": {
-    "positioning": "开源版 Cursor，基于 VS Code 的 AI 代码编辑器",
-    "summary": "Void 是从 VS Code 分叉而来的开源 AI 代码编辑器，支持在代码库上运行 AI 代理、检查点管理和可视化改动。它可接入任意模型或本地托管模型，消息直接发送给服务商、不保留用户数据，全部源码开放。",
+    "positioning": "开源 AI 编码代理桌面应用，规格驱动开发",
+    "summary": "Void 是一款开源桌面应用，让多个编码代理在各自独立的 git worktree 中并行工作。你以规格（spec）形式逐行写下需求，代理逐项完成并展示做了什么、还需要你做什么。其核心 cow-worktree 通过写时复制克隆创建 worktree，自带 node_modules 和构建缓存，比 git worktree add 更快更省磁盘，并支持接入云端或本地多种大模型。",
     "scenarios": [
-      "用 AI 代理重构现有代码库",
-      "本地托管模型保护代码隐私",
-      "寻找 Cursor 的开源替代",
-      "基于 VS Code 定制私有编辑器",
-      "可视化审查 AI 生成的改动"
+      "多代理并行处理编码任务",
+      "规格驱动的批量代码修改",
+      "接入本地或云端大模型",
+      "团队共享会话协作开发",
+      "自动审查 Pull Request"
     ],
-    "quickStart": "见 README",
+    "quickStart": "pnpm install\npnpm desktop",
     "categories": [
       "人工智能",
       "效率工具"
     ],
     "tags": [
-      "AI编辑器",
-      "VS Code",
-      "开源替代",
-      "本地模型",
       "AI编程",
-      "开发者工具"
+      "编码代理",
+      "Git Worktree",
+      "Electron",
+      "LLM",
+      "开源"
     ],
-    "translatedAt": "2026-12-12T10:13:42.259Z"
+    "translatedAt": "2026-12-19T22:27:16.930Z"
   },
   "lihaoyun6/QuickRecorder": {
     "positioning": "基于 ScreenCapture Kit 的轻量化 macOS 录屏工具",
@@ -9193,29 +9193,29 @@
     "translatedAt": "2026-11-15T23:29:48.952Z"
   },
   "bin456789/reinstall": {
-    "positioning": "VPS 一键重装 Linux/Windows 系统脚本",
-    "summary": "一键将 VPS 重装到 Debian、Ubuntu、Arch 等 20 种常见 Linux 发行版，或使用官方原版 ISO 安装 Windows，支持 Linux 与 Windows 任意方向互装。还支持 DD 镜像写入、引导到 Alpine Live OS、netboot.xyz 和 Talos 维护模式。自动适配静态 IP、纯 IPv6 等复杂网络并安装 VirtIO 等云驱动，低内存小鸡也能使用。",
+    "positioning": "VPS 一键重装系统脚本，支持 Linux/Windows",
+    "summary": "一条命令即可将 VPS 重装为 20 种常见 Linux 发行版或 Windows 官方原版系统，支持 Linux 与 Windows 任意方向互装。自动配置 IP、适配低内存小鸡，支持 BIOS/EFI 引导与 ARM 服务器，所有资源实时从官方镜像源获取。此外还支持一键 DD 镜像、引导到 Alpine Live OS、netboot.xyz 和 Talos 维护模式。",
     "scenarios": [
-      "VPS 更换或重装操作系统",
-      "低内存小鸡安装系统",
+      "VPS 一键更换操作系统",
       "Linux 与 Windows 互装",
-      "DD 自定义镜像到硬盘",
-      "引导 Alpine 内存系统救砖"
+      "低配小鸡重装系统",
+      "DD 写入自定义镜像",
+      "服务器救援与维护"
     ],
     "quickStart": "curl -O https://raw.githubusercontent.com/bin456789/reinstall/main/reinstall.sh || wget -O ${_##*/} $_\nbash reinstall.sh debian 12",
     "categories": [
-      "CLI工具",
-      "DevOps运维"
+      "DevOps运维",
+      "CLI工具"
     ],
     "tags": [
       "VPS",
       "系统重装",
       "DD镜像",
-      "Linux发行版",
-      "Windows安装",
+      "Linux",
+      "Windows",
       "Shell脚本"
     ],
-    "translatedAt": "2026-12-12T10:14:06.882Z"
+    "translatedAt": "2026-12-19T22:28:42.707Z"
   },
   "zhulu111/ComfyUI_Bxb": {
     "positioning": "一键将 ComfyUI 工作流转换为可支付变现的小程序",
@@ -9638,30 +9638,29 @@
     "translatedAt": "2026-10-21T17:50:30.814Z"
   },
   "solidSpoon/DashPlayer": {
-    "positioning": "专为英语学习者打造的视频播放器，沉浸真实语境提升英语",
-    "summary": "一款基于 Electron 开发的桌面视频播放器，专为英语学习设计。支持双语字幕、按句精听、悬停查词与 AI 整句学习，内置本地语音识别模型可为无字幕视频一键生成字幕，离线词典开箱即用，跨 Windows、macOS、Linux 平台。",
+    "positioning": "专为英语学习打造的视频播放器，沉浸式看视频提升英语",
+    "summary": "一款基于 Electron 的跨平台桌面视频播放器，专为英语学习者设计。支持双语字幕、按句跳转与重复播放、悬停查词、AI 整句学习和词汇工坊，内置本地语音识别模型可为无字幕视频一键生成字幕，覆盖 Windows、macOS 和 Linux。",
     "scenarios": [
-      "看美剧逐句精听练听力",
-      "为无字幕视频生成字幕",
-      "生词悬停查词并集中复习",
-      "长难句语法一键拆解学习",
-      "本地播放英文视频课程"
+      "看美剧泛听磨耳朵",
+      "逐句精听攻克长难句",
+      "生词语境集中复习",
+      "无字幕视频生成字幕",
+      "沉浸式英语学习"
     ],
-    "quickStart": "chmod +x DashPlayer-*.AppImage\n./DashPlayer-*.AppImage",
+    "quickStart": "chmod +x DashPlayer-*.AppImage\n./DashPlayer-*.AppImage\n# Debian/Ubuntu 系\nsudo dpkg -i dashplayer_*.deb\n# Fedora/RHEL 系\nsudo rpm -i dashplayer-*.rpm",
     "categories": [
-      "效率工具",
-      "学习资源"
+      "学习资源",
+      "效率工具"
     ],
     "tags": [
       "英语学习",
       "视频播放器",
-      "逐句精听",
+      "听力",
       "AI字幕",
-      "查词词典",
-      "Electron"
+      "美剧",
+      "桌面应用"
     ],
-    "sourceHash": "1ebafdea551550ac0043e3cd0b04f29af8a34053c858de6c81edc9a2ac1306ee",
-    "translatedAt": "2026-11-08T23:02:41.745Z"
+    "translatedAt": "2026-12-19T22:28:02.765Z"
   },
   "zhangguanzhang/docker-need-to-know": {
     "positioning": "Docker 易错点与规范总结，助你快速上手避坑",
@@ -13584,29 +13583,29 @@
     "translatedAt": "2026-10-21T17:55:49.846Z"
   },
   "dbeaver/dbeaver": {
-    "positioning": "免费开源的通用数据库工具和 SQL 客户端，支持 350+ 数据库",
-    "summary": "DBeaver 是一款面向开发者、SQL 程序员、数据库管理员和分析师的免费多平台数据库工具。它提供 SQL 编辑器、数据编辑、ER 图、数据导入导出与迁移、执行计划、SSH 隧道、空间数据查看等功能，开箱即用支持 350+ 数据库驱动，任何带 JDBC/ODBC 驱动的数据库均可连接。社区版还集成了 AI 对话，可辅助生成、分析和优化 SQL。",
+    "positioning": "免费开源的通用数据库工具与SQL客户端，支持350+数据库",
+    "summary": "DBeaver 是一款免费的多平台数据库管理工具，面向开发者、DBA 和数据分析师。内置 SQL 编辑器、数据编辑器、ER 图、数据导入导出、执行计划分析、SSH 隧道等功能，开箱即用支持 350+ 数据库驱动，凡有 JDBC/ODBC 驱动的数据库均可连接。社区版还集成了 AI 助手，可辅助生成、分析与优化 SQL 查询。",
     "scenarios": [
-      "多数据库日常管理与查询",
-      "编写调试与优化 SQL 语句",
-      "跨库数据迁移与导入导出",
-      "设计查看 ER 实体关系图",
-      "AI 辅助生成与分析 SQL"
+      "多数据库统一管理",
+      "SQL 编写与调优",
+      "绘制 ER 图设计表结构",
+      "数据导入导出与迁移",
+      "数据库日常运维"
     ],
-    "quickStart": "见 README",
+    "quickStart": "从官网 https://dbeaver.io/download 或 GitHub Releases 下载安装包，解压后运行：\ndbeaver",
     "categories": [
       "数据库",
       "效率工具"
     ],
     "tags": [
       "数据库管理",
-      "SQL客户端",
+      "SQL",
       "跨平台",
       "ER图",
-      "数据迁移",
-      "AI集成"
+      "JDBC",
+      "AI助手"
     ],
-    "translatedAt": "2026-11-21T00:55:49.492Z"
+    "translatedAt": "2026-12-19T22:29:15.691Z"
   },
   "xiaozhiliaoo/xiaozhiliaoo.github.io": {
     "positioning": "托管于 GitHub Pages 的个人博客，记录与分享所学",
@@ -15428,14 +15427,14 @@
     "translatedAt": "2026-12-13T08:03:29.154Z"
   },
   "Mintplex-Labs/anything-llm": {
-    "positioning": "开源本地优先的一站式AI应用，文档对话加智能体",
-    "summary": "AnythingLLM 是一个开箱即用的一体化 AI 应用，可连接本地或云端大模型，将文档变成可对话的私有知识库，并内置 AI Agent 自动执行复杂工作流。它自带本地 LLM 引擎、向量数据库、RAG 管道与多用户权限管理，支持多模态和 MCP 协议，提供桌面版与 Docker 版，几分钟即可完成部署。",
+    "positioning": "开源自托管一体化 AI 应用，本地搭建私有 ChatGPT",
+    "summary": "AnythingLLM 是一款开箱即用的一体化 AI 应用，可连接本地或云端大模型，导入文档进行 RAG 问答，并内置 AI Agent、多用户权限和向量数据库。支持桌面端、Docker 及多种云平台部署，默认本地运行，注重数据隐私，无需繁琐配置。",
     "scenarios": [
-      "搭建企业私有知识库问答",
-      "本地部署私人 ChatGPT",
-      "多用户团队 AI 协作平台",
-      "文档检索增强与 RAG 问答",
-      "网站嵌入 AI 客服组件"
+      "本地文档知识库问答",
+      "团队私有化部署 AI 助手",
+      "无代码搭建 AI Agent 流程",
+      "网站嵌入 AI 聊天组件",
+      "隐私优先的本地大模型应用"
     ],
     "quickStart": "yarn setup\nyarn dev:server\nyarn dev:frontend\nyarn dev:collector",
     "categories": [
@@ -15445,12 +15444,12 @@
     "tags": [
       "本地大模型",
       "RAG",
-      "AI智能体",
+      "AI Agent",
       "知识库",
       "自托管",
-      "多模态"
+      "多用户"
     ],
-    "translatedAt": "2026-12-11T09:49:39.286Z"
+    "translatedAt": "2026-12-19T22:27:06.355Z"
   },
   "D1ngtalk/iap2loc": {
     "positioning": "跨平台 iOS 虚拟定位客户端，经 iAP2 协议下发定位",

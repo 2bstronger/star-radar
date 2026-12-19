@@ -198,8 +198,8 @@
     "chen2he/orange-cloud": {
       "active": true,
       "starredAt": "2026-09-03T12:50:05Z",
-      "newPending": false,
-      "fingerprint": "blob:5f5782e775aa7fe0d59330604533e31b1dcab0ae"
+      "fingerprint": "blob:d35cd8366eb33fc10516dc665cd7ba5d3d38d612",
+      "lastAttemptAt": "2026-12-19T22:25:59.190Z"
     },
     "yizhi-chengzi/video-ai-talking": {
       "active": true,
@@ -378,8 +378,8 @@
     "YTwsy/OpenSurge-for-Mac": {
       "active": true,
       "starredAt": "2026-08-18T02:36:04Z",
-      "newPending": false,
-      "fingerprint": "blob:330607c0496ba9ec511f51ef46991df9e61713be"
+      "fingerprint": "blob:43741aa6af8b556a9e513add5190f8ddc521c59e",
+      "lastAttemptAt": "2026-12-19T22:26:00.380Z"
     },
     "90le/worker-rights-cn": {
       "active": true,
@@ -635,8 +635,8 @@
     "hicccc77/WeFlow": {
       "active": true,
       "starredAt": "2026-06-03T03:32:54Z",
-      "fingerprint": "blob:a6d1487a8ce33eabd46ad965cc8044870877af3f",
-      "lastAttemptAt": "2026-12-01T09:02:05.145Z"
+      "fingerprint": "blob:d255a39a747e1ebb067ed3eb58b0cf2573361cb4",
+      "lastAttemptAt": "2026-12-19T22:26:02.166Z"
     },
     "k8sgpt-ai/k8sgpt": {
       "active": true,
@@ -1442,8 +1442,8 @@
     "voideditor/void": {
       "active": true,
       "starredAt": "2025-05-15T03:30:05Z",
-      "fingerprint": "blob:beba6e54181f45252d5a02393167c2c903947193",
-      "lastAttemptAt": "2026-12-12T10:13:35.825Z"
+      "fingerprint": "blob:138e3a073a51c38088242dadf084a5d83b41b16a",
+      "lastAttemptAt": "2026-12-19T22:26:08.636Z"
     },
     "tgbot-collection/SearchGram": {
       "active": true,
@@ -1454,7 +1454,8 @@
     "runjuu/InputSourcePro": {
       "active": true,
       "starredAt": "2025-05-05T13:05:02Z",
-      "fingerprint": "blob:9f201f87265c99d347648447147599cc93d2424d"
+      "fingerprint": "blob:9dca442feb71dd958383298de6f74dc7475d5f85",
+      "lastAttemptAt": "2026-12-19T22:26:08.703Z"
     },
     "lihaoyun6/QuickRecorder": {
       "active": true,
@@ -1826,8 +1827,8 @@
     "bin456789/reinstall": {
       "active": true,
       "starredAt": "2024-07-25T09:35:34Z",
-      "fingerprint": "blob:4246148d80a46824a4f98a8e5fc0a0f1d45e8452",
-      "lastAttemptAt": "2026-12-12T10:13:38.587Z"
+      "fingerprint": "blob:29b27d9b6a2fc0ad59459be9b89a5b0081400627",
+      "lastAttemptAt": "2026-12-19T22:26:13.208Z"
     },
     "PKUFlyingPig/cs-self-learning": {
       "active": true,
@@ -1922,8 +1923,8 @@
     "solidSpoon/DashPlayer": {
       "active": true,
       "starredAt": "2024-05-22T12:44:57Z",
-      "newPending": false,
-      "fingerprint": "blob:5c728439f89c8108cda9200066d1983b06567882"
+      "fingerprint": "blob:6260bd6751a2e1a5fc57e6247c0a0e89c58896cc",
+      "lastAttemptAt": "2026-12-19T22:26:14.446Z"
     },
     "llaoj/gcopy": {
       "active": true,
@@ -2357,7 +2358,8 @@
     "zauberzeug/nicegui": {
       "active": true,
       "starredAt": "2023-08-05T15:04:25Z",
-      "fingerprint": "blob:29dc3299a4656a82abc82737fa00dd816eb9d367"
+      "fingerprint": "blob:46e262686fa62052ebceaf17288814b8d9d6bc32",
+      "lastAttemptAt": "2026-12-19T22:26:24.288Z"
     },
     "krahets/hello-algo": {
       "active": true,
@@ -3216,7 +3218,8 @@
     "dbeaver/dbeaver": {
       "active": true,
       "starredAt": "2022-05-20T07:37:28Z",
-      "fingerprint": "blob:9635e301d13409e2a9fe934cb38e3a0b4fb4f5e2"
+      "fingerprint": "blob:2b1c4156807a69a00ff63d840fed821c5fc43b85",
+      "lastAttemptAt": "2026-12-19T22:26:53.731Z"
     },
     "feiyu563/PrometheusAlert": {
       "active": true,
@@ -3677,8 +3680,8 @@
     "Mintplex-Labs/anything-llm": {
       "active": true,
       "starredAt": "2026-12-03T06:52:35Z",
-      "lastAttemptAt": "2026-12-11T09:49:28.547Z",
-      "fingerprint": "blob:f157522ae41a6ecfc99a4fd7ed466c7bfebc04f5"
+      "lastAttemptAt": "2026-12-19T22:25:58.049Z",
+      "fingerprint": "blob:69a6b7d67be531dc2ee0be37c821fa493d6b2e5c"
     },
     "D1ngtalk/iap2loc": {
       "active": true,
