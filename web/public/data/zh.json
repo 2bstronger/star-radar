@@ -1387,29 +1387,28 @@
     "translatedAt": "2026-11-24T04:23:23.176Z"
   },
   "xx025/carrot": {
-    "positioning": "按场景分类的 AI 工具导航大全，帮你快速找到免费实用的 AI 资源",
-    "summary": "AI55 收录数百个 AI 助手、智能搜索、Agent、开发工具、图像音视频创作及行业应用，按使用场景分为十余个分类，方便查找和比较。每个站点标注是否免费、是否需要登录、是否需国际网络等可用性信息，并持续更新。可通过 GitHub 仓库或在线导航网站浏览，点击站点名称即可访问。",
+    "positioning": "AI 工具导航站，按场景分类收录数百个实用 AI 资源",
+    "summary": "AI55 是一个持续更新的 AI 工具导航项目，收录 AI 助手、智能搜索、Agent、开发工具、创作工具和行业应用等数百个站点，按使用场景分为十余个分类。每个条目标注免费额度、登录要求和网络条件等标记，方便快速查找和比较，并支持通过 GitHub Issue 提交新站点或反馈失效链接。",
     "scenarios": [
-      "寻找免费好用的 AI 工具",
-      "对比各家大模型与 AI 助手",
-      "查找编程与开发类 AI 工具",
-      "了解各行业 AI 应用生态",
-      "为写作绘画挑选创作工具"
+      "快速发现免费 AI 工具",
+      "比较国内外 AI 助手",
+      "查找编程与创作工具",
+      "了解模型与 API 服务",
+      "探索垂直行业 AI 应用"
     ],
     "quickStart": "见 README",
     "categories": [
-      "效率工具",
-      "学习资源"
+      "学习资源",
+      "效率工具"
     ],
     "tags": [
       "AI导航",
       "工具合集",
       "ChatGPT",
-      "大模型",
-      "免费资源",
-      "AI助手"
+      "资源整理",
+      "免费资源"
     ],
-    "translatedAt": "2026-12-13T08:03:59.102Z"
+    "translatedAt": "2026-12-20T22:41:36.022Z"
   },
   "The-Vibe-Company/quivr": {
     "positioning": "开源内容流搜索引擎，将文档转为可检索知识与告警",
@@ -2533,28 +2532,29 @@
     "translatedAt": "2026-12-16T08:59:14.599Z"
   },
   "hooosberg/AgentLimb": {
-    "positioning": "让任意 AI 代理控制真实 Chrome 的本地 MCP 桥",
-    "summary": "AgentLimb 是 MIT 开源的 Chrome 扩展加本地 MCP 桥接，可让 Claude Code、Codex、Cursor 等任意 MCP 客户端控制你日常使用的 Chrome，完整保留登录态与 Cookie。它在后台标签组中并行操作多个页面而不抢占前台焦点，提供静默文件上传、多 Profile 路由、网络与控制台捕获等 17 个工具。全程 127.0.0.1 本地通信，无云端中转、无遥测、零 npm 运行时依赖。",
+    "positioning": "开源 Chrome 扩展+本地 MCP 桥，让 AI 代理操控真实浏览器",
+    "summary": "AgentLimb 是 MIT 开源的 Chrome 扩展与 100% 本地 MCP 桥接器，让 Claude Code、Codex、Cursor 等任意 MCP 客户端控制你日常登录的真实 Chrome 浏览器。支持后台多标签页并发操作、多浏览器配置路由、免系统弹窗的原生文件上传，并提供网络请求捕获、控制台日志、JS 执行等 17 个工具。全程本地运行，零云端中继、零遥测、零 npm 运行时依赖。",
     "scenarios": [
-      "AI 自动填表与批量操作",
-      "多平台内容自动发布",
-      "复用登录态的网页自动化",
-      "多账号浏览器并行管理",
-      "页面调试与数据采集"
+      "AI 自动填写网页表单",
+      "批量上传内容与发布",
+      "多账号浏览器并行操作",
+      "网页调试与数据采集",
+      "自动化重复浏览器任务"
     ],
-    "quickStart": "node --version\nbash scripts/install.sh --client-name \"WorkBuddy\" --client-kind \"workbuddy\"\npowershell -ExecutionPolicy Bypass -File scripts/install.ps1 --client-name WorkBuddy --client-kind workbuddy\nnode bin/agentlimb.mjs status",
+    "quickStart": "bash scripts/install.sh --client-name \"WorkBuddy\" --client-kind \"workbuddy\"\npowershell -ExecutionPolicy Bypass -File scripts/install.ps1 --client-name WorkBuddy --client-kind workbuddy\nnode bin/agentlimb.mjs status",
     "categories": [
       "人工智能",
       "效率工具"
     ],
     "tags": [
-      "浏览器自动化",
-      "MCP",
       "Chrome扩展",
+      "MCP",
+      "浏览器自动化",
       "AI代理",
-      "本地优先"
+      "本地优先",
+      "开源"
     ],
-    "translatedAt": "2026-12-13T08:03:36.089Z"
+    "translatedAt": "2026-12-20T22:39:55.558Z"
   },
   "34306/vphone-aio": {
     "positioning": "一键脚本在 Mac 上运行已越狱的 iOS 虚拟手机",
@@ -3916,29 +3916,29 @@
     "translatedAt": "2026-12-06T01:05:56.584Z"
   },
   "hanliang97/MatrixMedia": {
-    "positioning": "多平台视频矩阵批量发布工具，支持CLI与AI自动化",
-    "summary": "基于 Electron + Puppeteer 的自媒体矩阵发布工具，可将视频批量分发到抖音、快手、哔哩哔哩、小红书、视频号、头条等 8 个平台。提供 GUI、CLI、HTTP API 和 MCP Server 四种接入方式，退出码与 JSON 输出面向 AI 智能体编排设计，便于脚本化和自动化运营。",
+    "positioning": "多平台视频矩阵批量发布工具，支持 GUI/CLI/AI 编排",
+    "summary": "矩媒 MatrixMedia 是一款基于 Electron 的自媒体矩阵发布工具，可将视频批量发布到抖音、快手、小红书、哔哩哔哩、头条、视频号、百家号、番茄视频等 8 个平台。提供 GUI、CLI、HTTP API 与 MCP Server 四种接入方式，CLI 面向 AI 智能体设计，可被 Claude Code、Dify、n8n 等工具直接调用，并支持登录态检测、发布历史查询、数据统计与评论互动。",
     "scenarios": [
       "自媒体多账号矩阵运营",
-      "一条视频批量分发多平台",
-      "脚本化定时发布视频内容",
-      "AI 智能体自动化发布流程",
-      "批量查看发布记录与评论"
+      "短视频批量分发上线",
+      "AI 智能体自动化发布",
+      "定时发布与发布记录管理",
+      "账号数据统计与评论互动"
     ],
-    "quickStart": "yarn\nyarn dev",
+    "quickStart": "yarn\nyarn dev\ncd mcp && npm install && npm run build\nmatrixmedia cli publish -p dy --phone 13800138000 -f /path/to/video.mp4 -t \"标题\"",
     "categories": [
       "效率工具",
       "CLI工具"
     ],
     "tags": [
-      "视频矩阵",
-      "自媒体",
+      "自媒体矩阵",
       "批量发布",
-      "自动化",
       "Electron",
-      "CLI"
+      "自动化",
+      "CLI",
+      "AI编排"
     ],
-    "translatedAt": "2026-12-13T08:03:28.514Z"
+    "translatedAt": "2026-12-20T22:39:59.372Z"
   },
   "luongnv89/claude-howto": {
     "positioning": "Claude Code 可视化实例教程，附可直接复制的实战模板",
@@ -4575,16 +4575,16 @@
     "translatedAt": "2026-10-27T23:04:13.172Z"
   },
   "yikart/AiToEarn": {
-    "positioning": "AI 内容营销智能体，自动创作、发布并变现内容",
-    "summary": "AiToEarn 是面向一人公司与创作者的 AI 内容营销智能体，提供 Monetize、Publish、Engage、Create 四大 Agent 能力。它支持一键分发内容到抖音、小红书、TikTok 等 14+ 国内外平台，可自动生成视频图文、智能回复评论，并通过 CPS/CPE/CPM 等模式承接商家推广任务变现。项目支持网页版直接使用，兼容 Claude、Cursor 等支持 MCP 协议的 AI 助手，也可通过 Docker 私有化部署。",
+    "positioning": "开源内容营销 AI Agent，一站式创作分发与变现",
+    "summary": "AiToEarn 是开源的内容营销 AI Agent 平台，可将内容一键分发到抖音、小红书、TikTok、YouTube 等 14+ 国内外主流平台，并提供 CPS/CPE/CPM 等按结果结算的变现模式。它通过 MCP 协议接入 Claude、Cursor 等 AI 助手，由 Agent 自动完成图文视频创作、日历排期发布与评论互动运营，支持网页版直接使用或 Docker 私有化部署。",
     "scenarios": [
-      "一键分发内容到多平台",
-      "AI 批量生成视频与图文",
-      "自动回复评论与互动运营",
-      "承接商家推广任务变现",
-      "矩阵账号规模化运营"
+      "多平台内容一键分发",
+      "自媒体矩阵账号运营",
+      "AI 批量生成图文视频",
+      "创作者内容变现接单",
+      "品牌评论互动自动化"
     ],
-    "quickStart": "git clone https://github.com/yikart/AiToEarn.git\ncd AiToEarn\ndocker compose up -d",
+    "quickStart": "git clone https://github.com/yikart/AiToEarn.git\ncd AiToEarn\n# 启动前按 DOCKER_DEPLOYMENT_CN.md 配置必填认证密钥，并导出 JWT_SECRET。\ndocker compose up -d",
     "categories": [
       "人工智能",
       "效率工具"
@@ -4592,12 +4592,12 @@
     "tags": [
       "AI智能体",
       "内容营销",
-      "多平台发布",
-      "内容变现",
+      "一键分发",
+      "自媒体运营",
       "MCP",
-      "自动化运营"
+      "内容变现"
     ],
-    "translatedAt": "2026-12-13T08:03:34.154Z"
+    "translatedAt": "2026-12-20T22:40:27.357Z"
   },
   "esengine/DeepSeek-Reasonix": {
     "positioning": "开源 AI 编程智能体，在终端读写代码并运行测试",
@@ -4626,29 +4626,29 @@
     "translatedAt": "2026-11-13T00:38:34.175Z"
   },
   "wuyoscar/GPT-Image2-Skill": {
-    "positioning": "OpenAI 图像提示词库，含智能体技能与生成编辑 CLI",
-    "summary": "收录 171 条编号提示词，覆盖动漫、游戏、信息图、科研图等 31 个类别，并提供 gpt-image 与 get-prompt-from-image 两个智能体技能及命令行工具。支持 GPT Image 2/2.5/2.6 多模型生成与编辑图像、组装 GIF 动画，还能从参考图反推可复用提示词，适配 Claude Code、Codex 等智能体运行时。",
+    "positioning": "GPT Image 提示词画廊，让智能体生成编辑图片",
+    "summary": "收录 191 条编号提示词，覆盖海报、插画、游戏素材、论文图表等 31 个类别，每条均附完整提示词与生成命令。提供 gpt-image 与 get-prompt-from-image 两个智能体技能及同名 CLI，支持 GPT Image 2/2.5/2.6 和五款 OpenRouter 模型，可做文生图、参考图编辑、蒙版修复、GIF 动画与 SVG 输出。可安装到 Claude Code、Codex 等智能体运行时，也能在终端独立使用。",
     "scenarios": [
-      "生成海报、图标等设计素材",
-      "从参考图反推可复用提示词",
-      "绘制论文与研究示意图",
-      "在智能体中集成图像生成能力",
-      "学习图像提示词写法技巧"
+      "为论文生成研究图表",
+      "制作海报与品牌视觉",
+      "从参考图反推提示词",
+      "生成游戏素材与动画",
+      "绘制 UI 界面原型"
     ],
-    "quickStart": "uvx --from git+https://github.com/wuyoscar/gpt_image_2_skill gpt-image --model gpt-image-2.6-flare -p \"a cat astronaut\"\ncommand -v gpt-image >/dev/null || uv tool install git+https://github.com/wuyoscar/gpt_image_2_skill\ngpt-image --model gpt-image-2.6-flare -p \"a cat astronaut\"\nnpx --yes skills@latest add wuyoscar/gpt_image_2_skill --skill gpt-image get-prompt-from-image --agent codex --copy",
+    "quickStart": "uvx --from git+https://github.com/wuyoscar/GPT-Image2-Skill gpt-image --model gpt-image-2.6-flare -p \"a cat astronaut\"\nuv tool install git+https://github.com/wuyoscar/GPT-Image2-Skill\n/plugin marketplace add wuyoscar/GPT-Image2-Skill\n/plugin install gpt-image@wuyoscar-skills",
     "categories": [
       "人工智能",
       "CLI工具"
     ],
     "tags": [
-      "图像生成",
-      "图像编辑",
+      "AI绘图",
       "提示词库",
+      "图像生成",
       "智能体技能",
       "CLI",
       "OpenAI"
     ],
-    "translatedAt": "2026-12-13T08:03:43.352Z"
+    "translatedAt": "2026-12-20T22:42:44.758Z"
   },
   "Fokkyp/SoftwareCopyright-Skill": {
     "positioning": "阅读本地项目自动生成软著申请材料的开源 Skill",
@@ -5099,16 +5099,16 @@
     "translatedAt": "2026-11-07T00:20:18.462Z"
   },
   "lzhgus/Capso": {
-    "positioning": "开源免费的 macOS 截图录屏工具，CleanShot X 替代品",
-    "summary": "Capso 是用 Swift 6.0 和 SwiftUI 打造的原生 macOS 截图与录屏应用，支持区域、滚动截图，MP4/GIF 录制，摄像头画中画，OCR 识别与翻译，标注美化、贴图和历史记录等功能。核心能力拆分为独立 SPM 包（CaptureKit、AnnotationKit 等），可复用到自己的应用中，并支持接入自有 Cloudflare R2 存储进行云分享，永久免费。",
+    "positioning": "macOS 免费开源截图录屏工具，CleanShot X 替代品",
+    "summary": "Capso 是一款开源免费的 macOS 截图与录屏应用，基于 Swift 6.0 和 SwiftUI 原生构建。支持区域、全屏、窗口、滚动截图，MP4 与 GIF 录制、摄像头画中画、标注编辑、OCR 文字识别、截图翻译和贴图置顶等功能。核心能力拆分为 CaptureKit、AnnotationKit、OCRKit 等独立 SPM 包，可直接嵌入自己的应用中复用。",
     "scenarios": [
-      "日常区域截图与标注美化",
-      "录制带摄像头画中画的教程",
-      "OCR 提取屏幕文字并翻译",
+      "软件教程与操作演示录制",
       "长网页滚动截图拼接",
-      "GIF/MP4 录屏快速分享"
+      "截图标注美化后分享",
+      "屏幕文字 OCR 提取",
+      "截图识别并翻译外文"
     ],
-    "quickStart": "brew install --cask capso\nbrew install xcodegen\ngit clone https://github.com/lzhgus/Capso.git\ncd Capso\nxcodegen generate\nopen Capso.xcodeproj",
+    "quickStart": "brew install --cask capso\n\n# 从源码构建\nbrew install xcodegen\ngit clone https://github.com/lzhgus/Capso.git\ncd Capso\nxcodegen generate\nopen Capso.xcodeproj",
     "categories": [
       "效率工具"
     ],
@@ -5117,10 +5117,10 @@
       "截图",
       "录屏",
       "OCR",
-      "标注",
-      "开源"
+      "屏幕标注",
+      "开源工具"
     ],
-    "translatedAt": "2026-12-08T06:31:10.993Z"
+    "translatedAt": "2026-12-20T22:40:04.764Z"
   },
   "browser-use/browser-harness": {
     "positioning": "让 AI 编码代理操控你真实登录的 Chrome 浏览器",
@@ -5395,14 +5395,14 @@
     "translatedAt": "2026-11-07T22:54:51.915Z"
   },
   "AstrBotDevs/AstrBot": {
-    "positioning": "多平台接入的开源 AI Agent 聊天机器人平台",
-    "summary": "AstrBot 是一个开源的一站式 Agent 聊天机器人平台，支持接入 QQ、微信、飞书、钉钉、Telegram、Discord 等主流即时通讯平台，并可对接 OpenAI、Gemini、DeepSeek、Ollama 等多种模型服务。内置 Agent 沙箱与执行器，提供 3000+ 插件市场一键安装和 Web ChatUI，适合快速构建个人 AI 伴侣、智能客服、知识库问答等应用。",
+    "positioning": "开源多平台 AI Agent 聊天机器人与开发框架",
+    "summary": "AstrBot 是开源的一体化 AI Agent 聊天机器人平台，支持接入 QQ、微信、飞书、Telegram、Slack 等主流即时通讯平台，兼容 OpenAI、Gemini、DeepSeek、Ollama 等多种模型服务。内置 Agent 能力与隔离沙箱，提供 3000+ 插件市场一键安装和 Web ChatUI，可快速搭建个人 AI 助手、智能客服或企业知识库等生产级应用。",
     "scenarios": [
-      "在 QQ/微信等平台接入 AI 助手",
-      "搭建智能客服机器人",
-      "构建企业知识库问答",
-      "打造个人 AI 陪伴应用",
-      "IM 内自动化任务助手"
+      "在 QQ/微信搭建 AI 助手",
+      "IM 平台智能客服机器人",
+      "企业知识库问答机器人",
+      "多平台机器人统一接入管理",
+      "语音识别与语音合成应用"
     ],
     "quickStart": "curl -fsSL https://docs.astrbot.app/install.sh | bash\nirm https://docs.astrbot.app/install.ps1 | iex",
     "categories": [
@@ -5410,13 +5410,13 @@
       "自托管服务"
     ],
     "tags": [
-      "AI聊天机器人",
+      "聊天机器人",
+      "AI Agent",
       "大语言模型",
-      "多平台接入",
       "插件生态",
-      "Agent框架"
+      "多平台接入"
     ],
-    "translatedAt": "2026-12-02T15:44:41.910Z"
+    "translatedAt": "2026-12-20T22:39:59.134Z"
   },
   "lhfer/claude-howto-zh-cn": {
     "positioning": "面向中文用户的 Claude Code 全面上手指南",
@@ -5494,28 +5494,28 @@
     "translatedAt": "2026-10-21T17:44:04.189Z"
   },
   "AlexsJones/llmfit": {
-    "positioning": "自动检测硬件，一键找出本地能流畅运行的大模型",
-    "summary": "llmfit 是用 Rust 编写的终端工具，自动探测 CPU、内存、GPU 与显存配置，并对数百个开源模型按内存占用、速度、质量和上下文四个维度打分，推荐最适合当前机器的模型与量化版本。它提供交互式 TUI、Web 仪表盘和 REST API，支持 GGUF、AWQ、GPTQ、EXL2 等格式以及多 GPU、MoE 架构，还可针对 Kubernetes/Ray 集群规划 vLLM 部署方案，并支持实测推理速度后分享基准数据。",
+    "positioning": "一条命令找出你的硬件能流畅运行哪些大模型",
+    "summary": "llmfit 是一款 Rust 编写的终端工具，自动检测 CPU、内存、GPU/显存等硬件配置，对数百个开源大模型按内存适配、速度、质量和上下文四个维度打分，告诉你哪些模型真正跑得动。支持 GGUF、AWQ、GPTQ 等量化格式及多 GPU、MoE 架构，提供交互式 TUI、Web 仪表盘和 REST API，还支持 Kubernetes/Ray 集群部署规划与社区基准测试共享。",
     "scenarios": [
-      "本地部署前评估模型兼容性",
-      "挑选匹配显存的量化版本",
-      "多 GPU 与集群部署规划",
-      "自动化流水线集成推荐接口",
-      "实测推理速度并贡献基准"
+      "本地大模型部署选型",
+      "多 GPU 集群容量规划",
+      "量化版本对比与评估",
+      "自动化流水线集成查询",
+      "硬件升级前性能预估"
     ],
-    "quickStart": "brew install AlexsJones/llmfit/llmfit\nwinget install --exact --id AlexsJones.llmfit\nuv tool install -U llmfit\ndocker run ghcr.io/alexsjones/llmfit\nllmfit          # interactive TUI: your hardware, every model, ranked\nllmfit recommend --json",
+    "quickStart": "brew install AlexsJones/llmfit/llmfit\nwinget install --exact --id AlexsJones.llmfit\ncurl -fsSL https://llmfit.axjns.dev/install.sh | sh\nuv tool install -U llmfit\ndocker run -it --rm ghcr.io/alexsjones/llmfit --tui",
     "categories": [
       "人工智能",
       "CLI工具"
     ],
     "tags": [
       "大模型",
-      "本地推理",
+      "本地部署",
       "硬件检测",
-      "模型推荐",
-      "量化"
+      "量化",
+      "性能预估"
     ],
-    "translatedAt": "2026-12-13T08:03:36.641Z"
+    "translatedAt": "2026-12-20T22:39:54.088Z"
   },
   "hikariming/openkoto": {
     "positioning": "开源AI外语阅读学习工具，用感兴趣的内容学语言",
@@ -5994,19 +5994,19 @@
     "translatedAt": "2026-12-18T22:58:17.801Z"
   },
   "rustfs/rustfs": {
-    "positioning": "Rust 编写的高性能 S3 兼容分布式对象存储",
-    "summary": "RustFS 是用 Rust 构建的开源分布式对象存储系统，兼容 S3 API，针对数据湖、AI 和大数据工作负载优化，并支持与 MinIO、Ceph 等 S3 兼容平台迁移共存。采用宽松的 Apache 2.0 许可证，提供分布式架构、纠删码、服务端加密、版本控制、Web 控制台和 Kubernetes Helm 部署等完整能力。",
+    "positioning": "Rust 打造的高性能 S3 兼容分布式对象存储",
+    "summary": "RustFS 是用 Rust 构建的高性能分布式对象存储系统，兼容 S3 API，支持与 MinIO、Ceph 等平台迁移共存。采用 Apache 2.0 许可证，针对数据湖、AI 与大数据工作负载优化，内置 Web 控制台、服务端加密、版本控制、纠删码与 K8s Helm 部署等企业级特性。",
     "scenarios": [
-      "AI 与大数据湖存储底座",
-      "替代 MinIO 的私有化部署",
-      "Kubernetes 云原生对象存储",
-      "多云环境 S3 数据迁移",
-      "边缘与物联网设备存储"
+      "数据湖与 AI 训练数据存储",
+      "私有化部署替代 MinIO",
+      "Kubernetes 云原生存储",
+      "大数据高吞吐存储",
+      "边缘与 IoT 设备存储"
     ],
-    "quickStart": "curl -O https://rustfs.com/install_rustfs.sh && bash install_rustfs.sh\nmkdir -p data logs\nchown -R 10001:10001 data logs\ndocker run -d -p 9000:9000 -p 9001:9001 -v $(pwd)/data:/data -v $(pwd)/logs:/logs rustfs/rustfs:latest\ndocker compose -f docker-compose-simple.yml up -d\nnix run github:rustfs/rustfs",
+    "quickStart": "curl -O https://rustfs.com/install_rustfs.sh && bash install_rustfs.sh\nmkdir -p data logs && chown -R 10001:10001 data logs\ndocker run -d -p 9000:9000 -p 9001:9001 -v $(pwd)/data:/data -v $(pwd)/logs:/logs rustfs/rustfs:latest\ndocker compose -f docker-compose-simple.yml up -d",
     "categories": [
       "自托管服务",
-      "数据库"
+      "DevOps运维"
     ],
     "tags": [
       "对象存储",
@@ -6014,9 +6014,9 @@
       "Rust",
       "分布式存储",
       "数据湖",
-      "云原生"
+      "MinIO"
     ],
-    "translatedAt": "2026-12-11T09:49:53.285Z"
+    "translatedAt": "2026-12-20T22:40:05.968Z"
   },
   "subframe7536/maple-font": {
     "positioning": "圆润连字等宽编程字体，中英文 2:1 完美对齐",
@@ -7926,28 +7926,29 @@
     "translatedAt": "2026-10-21T17:47:54.934Z"
   },
   "JOYCEQL/magic-resume": {
-    "positioning": "免费开源的在线 AI 简历编辑器，支持实时预览与自定义主题",
-    "summary": "Magic Resume 是一款现代化在线简历编辑器，基于 TanStack Start 与 Framer Motion 构建，支持实时预览、自动保存、自定义主题和暗色模式。集成 AI 辅助写作并可自定义模型（如 DeepSeek、豆包等），支持导出 PDF、导入 PDF 与 Markdown，还可通过 Docker 自托管部署。",
+    "positioning": "开源在线 AI 简历编辑器，实时预览、AI 辅助写作",
+    "summary": "Magic Resume 是一款基于 TanStack Start 和 Framer Motion 构建的现代化在线简历编辑器，支持实时预览、自定义主题、暗色模式与 PDF 导出。集成 DeepSeek、豆包、通义千问等 AI 模型辅助润色内容，并可导入 PDF、Markdown 快速生成简历。数据本地存储、自动保存，支持中英阿多语言界面，也可通过 Docker 自托管部署。",
     "scenarios": [
-      "求职者快速制作专业简历",
+      "求职者在线制作专业简历",
       "AI 辅助润色简历内容",
-      "导入旧简历自动排版美化",
-      "导出 PDF 投递求职",
-      "自托管搭建个人简历服务"
+      "导入 PDF/Markdown 重建简历",
+      "导出 PDF 用于投递求职",
+      "自托管搭建简历编辑服务"
     ],
-    "quickStart": "git clone git@github.com:JOYCEQL/magic-resume.git\ncd magic-resume\npnpm install\npnpm dev",
+    "quickStart": "git clone git@github.com:JOYCEQL/magic-resume.git\ncd magic-resume\npnpm install\npnpm dev\ndocker compose up -d",
     "categories": [
-      "效率工具",
-      "自托管服务"
+      "人工智能",
+      "效率工具"
     ],
     "tags": [
       "简历编辑器",
-      "AI辅助写作",
+      "AI写作",
       "实时预览",
       "PDF导出",
+      "React",
       "自托管"
     ],
-    "translatedAt": "2026-12-03T20:16:37.569Z"
+    "translatedAt": "2026-12-20T22:39:51.943Z"
   },
   "passteque/gluetun": {
     "positioning": "轻量级 Docker VPN 客户端容器，一站接入多家 VPN 服务商",
@@ -8326,14 +8327,14 @@
     "translatedAt": "2026-12-06T01:06:00.416Z"
   },
   "vzhd1701/gridplayer": {
-    "positioning": "基于 MPV/VLC 的多视频同屏并排播放器",
-    "summary": "GridPlayer 是一款可同时播放多个视频的桌面媒体播放器，基于 MPV 或 VLC 解码，支持几乎所有音视频格式，能播多少路仅受硬件限制。它还支持流媒体链接、Cookie 登录、SponsorBlock 跳过赞助片段，并可保存含播放位置、音量、循环等设置的播放列表，跨 Windows、macOS 和 Linux 平台。",
+    "positioning": "多视频同屏并排播放器，基于 MPV/VLC 内核",
+    "summary": "GridPlayer 是一款可在网格布局中同时播放多个视频的桌面播放器，视频数量仅受硬件性能限制。它以 MPV 或 VLC 为解码内核，支持几乎所有音视频格式，并借助 yt-dlp 和 Streamlink 播放 YouTube、Twitch 等流媒体与 IPTV。播放列表可保存每个视频的进度、音量、循环片段等设置，适合镜头对比、动作研究和教学展示等场景。",
     "scenarios": [
-      "并排对比不同镜头素材",
-      "逐帧研究体育舞蹈动作",
-      "同时观看多路直播流",
-      "课堂同时展示多个视频",
-      "观察动植物实验录像"
+      "多机位镜头并排对比",
+      "体育舞蹈动作逐帧分析",
+      "课堂多视频同步展示",
+      "IPTV 多频道同屏监看",
+      "实验记录视频对照研究"
     ],
     "quickStart": "winget install -e --id vzhd1701.GridPlayer\nchoco install gridplayer\nscoop install gridplayer\nuv tool install gridplayer",
     "categories": [
@@ -8345,9 +8346,9 @@
       "流媒体",
       "MPV",
       "VLC",
-      "直播"
+      "PyQt"
     ],
-    "translatedAt": "2026-12-13T08:03:49.869Z"
+    "translatedAt": "2026-12-20T22:40:41.347Z"
   },
   "dgtlmoon/changedetection.io": {
     "positioning": "开源自托管的网页变更监控工具，变化即告警",
@@ -9244,15 +9245,15 @@
   },
   "jianchang512/pyvideotrans": {
     "positioning": "开源视频翻译配音工具，一键完成语音识别、字幕翻译与AI配音",
-    "summary": "pyVideoTrans 提供语音识别、字幕翻译、AI 配音到视频合成的完整工作流程，支持 Faster-Whisper、DeepSeek、Edge-TTS 等多种本地与在线模型。还具备声音克隆、多角色配音、人声分离等能力，并支持各环节暂停人工校对。软件提供 GUI、CLI、WebUI 和 Docker 多种使用方式，可本地离线部署。",
+    "summary": "pyVideoTrans 提供从语音识别、字幕翻译、多角色 AI 配音到视频合成的完整翻译流程，支持 F5-TTS、CosyVoice 等模型实现零样本声音克隆。它集成了 Faster-Whisper、DeepSeek、Edge-TTS 等数十种本地模型与在线 API，可离线部署，并提供桌面版、CLI、WebUI 和 Docker 多种使用方式。",
     "scenarios": [
       "外语视频翻译配音",
-      "批量生成 SRT 字幕",
-      "视频内容本地化出海",
-      "有声书与播客配音制作",
-      "服务器无界面批量转写"
+      "批量生成视频字幕",
+      "播客音频转写文字",
+      "多角色有声内容配音",
+      "服务器批量处理视频"
     ],
-    "quickStart": "git clone https://github.com/jianchang512/pyvideotrans.git\ncd pyvideotrans\nuv sync\nuv run sp.py\ndocker build -t pyvideotrans-webui .\ndocker run -d -p 7860:7860 --name pyvideotrans pyvideotrans-webui",
+    "quickStart": "git clone --depth 1 https://github.com/jianchang512/pyvideotrans.git\ncd pyvideotrans\nuv sync\nuv run sp.py\ndocker build -t pyvideotrans-webui .\ndocker run -d -p 7860:7860 --name pyvideotrans pyvideotrans-webui",
     "categories": [
       "人工智能",
       "效率工具"
@@ -9261,10 +9262,11 @@
       "视频翻译",
       "语音识别",
       "AI配音",
-      "字幕翻译",
-      "声音克隆"
+      "字幕生成",
+      "语音克隆",
+      "TTS"
     ],
-    "translatedAt": "2026-12-11T09:49:59.566Z"
+    "translatedAt": "2026-12-20T22:40:51.871Z"
   },
   "RubyMetric/chsrc": {
     "positioning": "全平台通用换源命令行工具，一条命令切换65+软件源",
@@ -10237,28 +10239,28 @@
     "translatedAt": "2026-10-21T17:51:16.298Z"
   },
   "FluentRead/FluentRead": {
-    "positioning": "开源浏览器双语翻译插件，支持网页、文档与视频字幕翻译",
-    "summary": "FluentRead 是一款开源、隐私优先的浏览器双语翻译插件，支持网页双语对照阅读、19 种格式文档翻译（含 300MB 大 PDF 与扫描件 OCR）、漫画图片翻译及视频会议双语字幕。可接入 DeepL、OpenAI、本地 Ollama 等多种翻译引擎，内置离线词典、生词本与 Anki 同步，默认本地运行、无需注册账号。",
+    "positioning": "开源浏览器双语翻译插件，本地 AI 加持、隐私优先",
+    "summary": "FluentRead 是一款开源的浏览器双语翻译扩展，在原网页旁展示译文，支持免费引擎、DeepL、OpenAI/Claude 等云端服务以及 Ollama 等本地模型。除网页翻译外，还提供 19 种格式文档翻译、漫画图片翻译、视频会议双语字幕、生词本与 Anki 同步等功能。项目本地优先、无需注册，可选端到端加密云同步，覆盖 Chrome、Edge、Firefox、Safari 及油猴脚本。",
     "scenarios": [
-      "外文网页双语对照阅读",
-      "学术 PDF 等文档翻译",
-      "漫画与图片区域翻译",
-      "视频与会议双语字幕",
-      "外语学习与生词复习"
+      "网页双语对照阅读",
+      "学术论文与 PDF 翻译",
+      "漫画与图片翻译",
+      "视频会议双语字幕",
+      "生词收藏与 Anki 复习"
     ],
-    "quickStart": "通过 Chrome / Edge / Firefox 商店安装扩展并刷新网页，点击 Translate page 或按 Alt+K 即可翻译；本地开发可用：\nnvm install\ncorepack pnpm install --frozen-lockfile",
+    "quickStart": "nvm install\ncorepack pnpm install --frozen-lockfile\ncorepack pnpm dev",
     "categories": [
       "效率工具",
       "人工智能"
     ],
     "tags": [
       "浏览器插件",
-      "双语翻译",
-      "文档翻译",
-      "隐私保护",
-      "外语学习"
+      "翻译",
+      "双语阅读",
+      "本地AI",
+      "隐私保护"
     ],
-    "translatedAt": "2026-12-13T08:03:58.462Z"
+    "translatedAt": "2026-12-20T22:42:08.925Z"
   },
   "BuilderIO/gpt-crawler": {
     "positioning": "爬取网站生成知识文件，快速打造自定义 GPT",
@@ -10978,16 +10980,16 @@
     "translatedAt": "2026-11-03T01:49:24.120Z"
   },
   "schollz/croc": {
-    "positioning": "安全便捷的点对点文件传输命令行工具",
-    "summary": "croc 让任意两台电脑通过一条口令即可安全传输文件和文件夹，采用 PAKE 实现端到端加密，点对点直连并在必要时回退中继。支持断点续传、多文件、管道与文本发送，无需本地服务器或端口转发，还提供浏览器版和自建中继能力。",
+    "positioning": "命令行安全传文件工具，端到端加密、跨平台、可续传",
+    "summary": "croc 是一款用 Go 编写的命令行文件传输工具，可在任意两台电脑之间安全传输文件和文件夹。它基于 PAKE 实现端到端加密，支持断点续传、多文件与文本传输，无需本地服务器或端口转发。支持 Windows、Linux、macOS 与浏览器互传，也可自建中继服务器。",
     "scenarios": [
-      "跨设备快速传文件",
-      "与他人安全分享大文件",
-      "无公网 IP 环境下互传",
-      "命令行发送文本和管道数据",
-      "自建中继服务器分发文件"
+      "跨设备快速传输文件",
+      "无公网环境传大文件",
+      "远程协助共享终端",
+      "命令行发送文本和链接",
+      "自建中继私有传输"
     ],
-    "quickStart": "curl https://getcroc.com | bash\nbrew install croc\ncroc send [file(s)-or-folder]\ncroc code-phrase",
+    "quickStart": "curl https://getcroc.com | bash\nbrew install croc\ngo install github.com/schollz/croc/v11@latest\ncroc send [file(s)-or-folder]\ncroc code-phrase",
     "categories": [
       "CLI工具",
       "安全隐私"
@@ -10998,9 +11000,9 @@
       "点对点",
       "跨平台",
       "命令行",
-      "文件共享"
+      "Go"
     ],
-    "translatedAt": "2026-12-13T08:03:54.331Z"
+    "translatedAt": "2026-12-20T22:40:52.770Z"
   },
   "Code52/carnac": {
     "positioning": "Windows 键盘按键实时显示工具，适合演示与录屏",
@@ -13872,28 +13874,29 @@
     "translatedAt": "2026-11-15T23:31:17.715Z"
   },
   "librespeed/speedtest": {
-    "positioning": "轻量自托管网速测试服务，支持上下行、延迟与抖动测量",
-    "summary": "LibreSpeed 是用 JavaScript 实现的轻量级网速测试工具，基于 XMLHttpRequest 和 Web Workers，无需 Flash、Java 或 WebSocket。它支持下载、上传、延迟、抖动测量，可选遥测、结果分享、多测点以及带图表的连接稳定性测试。支持 PHP、Go、Rust 等多种后端，兼容所有现代浏览器和移动端，提供 Docker 与 Kubernetes 部署方案。",
+    "positioning": "自托管 HTML5 网速测试服务，轻量易部署",
+    "summary": "LibreSpeed 是一个用 JavaScript 实现的轻量级自托管测速工具，基于 XMLHttpRequest 和 Web Workers，无需 Flash、Java 或 WebSocket。支持下载、上传、Ping、抖动测试，可选遥测、结果分享、多测速点及带图表的连接稳定性测试。提供 PHP、Go、Rust 等多种后端，兼容所有现代浏览器与移动端。",
     "scenarios": [
-      "自建服务器网速检测",
-      "内网带宽性能评估",
-      "VPS 网络质量测试",
-      "多测点分布式测速",
-      "网络连接稳定性监控"
+      "自建测速服务器",
+      "企业内网带宽检测",
+      "服务器网络质量评估",
+      "连接稳定性长期监测",
+      "ISP 网速对比验证"
     ],
-    "quickStart": "helm upgrade --install librespeed oci://ghcr.io/librespeed/charts/librespeed --version 0.1.0",
+    "quickStart": "helm upgrade --install librespeed oci://ghcr.io/librespeed/charts/librespeed --version 0.1.0\nkubectl port-forward service/librespeed 8080:8080",
     "categories": [
       "自托管服务",
       "DevOps运维"
     ],
     "tags": [
-      "网速测试",
-      "HTML5",
+      "测速",
       "自托管",
+      "HTML5",
       "网络诊断",
-      "Docker"
+      "Docker",
+      "PHP"
     ],
-    "translatedAt": "2026-12-13T08:04:03.014Z"
+    "translatedAt": "2026-12-20T22:41:12.208Z"
   },
   "excalidraw/excalidraw": {
     "positioning": "开源手绘风格虚拟白板，支持实时协作与端到端加密",
