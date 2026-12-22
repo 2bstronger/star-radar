@@ -2055,28 +2055,29 @@
     "translatedAt": "2026-10-21T17:37:33.167Z"
   },
   "xuanyustudio/LocalMiniDrama": {
-    "positioning": "本地 AI 短剧生成工具，故事到成片一站式搞定",
-    "summary": "本地 AI 短剧与漫剧生成工具，从故事梗概自动生成多集剧本、角色与场景图、分镜，再到视频合成，全流程离线完成。数据存于本地 SQLite，支持通义、火山 Seedance、可灵、Gemini 等多家 AI 服务商，提供列表与画布双视图编辑，Windows 版下载即用。",
+    "positioning": "本地离线运行的 AI 短剧生成工具，从剧本到成片一站式完成",
+    "summary": "一款本地优先的 AI 短剧与漫剧生成工具，覆盖故事生成、剧本编辑、角色/场景/道具制作、分镜生成到视频合成的完整流程，支持列表与画布双视图管理。接入通义、火山 Seedance、可灵、Gemini 等多家 AI 服务商，素材与数据全部保存在本机 SQLite 与本地文件中，不上云。",
     "scenarios": [
       "批量生产 AI 短剧与漫剧",
-      "隐私敏感的本地创作",
-      "开发者二次开发接入新模型",
+      "隐私敏感的剧本视频创作",
       "低成本体验 AI 视频全流程",
-      "分镜可视化与工作流管理"
+      "短剧工作流可视化管理",
+      "二次开发接入新 AI 服务商"
     ],
-    "quickStart": "方式一：前往 Releases 下载 exe 双击运行\n方式二：源码运行（Node.js ≥ 18）\ngit clone https://github.com/xuanyustudio/LocalMiniDrama.git\ncd LocalMiniDrama\ncd backend-node && npm install\ncp configs/config.example.yaml configs/config.yaml\nnpm run migrate && npm start\ncd frontweb && npm install && npm run dev",
+    "quickStart": "git clone https://github.com/xuanyustudio/LocalMiniDrama.git\ncd LocalMiniDrama\ncd backend-node && npm install\ncp configs/config.example.yaml configs/config.yaml\nnpm run migrate && npm start\ncd frontweb && npm install && npm run dev",
     "categories": [
-      "人工智能"
+      "人工智能",
+      "效率工具"
     ],
     "tags": [
       "AI短剧",
       "视频生成",
-      "分镜",
-      "本地优先",
+      "本地离线",
+      "分镜制作",
       "Electron",
-      "开源"
+      "Vue3"
     ],
-    "translatedAt": "2026-11-27T02:21:06.206Z"
+    "translatedAt": "2026-12-22T01:43:23.577Z"
   },
   "hicocos/tg-vault": {
     "positioning": "自托管的 Telegram 多账号转存与多云归档平台",
@@ -2207,14 +2208,14 @@
     "translatedAt": "2026-11-14T23:13:27.576Z"
   },
   "neopen/story-shot-agent": {
-    "positioning": "剧本分镜智能体：把剧本拆解为 AI 视频模型可用的连贯提示词",
-    "summary": "PenShot 是基于 LangGraph 编排的分镜规划引擎，可将短剧、电影、小说等剧本解析为镜头、不超过 5 秒的片段及双语画面提示词，适配 Sora、Veo、Runway 等文生视频模型。所有入口输出统一的 FilmPlan 契约，并内置质量门禁与角色、场景、风格等连续性检查，保证跨片段一致性。支持 Python SDK、CLI、REST 与 MCP 多端接入，规则路径无需 LLM 密钥即可离线运行。",
+    "positioning": "剧本转分镜智能体，生成 AI 视频可用的连贯提示词",
+    "summary": "基于 LangGraph 的剧本分镜智能体，将电影、动漫、短剧、小说等剧本自动解析为镜头、片段与时间轴，生成 Sora/Veo/Runway 等模型可直接使用的 text-to-video 提示词。所有入口输出统一的 FilmPlan 契约，并通过质量门禁与连续性检查保持角色、场景、道具跨片段一致。支持 Python SDK、CLI、REST、MCP 多端接入，规则路径无需 LLM 密钥即可离线运行。",
     "scenarios": [
-      "AI 短剧与短片的分镜前期规划",
-      "为 Sora/Veo 生成连贯视频提示词",
-      "小说或剧本的自动化分镜拆解",
-      "集成到自动化视频生产流水线",
-      "通过 REST/MCP 接入现有工作流"
+      "短剧与短片的 AI 视频分镜",
+      "小说改编视频提示词生成",
+      "批量剧本拆解与镜头规划",
+      "集成到 AI 视频制作流水线",
+      "通过 MCP 接入 AI 工作流"
     ],
     "quickStart": "pip install penshot\npenshot breakdown \"早晨，一个女孩在咖啡馆读书。\" --sync -o out.json\npip install \"penshot[rest]\"\npenshot serve-rest --port 8000",
     "categories": [
@@ -2222,14 +2223,14 @@
       "效率工具"
     ],
     "tags": [
-      "智能体",
+      "分镜生成",
       "AI视频",
-      "分镜",
       "提示词工程",
       "LangGraph",
-      "剧本解析"
+      "剧本解析",
+      "智能体"
     ],
-    "translatedAt": "2026-12-14T08:41:11.607Z"
+    "translatedAt": "2026-12-22T01:43:47.010Z"
   },
   "Tencent/teamai-cli": {
     "positioning": "基于 Git 管理团队 AI 智能体资源并自动同步的 CLI 工具",
@@ -2282,16 +2283,16 @@
     "translatedAt": "2026-10-21T17:37:56.001Z"
   },
   "Hypostasis-Cat/HypoMux": {
-    "positioning": "Windows 多网卡聚合工具，多链路叠加加速下载",
-    "summary": "HypoMux 是一款面向 Windows 10/11 的开源多网卡聚合与分流工具，基于 Go 与 Wails v3 构建。它将多连接下载任务分配到有线、Wi-Fi、热点等多张网卡同时传输，支持系统代理与虚拟网卡两种模式，并提供按进程、域名、IP 的精细分流规则与加密 DNS。适合 Steam、IDM、游戏平台更新器等高并发下载场景，单连接任务速度仍受链路本身限制。",
+    "positioning": "Windows 多网卡聚合工具，多线路叠加提升下载吞吐",
+    "summary": "HypoMux 是一款面向 Windows 的开源多网卡聚合与分流工具，基于 Go 与 Wails v3 构建。它把下载任务的多个连接分配到有线、Wi-Fi、热点等多张活动网卡，实现连接级负载分配与智能流量调度，提供系统代理和虚拟网卡两种运行模式。支持按进程、域名、IP 的精细路由规则、加密 DNS、实时链路诊断，并可与 Clash 等代理软件联动。",
     "scenarios": [
-      "Steam 等平台游戏更新加速",
-      "IDM 多线程大文件下载提速",
-      "有线、Wi-Fi、热点带宽叠加",
+      "Steam、IDM 多线程大文件下载",
+      "游戏平台更新器并发下载加速",
+      "有线宽带与 Wi-Fi 热点带宽叠加",
       "与 Clash 等代理软件联动分流",
-      "按进程与域名精细分流流量"
+      "多链路网络状态实时监控诊断"
     ],
-    "quickStart": "见 README",
+    "quickStart": "go install github.com/wailsapp/wails/v3/cmd/wails3@v3.0.0\npnpm --dir desktop/frontend install --frozen-lockfile\nwails3 dev",
     "categories": [
       "效率工具"
     ],
@@ -2299,12 +2300,10 @@
       "多网卡聚合",
       "网络加速",
       "Windows",
-      "流量分流",
-      "系统代理",
-      "虚拟网卡"
+      "下载加速",
+      "流量分流"
     ],
-    "sourceHash": "64e101de083cbe15251220fa8a59b5d76b4e3d3d359781292da5b1e185faeeb1",
-    "translatedAt": "2026-11-12T01:38:22.392Z"
+    "translatedAt": "2026-12-22T01:47:01.302Z"
   },
   "OpenBMB/PilotDeck": {
     "positioning": "开源Agent操作系统：白盒记忆、智能路由、后台常驻",
@@ -5794,16 +5793,16 @@
     "translatedAt": "2026-12-16T08:59:27.737Z"
   },
   "linshenkx/prompt-optimizer": {
-    "positioning": "AI 提示词优化工具，一键优化提示词提升输出质量",
-    "summary": "提示词优化工具，支持一键智能优化、变量模板、多模型竞技场对比和效果评估，覆盖文本、文生图与视频提示词场景。提供网页版、桌面客户端、Chrome 扩展和 Docker 部署四种使用方式，并可通过 MCP 服务接入 Claude Desktop、Cursor 等工具。数据默认本地存储，模型请求直连所配置的服务。",
+    "positioning": "AI 提示词优化工具，一键优化提示词提升 AI 输出质量",
+    "summary": "Prompt Optimizer 是一款开源 AI 提示词优化工具，支持一键优化、多轮迭代改进、变量模板和 Arena 多模型对比评测，帮助用户写出结构更清晰的提示词并获得更好的 AI 输出。它集成 OpenAI、Gemini、DeepSeek 等主流模型，还提供文生图与视频提示词工作区，并可通过 MCP 接入 Claude Desktop、Cursor 等客户端。提供网页版、桌面应用、Chrome 扩展和 Docker 部署四种使用方式，数据默认本地存储。",
     "scenarios": [
-      "优化日常 AI 对话提示词",
-      "编写文生图与视频提示词",
-      "多模型同任务对比测试",
-      "团队私有化部署提示词工具",
-      "接入 Claude、Cursor 优化提示词"
+      "优化系统提示词与用户提示词",
+      "多模型对比挑选合适模型",
+      "沉淀可复用的提示词模板资产",
+      "文生图与视频提示词创作",
+      "通过 MCP 集成到 AI 编程工具"
     ],
-    "quickStart": "docker run -d -p 8081:80 --restart unless-stopped --name prompt-optimizer linshen/prompt-optimizer",
+    "quickStart": "# 在线使用：https://prompt.always200.com\ndocker run -d -p 8081:80 --restart unless-stopped --name prompt-optimizer linshen/prompt-optimizer",
     "categories": [
       "人工智能",
       "效率工具"
@@ -5811,12 +5810,12 @@
     "tags": [
       "提示词优化",
       "提示词工程",
-      "多模型支持",
+      "LLM",
+      "多模型对比",
       "MCP",
-      "Chrome扩展",
-      "自部署"
+      "Chrome扩展"
     ],
-    "translatedAt": "2026-12-03T20:16:27.663Z"
+    "translatedAt": "2026-12-22T01:43:44.526Z"
   },
   "ResearAI/AutoFigure-Edit": {
     "positioning": "将论文方法文本自动转为可编辑SVG科研插图的AI工具",
@@ -11588,29 +11587,27 @@
     "translatedAt": "2026-10-21T17:53:05.438Z"
   },
   "jerrykuku/luci-theme-argon": {
-    "positioning": "简洁美观的 OpenWrt LuCI 主题，支持自定义登录背景与深浅色切换",
-    "summary": "Argon 是一款界面简洁清爽的 OpenWrt LuCI 主题，3.0 版本起内置 Argon Config 配置面板，无需单独插件即可管理主题设置。支持用图片或视频自定义登录界面，提供经典侧边栏与居中卡片两种登录布局，浅色/深色模式可手动或跟随系统自动切换。对主流第三方 LuCI 应用做了布局适配，桌面端与移动端均为响应式设计。",
+    "positioning": "OpenWrt LuCI 主题，自定义登录背景与明暗模式",
+    "summary": "Argon 是一款简洁清爽的 OpenWrt LuCI 主题，内置 Argon Config 配置面板，无需额外插件即可管理主题设置。支持用图片或视频自定义登录页背景，提供经典侧边栏与居中卡片两种登录布局，明暗模式可手动切换或跟随系统。对大多数第三方 LuCI 应用做了布局与表格适配，桌面和移动端均响应式显示。",
     "scenarios": [
       "美化 OpenWrt 路由器管理界面",
       "自定义路由器登录页背景",
-      "夜间深色模式下管理路由器",
+      "明暗模式自适应的管理主题",
       "适配第三方 LuCI 插件界面",
-      "移动端响应式管理路由器"
+      "移动端管理路由器界面"
     ],
-    "quickStart": "opkg install ./luci-theme-argon_*.ipk\napk add --allow-untrusted ./luci-theme-argon-*.apk",
+    "quickStart": "opkg update\nopkg install ./luci-theme-argon_*.ipk\napk update\napk add --allow-untrusted ./luci-theme-argon-*.apk",
     "categories": [
-      "自托管服务",
-      "设计资源"
+      "自托管服务"
     ],
     "tags": [
       "OpenWrt",
       "LuCI",
-      "主题",
       "路由器",
-      "深色模式",
-      "界面美化"
+      "主题美化",
+      "明暗模式"
     ],
-    "translatedAt": "2026-11-24T14:16:12.579Z"
+    "translatedAt": "2026-12-22T01:45:05.198Z"
   },
   "tiimgreen/github-cheat-sheet": {
     "positioning": "Git 与 GitHub 实用技巧与隐藏功能速查表",
@@ -15675,5 +15672,29 @@
       "移动端"
     ],
     "translatedAt": "2026-12-17T22:57:37.174Z"
+  },
+  "betterblueblue/blue-editor": {
+    "positioning": "约3.4MB的免费开源本地Markdown所见即所得编辑器",
+    "summary": "Blue Editor 是基于 Tauri 2 + Rust + ProseMirror 的本地 Markdown 编辑器，安装包仅约 3.4MB，直接读写本地文件，免注册、断网可用。原生支持 9 种 Mermaid 图表与 KaTeX 公式实时预览，内置六套文房风皮肤、本地时光机快照和中文一键排版。写完可一键复制到微信公众号、知乎、掘金，或导出 PNG 长图、Word、PDF 和单文件 HTML。",
+    "scenarios": [
+      "公众号、知乎文章排版发布",
+      "技术笔记与工作总结写作",
+      "编写含流程图时序图的文档",
+      "断网环境下的纯本地写作",
+      "长文大纲跳转与结构整理"
+    ],
+    "quickStart": "brew tap betterblueblue/tap\nbrew install --cask blue-editor\nscoop bucket add betterblueblue https://github.com/betterblueblue/scoop-bucket\nscoop install betterblueblue/blue-editor",
+    "categories": [
+      "效率工具"
+    ],
+    "tags": [
+      "Markdown编辑器",
+      "所见即所得",
+      "本地优先",
+      "Mermaid图表",
+      "Tauri",
+      "公众号排版"
+    ],
+    "translatedAt": "2026-12-22T01:44:23.693Z"
   }
 }

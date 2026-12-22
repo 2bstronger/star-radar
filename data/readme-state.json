@@ -116,8 +116,8 @@
     "xuanyustudio/LocalMiniDrama": {
       "active": true,
       "starredAt": "2026-09-15T06:27:09Z",
-      "fingerprint": "blob:614f450a66d1061b4656b0cb2e15911cb7804422",
-      "lastAttemptAt": "2026-11-27T02:20:52.081Z"
+      "fingerprint": "blob:0f46be32862ad235f9bdccedc6b8640953b44a17",
+      "lastAttemptAt": "2026-12-22T01:42:29.388Z"
     },
     "hicocos/tg-vault": {
       "active": true,
@@ -169,8 +169,8 @@
     "Hypostasis-Cat/HypoMux": {
       "active": true,
       "starredAt": "2026-09-10T07:48:00Z",
-      "newPending": false,
-      "fingerprint": "blob:286004bbb42fedd84243224d7d4a333afbb06543"
+      "fingerprint": "blob:06e278f37c2bad2a95c8141f81f123fbf14598e6",
+      "lastAttemptAt": "2026-12-22T01:42:29.720Z"
     },
     "AdventDevInc/kudu": {
       "active": true,
@@ -187,8 +187,8 @@
     "neopen/story-shot-agent": {
       "active": true,
       "starredAt": "2026-09-04T11:00:52Z",
-      "fingerprint": "blob:f358b8496f31f5f01cc0884b8cb489289a3f24f5",
-      "lastAttemptAt": "2026-12-14T08:40:55.034Z"
+      "fingerprint": "blob:91eae351bb1b4d9cd3e8086c9df21a4f88564dc2",
+      "lastAttemptAt": "2026-12-22T01:42:29.855Z"
     },
     "LIUFelix2004/God-minmax-H3": {
       "active": true,
@@ -1053,8 +1053,8 @@
     "linshenkx/prompt-optimizer": {
       "active": true,
       "starredAt": "2026-02-13T07:53:55Z",
-      "fingerprint": "blob:74aa2ce13cf54ce06dc05d766c4ff368e09b233b",
-      "lastAttemptAt": "2026-12-03T20:16:17.477Z"
+      "fingerprint": "blob:a223cf6b673774839692c2cf602d3758d97c9037",
+      "lastAttemptAt": "2026-12-22T01:42:37.926Z"
     },
     "SwanHubX/SwanLab": {
       "active": true,
@@ -2786,8 +2786,8 @@
     "jerrykuku/luci-theme-argon": {
       "active": true,
       "starredAt": "2023-03-19T12:48:42Z",
-      "fingerprint": "blob:92a574ccf2f5cbcba26492ad93d0e10bb0c334a7",
-      "lastAttemptAt": "2026-11-24T14:15:54.251Z"
+      "fingerprint": "blob:1ae17491d2e63385c74c985ddea75802b3ce70ca",
+      "lastAttemptAt": "2026-12-22T01:42:55.509Z"
     },
     "coolsnowwolf/lede": {
       "active": true,
@@ -3736,6 +3736,12 @@
       "starredAt": "2026-12-17T09:25:46Z",
       "lastAttemptAt": "2026-12-17T22:57:25.944Z",
       "fingerprint": "blob:cf7bf0afe8b1ee8a91f744fe2d630cece14a3c7a"
+    },
+    "betterblueblue/blue-editor": {
+      "active": true,
+      "starredAt": "2026-12-21T14:35:01Z",
+      "lastAttemptAt": "2026-12-22T01:42:28.123Z",
+      "fingerprint": "blob:ff653550616f1145086031bc3e0b85c67b1cfd39"
     }
   }
 }
