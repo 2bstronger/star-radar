@@ -1459,14 +1459,14 @@
     "translatedAt": "2026-11-24T04:23:15.908Z"
   },
   "zhayujie/CowAgent": {
-    "positioning": "开源个人AI助手与Agent框架，规划任务、自我进化",
-    "summary": "CowAgent（原 chatgpt-on-wechat）是开源的个人 AI 助手与 Agent Harness，能主动规划并执行任务，调用工具、技能和 MCP，借助三层记忆与知识库在使用中持续自我进化。支持接入主流大模型，可在 Web、微信、飞书、钉钉、Telegram 等多渠道访问，并支持多 Agent 团队协作，提供一键安装脚本、桌面客户端和移动 App。",
+    "positioning": "开源个人 AI 助手与 Agent 框架，自主进化多渠道",
+    "summary": "CowAgent（原 chatgpt-on-wechat）是开源自托管的个人 AI 助手与 Agent Harness，可规划任务、调用工具与技能，并通过三层长期记忆、知识库和自我进化持续成长。支持多模型接入（Claude、GPT、DeepSeek、Qwen 等）、多智能体协作与多渠道部署（微信、飞书、Telegram、Web 等），数据本地存储并跨设备同步。",
     "scenarios": [
-      "搭建全天候个人AI助手",
-      "在微信、飞书等IM接入Agent",
-      "多Agent团队协作处理复杂任务",
-      "构建个人长期记忆与知识库",
-      "通过MCP和技能扩展能力"
+      "搭建 24/7 在线个人 AI 助手",
+      "微信、飞书等 IM 接入智能体",
+      "构建多智能体协作团队",
+      "定时任务与自动化办公",
+      "沉淀个人记忆与知识库"
     ],
     "quickStart": "bash <(curl -fsSL https://cdn.link-ai.tech/code/cow/run.sh)\nirm https://cdn.link-ai.tech/code/cow/run.ps1 | iex\ncurl -O https://cdn.link-ai.tech/code/cow/docker-compose.yml\ndocker compose up -d",
     "categories": [
@@ -1474,14 +1474,14 @@
       "自托管服务"
     ],
     "tags": [
-      "AI助手",
-      "Agent框架",
-      "多模型",
-      "多渠道接入",
+      "AI智能体",
+      "多模型接入",
+      "多渠道",
       "长期记忆",
-      "MCP"
+      "MCP",
+      "自托管"
     ],
-    "translatedAt": "2026-12-15T14:46:19.381Z"
+    "translatedAt": "2026-12-22T23:56:27.766Z"
   },
   "LAION-AI/Open-Assistant": {
     "positioning": "开源对话式大语言模型助手与 RLHF 数据集项目",
@@ -1532,14 +1532,14 @@
     "translatedAt": "2026-10-21T17:35:48.565Z"
   },
   "langbot-app/LangBot": {
-    "positioning": "开源聊天机器人平台，让 AI Agent 在聊天应用中工作",
-    "summary": "LangBot 是一个开源的 AI 机器人平台，可将 AI 助手接入 Discord、Slack、Telegram、微信、企业微信、QQ、飞书、钉钉等主流聊天应用，用于社群管理、团队协作和客服答疑。支持工作流编排、知识库 RAG、工具调用和代码沙箱，可接入 OpenAI、Claude、DeepSeek、Ollama 等模型，也能直连已有的 Dify、Coze、n8n 应用。提供 Web 控制台、插件市场、多用户角色协作，支持云端、桌面端和自托管多种部署方式。",
+    "positioning": "接入十余种聊天平台的 AI 智能体机器人框架",
+    "summary": "LangBot 是一个开源自托管的 AI 机器人平台，可将 AI 助手部署到 Discord、Telegram、Slack、微信、企业微信、QQ、飞书、钉钉等聊天应用中，用于社群管理、团队协作和客服答疑。它支持可视化工作流编排、知识库 RAG 和插件扩展，可对接 OpenAI、Claude、DeepSeek、Ollama 等模型，以及 Dify、Coze、n8n 等已有 Agent 应用。同时提供 Web 管理面板、多用户协作、监控告警和数据导出等运维能力。",
     "scenarios": [
-      "Discord/QQ 社群自动答疑管理",
-      "Slack/飞书内搜文档与总结讨论",
-      "企业微信客服自动回复常见问题",
-      "定时提醒与事件报名等工作流",
-      "将已有 Dify/n8n 应用接入聊天平台"
+      "社群自动答疑与秩序维护",
+      "团队内部文档检索问答",
+      "客服常见问题自动回复",
+      "定时提醒与事件报名自动化",
+      "已有 Dify/n8n 应用接入聊天渠道"
     ],
     "quickStart": "curl -fsSL https://langbot.app/install.sh | bash\nirm https://langbot.app/install.ps1 | iex\ngit clone https://github.com/langbot-app/LangBot\ncd LangBot/docker\ndocker compose --profile default up -d",
     "categories": [
@@ -1547,13 +1547,14 @@
       "自托管服务"
     ],
     "tags": [
-      "AI机器人",
-      "多平台接入",
+      "AI智能体",
+      "聊天机器人",
       "工作流",
       "知识库",
-      "插件市场"
+      "多平台接入",
+      "LLM"
     ],
-    "translatedAt": "2026-12-15T14:46:16.263Z"
+    "translatedAt": "2026-12-22T23:56:25.822Z"
   },
   "AprilNEA/AChat": {
     "positioning": "面向企业与团队的开源自托管 AI 对话协作平台",
@@ -1657,28 +1658,27 @@
     "translatedAt": "2026-10-21T17:36:06.317Z"
   },
   "jesseduffield/lazygit": {
-    "positioning": "终端里的 Git 图形界面，让复杂 Git 操作变简单",
-    "summary": "Lazygit 是一个用 Go 编写的终端 Git 界面，无需离开终端即可完成暂存、提交、分支管理等日常操作。它把交互式 rebase、cherry-pick、bisect 等繁琐操作简化为按键交互，还支持按行暂存、自定义补丁、worktree 和撤销重做等功能。",
+    "positioning": "终端里的 Git 可视化界面，让复杂操作变简单",
+    "summary": "lazygit 是一个基于终端的 Git 图形界面，通过键盘快捷键即可完成暂存、提交、交互式 rebase、cherry-pick、bisect 等操作。它把原本繁琐的 Git 命令转化为直观的面板交互，支持按行暂存、撤销重做、自定义命令、worktree 多分支并行等功能，大幅降低日常 Git 操作的门槛。",
     "scenarios": [
-      "在终端中高效管理 Git 仓库",
       "交互式 rebase 整理提交历史",
-      "按行暂存文件的部分改动",
-      "SSH 远程服务器上的 Git 操作",
-      "二分查找定位引入问题的提交"
+      "按代码块或单行精细暂存",
+      "在远程服务器上管理 Git 仓库",
+      "二分查找引入 bug 的提交",
+      "减少 Git 命令记忆负担"
     ],
-    "quickStart": "brew install lazygit\ngo install github.com/jesseduffield/lazygit@latest\nlazygit",
+    "quickStart": "brew install lazygit\ngo install github.com/jesseduffield/lazygit@latest\ncurl -fsSL https://raw.githubusercontent.com/jesseduffield/lazygit/HEAD/install.sh | sh\nlazygit",
     "categories": [
-      "CLI工具",
-      "效率工具"
+      "CLI工具"
     ],
     "tags": [
       "Git",
-      "终端",
-      "命令行",
+      "终端界面",
       "版本控制",
+      "命令行工具",
       "开发者工具"
     ],
-    "translatedAt": "2026-12-15T14:46:18.413Z"
+    "translatedAt": "2026-12-22T23:56:23.463Z"
   },
   "tbxark/ChatGPT-Telegram-Workers": {
     "positioning": "无服务器部署的 ChatGPT Telegram 机器人",
@@ -2936,14 +2936,14 @@
     "translatedAt": "2026-12-02T15:44:48.939Z"
   },
   "iAmCorey/Wake": {
-    "positioning": "汇聚所有 AI 编程代理会话，可搜索可续聊的桌面应用",
-    "summary": "Wake 是用 Rust + GPUI 构建的原生桌面应用，把机器上散落在各处的 AI 编程代理会话（Claude Code、Codex、Cursor 等二十多种）集中到一处，按代理和项目分组，支持标题与全文搜索、完整对话回放和一键在终端续聊。数据全程只读、完全本地处理，并附带 MCP 服务和 CLI，可供其他代理检索历史上下文。",
+    "positioning": "一处浏览、搜索并恢复所有 AI 代理会话的桌面应用",
+    "summary": "Wake 是一款用 Rust + GPUI 构建的原生桌面应用，把散落在 ~/.claude、~/.codex 等目录里的各类 AI 编程代理会话聚合到一处，支持全文搜索、完整回看和一键在终端恢复会话。它以只读方式访问本地数据、无后台网络请求，并提供 MCP 服务器与 CLI，让任何代理都能检索历史会话。支持 Claude Code、Codex、Cursor 等 30 余种代理，macOS 优先，Linux 和 Windows 为实验性支持。",
     "scenarios": [
-      "集中浏览历史 AI 代理会话",
-      "跨项目全文搜索对话内容",
-      "一键在终端恢复上次工作",
-      "让新会话接续之前进度",
-      "清理占磁盘的旧会话记录"
+      "集中管理多个 AI 代理的会话记录",
+      "全文检索历史对话与记忆文件",
+      "在终端一键恢复之前的会话",
+      "让新会话自动继承项目上下文",
+      "清理占用磁盘的旧会话数据"
     ],
     "quickStart": "git clone https://github.com/iAmCorey/Wake && cd Wake\nscripts/make-app.sh\nopen dist/Wake.app",
     "categories": [
@@ -2953,12 +2953,12 @@
     "tags": [
       "AI代理",
       "会话管理",
-      "全文搜索",
       "桌面应用",
-      "Rust",
-      "MCP"
+      "全文搜索",
+      "MCP",
+      "Rust"
     ],
-    "translatedAt": "2026-12-15T14:46:03.006Z"
+    "translatedAt": "2026-12-22T23:56:06.405Z"
   },
   "DietrichGebert/ponytail": {
     "positioning": "让 AI 编程代理像最'懒'的资深工程师，只写必要代码",
@@ -3394,16 +3394,16 @@
     "translatedAt": "2026-11-14T23:13:42.375Z"
   },
   "AIsouler/MyClash": {
-    "positioning": "Mihomo 覆写脚本与配置，精准分流且无 DNS 泄露",
-    "summary": "基于 Mihomo 内核的覆写脚本与配置文件，内置 AI、YouTube、Telegram、Netflix 等常用分流策略组，并自动识别地区节点、按倍率分类生成策略组。核心特色是自动处理机场私有 DNS 与节点域名 hosts 映射导致的解析问题，DNS 配置与路由规则配套设计以避免 DNS 泄露。同时适配 mihomo 与 Concord（FlClash 新内核）两套内核，提供全量版与精简版配置。",
+    "positioning": "Mihomo 覆写脚本与配置，无 DNS 泄露、精准分流",
+    "summary": "提供适配 mihomo 与 Concord（FlClash 新内核）两套内核的覆写脚本和配置文件，内置 AI、YouTube、Telegram 等常用分流策略组，并按节点地区自动生成策略组。核心特色是自动提取机场私有 DNS 并处理节点域名 hosts 映射，解决覆写后节点无法解析的问题，同时通过 DNS 配置与路由规则配套设计避免 DNS 泄露。采用 cn-ip 直连兜底与 rule-set 按需加载，分流精准且配置轻量，提供全量版与精简版可选。",
     "scenarios": [
-      "机场订阅覆写与分流优化",
-      "解决私有 DNS 节点解析问题",
-      "规避 DNS 泄露的代理配置",
-      "按地区与倍率自动分组节点",
-      "FlClash 新内核 Concord 适配"
+      "机场私有 DNS 导致节点解析失败",
+      "需要精准的国内外流量分流",
+      "代理使用中防止 DNS 泄露",
+      "多地区节点自动分组管理",
+      "FlClash 新内核配置适配"
     ],
-    "quickStart": "https://raw.githubusercontent.com/AIsouler/MyClash/main/Script/mihomoScript.js\nhttps://raw.githubusercontent.com/AIsouler/MyClash/main/Config/mihomoConfig.yaml",
+    "quickStart": "https://raw.githubusercontent.com/AIsouler/MyClash/main/Script/mihomoScript.js\nhttps://raw.githubusercontent.com/AIsouler/MyClash/main/Script/mihomoScriptLite.js",
     "categories": [
       "安全隐私",
       "效率工具"
@@ -3411,11 +3411,12 @@
     "tags": [
       "Clash",
       "Mihomo",
-      "代理配置",
+      "覆写脚本",
+      "分流规则",
       "DNS防泄露",
-      "分流规则"
+      "代理配置"
     ],
-    "translatedAt": "2026-12-15T14:46:01.183Z"
+    "translatedAt": "2026-12-22T23:55:57.947Z"
   },
   "zjp1997720/wechat-radar": {
     "positioning": "本地优先的微信群聊情报看板，把群消息变成每日情报",
@@ -4226,29 +4227,29 @@
     "translatedAt": "2026-10-27T23:03:53.063Z"
   },
   "jackwener/OpenCLI": {
-    "positioning": "把任意网站变成 CLI 命令，让 AI 代理复用已登录 Chrome 自动化",
-    "summary": "OpenCLI 是面向 AI 代理的通用浏览器自动化 CLI，内置 170+ 站点适配器（B 站、知乎、小红书、Reddit、Twitter 等），一条命令即可读取热榜、搜索、下载内容。它通过浏览器桥接扩展复用已登录的 Chrome 会话，无需导出 Cookie，也不产生额外 LLM token 开销。配合 opencli-browser 技能，Claude Code、Cursor 等 AI 代理可直接导航、点击、填表、提取任意页面，并可用配套技能端到端编写新适配器。",
+    "positioning": "把任意网站变成 CLI 命令，让 AI 代理驱动已登录 Chrome",
+    "summary": "OpenCLI 是面向 AI 代理的通用浏览器自动化 CLI，内置 170+ 站点适配器（Bilibili、知乎、小红书、Twitter、Reddit 等），直接复用已登录的 Chrome 会话，无需导出 Cookie 或消耗内置 LLM token。除站点适配器外，还提供导航、点击、填表、提取等浏览器原语，通过安装技能可让 Claude Code、Cursor 等代理以自然语言操作任意网页。命令默认输出结构化 JSON，便于脚本与 LLM 消费。",
     "scenarios": [
-      "让 AI 代理操控已登录浏览器",
-      "命令行抓取热榜与站点数据",
-      "下载各平台图片视频文章",
-      "自动化网页表单与日常操作",
-      "为站点编写自定义适配器"
+      "命令行抓取已登录站点数据",
+      "让 AI 代理代操作网页任务",
+      "批量下载社交媒体媒体内容",
+      "为新站点编写自定义适配器",
+      "脚本与 CI 中自动化网页流程"
     ],
-    "quickStart": "npm install -g @jackwener/opencli\nnpx skills add jackwener/opencli\nopencli doctor\nopencli list\nopencli hackernews top --limit 5",
+    "quickStart": "npm install -g @jackwener/opencli\nopencli doctor\nopencli list\nnpx skills add jackwener/opencli",
     "categories": [
-      "人工智能",
-      "CLI工具"
+      "CLI工具",
+      "人工智能"
     ],
     "tags": [
       "浏览器自动化",
       "AI代理",
-      "命令行工具",
-      "Chrome扩展",
+      "CLI",
       "网页抓取",
-      "MCP"
+      "MCP",
+      "Chrome扩展"
     ],
-    "translatedAt": "2026-12-15T14:46:05.919Z"
+    "translatedAt": "2026-12-22T23:55:58.811Z"
   },
   "daeuniverse/dae": {
     "positioning": "基于 eBPF 的 Linux 高性能透明代理分流方案",
@@ -4422,29 +4423,29 @@
     "translatedAt": "2026-10-30T23:06:41.947Z"
   },
   "himomohi/AirTranslate": {
-    "positioning": "macOS 实时音频字幕与翻译应用，本地优先保护隐私",
-    "summary": "AirTranslate 可捕获 Mac 系统音频或麦克风输入，实时转写并翻译，支持会议、视频、讲座、访谈和直播场景。默认使用 Apple 本地语音识别与翻译框架，可选 Cohere、Hy-MT2 等本地模型或 OpenAI、Gemini 等云端引擎，字幕可悬浮在其他应用上方。API 密钥存于 macOS 钥匙串，本地模式下音频与文本不离开设备。",
+    "positioning": "为 Mac 系统音频提供实时字幕与翻译的开源工具",
+    "summary": "AirTranslate 是一款开源 macOS 应用，可捕获系统正在播放的音频，实时转写并翻译成目标语言，字幕还能悬浮显示在其他应用之上。默认 Apple Mode 完全本地运行、无需 API 密钥，音频与文本留在本机；也可选配 OpenAI、Gemini、Azure、Qwen 等云端引擎。支持语音识别、悬浮字幕样式定制、转写记录保存与 VoiceOver 无障碍访问。",
     "scenarios": [
-      "会议实时字幕与翻译",
-      "观看外语视频配悬浮字幕",
-      "在线讲座课程实时转写",
-      "访谈直播内容翻译",
-      "外语播客收听辅助"
+      "外语会议实时字幕翻译",
+      "观看无中文字幕的外语视频",
+      "网课与讲座实时转写",
+      "采访与直播内容翻译",
+      "多语言播客语音转文字"
     ],
     "quickStart": "./script/build_and_run.sh\n./script/build_and_run.sh --verify\nswift test",
     "categories": [
-      "效率工具",
-      "人工智能"
+      "人工智能",
+      "效率工具"
     ],
     "tags": [
       "macOS",
       "实时字幕",
-      "语音翻译",
+      "翻译",
       "语音识别",
       "悬浮字幕",
-      "隐私优先"
+      "本地优先"
     ],
-    "translatedAt": "2026-12-15T14:46:02.752Z"
+    "translatedAt": "2026-12-22T23:56:01.337Z"
   },
   "colbymchenry/codegraph": {
     "positioning": "本地代码知识图谱，让AI代理一次调用获取精准上下文",
@@ -6998,14 +6999,14 @@
     "translatedAt": "2026-11-21T23:53:42.246Z"
   },
   "hesreallyhim/awesome-claude-code": {
-    "positioning": "精选 Claude Code 优质资源合集，助你玩转 AI 编程",
-    "summary": "这是一个人工精选的 Claude Code 资源合集，收录了官方指南、技能（Skills）、子代理、状态栏工具、插件、安全防护、可观测性等各领域的优质项目。列表按主题分类整理，覆盖从入门学习到高级工作流编排的完整生态，适合新手和资深用户。每个条目附有维护者、活跃度和许可证等徽章信息，便于快速判断资源质量。",
+    "positioning": "Claude Code 精选资源清单，汇集技能、插件与工作流",
+    "summary": "由社区人工精选的 Claude Code 资源合集，收录技能、插件、状态栏工具、智能体编排、安全防护与可观测性方案等，按场景分类并附简评。内容覆盖官方文档到第三方实践，兼顾新手入门与进阶工作流，强调代码质量、安全性与原创性。",
     "scenarios": [
-      "寻找 Claude Code 插件与技能",
-      "系统学习 AI 编程最佳实践",
-      "搭建多代理协作工作流",
-      "监控代理会话与成本用量",
-      "了解 Claude Code 生态全貌"
+      "查找 Claude Code 技能与插件",
+      "入门学习 AI 编程代理",
+      "搭建自定义开发工作流",
+      "调研智能体编排模式",
+      "选型安全与监控工具"
     ],
     "quickStart": "见 README",
     "categories": [
@@ -7014,13 +7015,12 @@
     ],
     "tags": [
       "Claude Code",
+      "精选清单",
       "AI编程",
-      "资源清单",
-      "Anthropic",
-      "编码助手",
-      "Agent技能"
+      "智能体",
+      "技能插件"
     ],
-    "translatedAt": "2026-12-12T10:13:47.145Z"
+    "translatedAt": "2026-12-22T23:56:12.379Z"
   },
   "SuperClaude-Org/SuperClaude_Framework": {
     "positioning": "增强 Claude Code 的配置框架，提供结构化开发命令与智能代理",
@@ -7047,55 +7047,53 @@
     "translatedAt": "2026-11-28T02:04:52.814Z"
   },
   "wshobson/agents": {
-    "positioning": "一次编写、多端适配的 AI 编程助手插件与技能库",
-    "summary": "为 Claude Code、Codex CLI、Cursor、OpenCode、GitHub Copilot 等七款 AI 编程工具提供统一的插件、智能体、技能与命令集合。所有组件用 Markdown 按同一格式编写一次，由适配器自动生成各工具所需格式，并通过 CI 校验和评测保证质量。内置 94 个插件、199 个智能体、186 个技能和 103 个命令，覆盖 Python/JavaScript 开发、代码审查、测试、安全扫描等领域。",
+    "positioning": "面向主流 AI 编程工具的插件与代理合集，一次编写多端适配",
+    "summary": "为 Claude Code、Codex CLI、Cursor、OpenCode、GitHub Copilot 等 7 款 AI 编程工具提供统一的插件、代理、技能与命令库。收录 93 个插件、199 个代理、185 个技能和 103 个命令，覆盖 Python/JavaScript 开发、代码审查、测试与安全等场景。组件用 Markdown 编写一次，由适配器自动生成各工具所需格式，并通过 CI 验证与评测保证质量。",
     "scenarios": [
-      "为 Claude Code 安装开发插件",
-      "跨多种 AI 编程工具复用技能",
-      "Python/JS 项目开发辅助",
-      "代码审查与安全扫描",
-      "统一团队 AI 编程工作流"
+      "Python 与 Django/FastAPI 开发",
+      "JavaScript/TypeScript 项目搭建",
+      "代码审查与调试辅助",
+      "安全扫描与依赖检查",
+      "多 AI 编程工具统一配置"
     ],
-    "quickStart": "/plugin marketplace add wshobson/agents\n/plugin install python-development@claude-code-workflows\ngh skill install wshobson/agents python-testing-patterns\nnpx skills add wshobson/agents --skill python-testing-patterns\nmake install-opencode\nmake install-copilot",
+    "quickStart": "/plugin marketplace add wshobson/agents\n/plugin install python-development@claude-code-workflows\ngh skill install wshobson/agents python-testing-patterns\nnpx skills add wshobson/agents --skill python-testing-patterns",
     "categories": [
       "人工智能",
       "效率工具"
     ],
     "tags": [
-      "AI编程",
-      "Claude Code",
-      "智能体",
+      "AI代理",
+      "编程助手",
       "插件市场",
-      "技能库",
-      "Cursor"
+      "代码审查",
+      "自动化测试",
+      "Claude Code"
     ],
-    "translatedAt": "2026-12-13T08:03:50.141Z"
+    "translatedAt": "2026-12-22T23:56:11.207Z"
   },
   "EasyTier/EasyTier": {
-    "positioning": "基于 Rust 的去中心化 Mesh VPN，支持 WireGuard",
-    "summary": "EasyTier 是一个用 Rust 编写的简单、安全的去中心化虚拟组网工具，节点间无需中心服务即可互联。它支持高效 NAT 穿透、子网代理共享、智能选路，并提供 Web、客户端和命令行多种操作方式。全链路零拷贝设计配合 AES-GCM 或 WireGuard 加密，兼顾性能与安全。",
+    "positioning": "基于 Rust 的去中心化 Mesh VPN，支持 NAT 穿透组网",
+    "summary": "EasyTier 是一个用 Rust 编写的去中心化虚拟组网（VPN）工具，节点平等互联，无需中心服务器即可组建虚拟局域网。它支持高效 NAT 穿透、子网代理、智能路由，提供 AES-GCM 和 WireGuard 加密，并覆盖 Windows、macOS、Linux、Android 等多平台，可通过 Web、客户端或命令行管理。",
     "scenarios": [
-      "异地设备组网互联",
-      "无公网 IP 环境 P2P 直连",
-      "手机经 WireGuard 接入虚拟网",
-      "将内网子网共享给其他节点",
-      "高丢包网络下优化传输"
+      "异地设备组建虚拟局域网",
+      "远程访问家庭或公司内网",
+      "无公网 IP 的设备互联",
+      "通过子网代理共享内网段",
+      "iOS/Android 经 WireGuard 接入"
     ],
-    "quickStart": "curl -fsSL \"https://github.com/EasyTier/EasyTier/blob/main/script/install.sh?raw=true\" | sudo bash -s install\nbrew tap brewforge/chinese\nbrew install --cask easytier-gui\ncargo install --git https://github.com/EasyTier/EasyTier.git easytier\nsudo easytier-core -i 10.144.144.1",
+    "quickStart": "curl -fsSL \"https://github.com/EasyTier/EasyTier/blob/main/script/install.sh?raw=true\" | sudo bash -s install\nirm \"https://github.com/EasyTier/EasyTier/blob/main/script/install.ps1?raw=true\" | iex\nbrew tap brewforge/chinese\nbrew install --cask easytier-gui\ncargo install --git https://github.com/EasyTier/EasyTier.git easytier\nsudo easytier-core -d --network-name abc --network-secret abc -p tcp://<SharedNodeIP>:11010",
     "categories": [
-      "自托管服务",
-      "安全隐私"
+      "安全隐私",
+      "自托管服务"
     ],
     "tags": [
-      "虚拟专用网络",
-      "去中心化",
+      "VPN",
+      "P2P组网",
       "NAT穿透",
       "WireGuard",
-      "异地组网",
       "Rust"
     ],
-    "sourceHash": "15e40027f8794a6aaf54fdd73d162551570d32cf11f805c91607c4ed58c5ab04",
-    "translatedAt": "2026-11-15T23:29:09.398Z"
+    "translatedAt": "2026-12-22T23:56:10.706Z"
   },
   "idosal/git-mcp": {
     "positioning": "将任意 GitHub 项目变为 AI 可读文档的远程 MCP 服务器",
@@ -8846,16 +8844,16 @@
     "translatedAt": "2026-11-15T23:29:47.480Z"
   },
   "acmesh-official/acme.sh": {
-    "positioning": "纯 Shell 实现的 ACME 客户端，自动签发续期 SSL 证书",
-    "summary": "acme.sh 是完全用 Unix Shell 编写的 ACME 协议客户端，兼容 Bash、dash 和 sh，无 Python 依赖，也无需 root 权限。它一条命令即可完成证书的申请、续期与部署，支持泛域名、SAN 多域名证书，集成主流 DNS 服务商 API 实现全自动续期。支持 Let's Encrypt、ZeroSSL 等多种 CA，已在数十种操作系统上测试通过，还支持 Docker、IPv6 及后量子 ML-DSA 密钥。",
+    "positioning": "纯 Shell 编写的 ACME 客户端，自动签发续期 SSL/TLS 证书",
+    "summary": "acme.sh 是完全用 Unix Shell 实现的 ACME 协议客户端，支持 Let's Encrypt、ZeroSSL、Google 等多家证书机构，无需 Python 依赖，也不需要 root 权限。它支持泛域名和 SAN 证书，可对接主流 DNS 服务商 API 自动完成验证，并通过 cron 任务每 30 天自动续期，兼容 Bash、dash、sh，覆盖 Linux、BSD、macOS 等数十种系统。",
     "scenarios": [
-      "为 Nginx/Apache 自动签发证书",
-      "泛域名证书申请与管理",
-      "DNS API 全自动续期证书",
-      "无 Python 依赖的轻量环境",
-      "路由器等嵌入式设备签发证书"
+      "为 Nginx/Apache 自动签发 HTTPS 证书",
+      "通过 DNS API 管理泛域名证书",
+      "服务器证书定时自动续期",
+      "无 Python 环境下的轻量证书签发",
+      "路由器与嵌入式设备证书管理"
     ],
-    "quickStart": "curl https://get.acme.sh | sh -s email=my@example.com\nacme.sh --issue -d example.com -w /home/wwwroot/example.com",
+    "quickStart": "curl https://get.acme.sh | sh -s email=my@example.com\ngit clone https://github.com/acmesh-official/acme.sh.git\ncd ./acme.sh\n./acme.sh --install -m my@example.com",
     "categories": [
       "安全隐私",
       "DevOps运维"
@@ -8864,10 +8862,11 @@
       "SSL证书",
       "Let's Encrypt",
       "ACME协议",
-      "自动续期",
-      "Shell"
+      "证书自动化",
+      "Shell脚本",
+      "HTTPS"
     ],
-    "translatedAt": "2026-12-15T14:46:19.179Z"
+    "translatedAt": "2026-12-22T23:56:15.954Z"
   },
   "infrost/DeeplxFile": {
     "positioning": "免费无大小限制的跨平台文件翻译工具",
@@ -9368,27 +9367,27 @@
     "translatedAt": "2026-10-21T17:50:09.829Z"
   },
   "zoriya/Kyoo": {
-    "positioning": "自托管影视媒体服务器，Jellyfin/Plex 的免维护替代方案",
-    "summary": "Kyoo 是一个专注于视频内容的自托管媒体服务器，支持电影、剧集和动漫，可替代 Jellyfin 或 Plex。它主打低维护成本，无需规整文件夹结构、无需手动编辑元数据，命名混乱的媒体也能自动识别刮削。内置动态转码、片头片尾自动检测、离线下载与进度同步、PGS/ASS 等字幕格式支持，并提供 Web、Android、Android TV 及 Chromecast 客户端。",
+    "positioning": "自托管视频媒体服务器，影视库免维护自动刮削",
+    "summary": "Kyoo 是一个专注于电影、剧集和动漫的自托管媒体服务器。它对文件夹结构零要求，文件命名再乱也能自动识别并刮削元数据，几乎无需手动维护。支持硬件加速转码与自适应码率播放、片头片尾自动跳过、离线下载同步进度，客户端覆盖 Web、Android、Android TV 与 Chromecast。",
     "scenarios": [
-      "家庭 NAS 影音库搭建",
-      "替代 Jellyfin/Plex 自建影音服务",
-      "命名混乱媒体自动刮削整理",
-      "多设备离线追剧与进度同步",
-      "Kubernetes 集群部署媒体服务"
+      "搭建家庭影音媒体库",
+      "自建 Netflix 式流媒体平台",
+      "整理命名混乱的本地视频",
+      "安卓电视大屏观影",
+      "多设备离线追剧同步进度"
     ],
-    "quickStart": "见 README",
+    "quickStart": "见 README（安装说明详见 INSTALLING.md，支持 Docker 与 Kubernetes Helm Chart 部署）",
     "categories": [
       "自托管服务"
     ],
     "tags": [
       "媒体服务器",
       "自托管",
-      "影音库",
-      "动态转码",
-      "Jellyfin替代"
+      "影视库",
+      "视频转码",
+      "流媒体"
     ],
-    "translatedAt": "2026-11-27T02:21:14.450Z"
+    "translatedAt": "2026-12-22T23:56:27.038Z"
   },
   "jackfrued/Python-Core-50-Courses": {
     "positioning": "对初学者友好的Python语言基础教程，50课从零上手",
@@ -9764,15 +9763,16 @@
     "translatedAt": "2026-11-14T00:27:45.017Z"
   },
   "MauriceNino/dashdot": {
-    "positioning": "现代简洁的服务器监控仪表盘，适合小型私有服务器",
-    "summary": "dash. 是一款采用玻璃拟态设计风格的现代化服务器仪表盘，基于 Node.js 与 React 构建，提供深色和浅色两种主题。它面向小型 VPS 和私人服务器，通过 Docker 即可快速部署，并支持 YAML 配置文件灵活自定义。",
+    "positioning": "现代毛玻璃风格的服务器监控仪表盘",
+    "summary": "Dashdot 是一个开源服务器仪表盘，采用玻璃拟态设计，适合小型 VPS 和私人服务器。它实时展示服务器的运行状态，支持 Docker 一键部署，兼容 AMD64 和 ARM 设备，并提供暗色与亮色两种主题。",
     "scenarios": [
-      "个人 VPS 资源监控",
-      "家庭服务器状态面板",
-      "小型私有服务器可视化",
-      "自托管服务运行监测"
+      "家用服务器状态监控",
+      "小型 VPS 运行监测",
+      "自托管服务管理面板",
+      "个人 NAS 状态展示",
+      "家庭实验室监控"
     ],
-    "quickStart": "docker container run -it \\\n  -p 80:3001 \\\n  -v /:/mnt/host:ro \\\n  -v ./config:/app/config \\\n  --privileged \\\n  mauricenino/dashdot",
+    "quickStart": "docker container run -it \\\n  -p 80:3001 \\\n  -v ./config:/app/config \\\n  --privileged \\\n  --pid host \\\n  mauricenino/dashdot",
     "categories": [
       "自托管服务",
       "DevOps运维"
@@ -9781,11 +9781,11 @@
       "服务器监控",
       "仪表盘",
       "Docker",
-      "玻璃拟态",
-      "React",
-      "自托管"
+      "毛玻璃设计",
+      "自托管",
+      "React"
     ],
-    "translatedAt": "2026-12-15T14:46:13.990Z"
+    "translatedAt": "2026-12-22T23:56:15.426Z"
   },
   "cooderl/wewe-rss": {
     "positioning": "基于微信读书的微信公众号RSS生成服务，支持私有化部署",
@@ -12074,14 +12074,14 @@
     "translatedAt": "2026-11-12T01:43:30.934Z"
   },
   "DIYgod/RSSHub": {
-    "positioning": "万物皆可 RSS 的开源信息聚合生成器",
-    "summary": "RSSHub 是全球最大的 RSS 网络，由 5000 多个实例组成，可将社交媒体、视频、播客、论坛等各类网站内容生成 RSS 订阅源。社区持续维护数千条路由，覆盖微博、B站、知乎、Twitter、YouTube 等主流平台，并支持通过 Docker 等方式自托管部署。",
+    "positioning": "万物皆可 RSS 的开源订阅源生成器",
+    "summary": "RSSHub 是全球最大的 RSS 网络，由 5000 多个实例组成，可将微博、B站、Twitter、YouTube、播客等各类网站内容聚合为标准 RSS 订阅源。社区活跃、路由丰富，并配套 RSSHub Radar、RSSBud 等周边工具，方便快速发现和订阅内容。",
     "scenarios": [
-      "订阅无 RSS 功能的网站",
+      "为无 RSS 的网站生成订阅源",
       "聚合社交媒体动态更新",
-      "搭建个人自托管 RSS 服务",
-      "配合 RSS 阅读器集中阅读",
-      "追踪播客与视频平台更新"
+      "自托管私有 RSS 服务",
+      "搭配 RSS 阅读器集中阅读",
+      "监控网站内容变化"
     ],
     "quickStart": "见 README",
     "categories": [
@@ -12090,12 +12090,12 @@
     ],
     "tags": [
       "RSS",
-      "信息聚合",
-      "订阅源",
+      "内容聚合",
       "自托管",
-      "开源社区"
+      "订阅工具",
+      "社交媒体"
     ],
-    "translatedAt": "2026-12-15T14:46:25.225Z"
+    "translatedAt": "2026-12-22T23:56:37.352Z"
   },
   "zas023/JdBuyer": {
     "positioning": "京东缺货商品库存监听与自动下单助手",
@@ -14981,29 +14981,28 @@
     "translatedAt": "2026-10-21T17:57:43.016Z"
   },
   "nicolargo/glances": {
-    "positioning": "跨平台实时系统监控工具，top/htop 的替代品",
-    "summary": "Glances 是用 Python 编写的开源跨平台系统监控工具，实时展示 CPU、内存、磁盘、网络、传感器、GPU、进程以及 Docker/Podman 等容器的运行状态。它支持终端界面、Web 界面、RESTful API 和客户端/服务器远程监控等多种模式，还能将统计数据导出到 InfluxDB、Prometheus 等众多外部服务，并内置 MCP 服务器供 AI 助手直接查询。",
+    "positioning": "跨平台系统监控工具，终端与网页实时掌控系统状态",
+    "summary": "Glances 是一个开源跨平台系统监控工具，实时展示 CPU、内存、磁盘、网络、传感器、GPU 及进程等指标，并支持 Docker、Podman 等容器与虚拟机监控。它提供终端界面、Web 界面、客户端/服务器模式和 RESTful API，还能将数据导出到 InfluxDB、Prometheus 等多种服务。内置 MCP 服务器，AI 助手可直接查询系统状态。",
     "scenarios": [
-      "本地终端实时性能监控",
-      "远程监控多台服务器",
-      "Docker 容器资源监控",
-      "监控数据导出到时序数据库",
-      "AI 助手接入查询系统状态"
+      "服务器性能实时监控",
+      "本地开发机资源查看",
+      "容器与虚拟机监控",
+      "远程多机集中监控",
+      "监控数据导出到时序库"
     ],
-    "quickStart": "pip install 'glances[all]'\npipx install 'glances[all]'\nuvx glances\nglances\nglances -s",
+    "quickStart": "pip install 'glances[all]'\npipx install 'glances[all]'\nuvx glances\ndocker run --rm -e TZ=\"${TZ}\" -v /var/run/docker.sock:/var/run/docker.sock:ro -v /run/user/1000/podman/podman.sock:/run/user/1000/podman/podman.sock:ro --pid host --network host -it nicolargo/glances:latest-full",
     "categories": [
       "CLI工具",
       "DevOps运维"
     ],
     "tags": [
       "系统监控",
-      "跨平台",
       "命令行工具",
-      "容器监控",
-      "Python",
-      "性能分析"
+      "跨平台",
+      "REST API",
+      "容器监控"
     ],
-    "translatedAt": "2026-12-15T14:46:34.684Z"
+    "translatedAt": "2026-12-22T23:56:38.018Z"
   },
   "PlexPt/awesome-chatgpt-prompts-zh": {
     "positioning": "面向中文用户的 ChatGPT 提示词指南，帮助快速套用对话模板。",
@@ -15549,29 +15548,29 @@
     "translatedAt": "2026-12-18T22:58:17.185Z"
   },
   "KnowifyLab/Understand-Anything": {
-    "positioning": "将代码库转为可交互知识图谱的 AI 编程助手插件",
-    "summary": "Understand Anything 是一款支持 Claude Code、Codex、Cursor 等多平台的插件，通过 Tree-sitter 静态分析与多智能体流水线，把代码库解析为包含文件、函数、类和依赖关系的知识图谱，并提供可搜索、可点击的可视化仪表盘。支持增量更新、变更影响分析、业务域梳理和新人入职引导，图谱以 JSON 形式提交即可供团队共享查看。",
+    "positioning": "把代码库变成可探索、可提问的交互式知识图谱",
+    "summary": "Understand Anything 是一个 Claude Code 插件，通过多智能体管道结合 Tree-sitter 静态分析与 LLM 语义理解，将项目中的文件、函数、类和依赖构建为知识图谱，并提供交互式仪表盘。支持架构分层可视化、引导式学习路径、改动影响分析和增量更新，兼容 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等十余个 AI 编程平台。图谱为纯 JSON，可提交仓库供团队复用，还能分析 LLM Wiki 知识库并生成业务领域视图。",
     "scenarios": [
-      "新成员快速理解大型代码库",
-      "梳理系统架构与业务流程",
-      "评估代码变更影响范围",
-      "知识库文档图谱化探索",
-      "生成新人入职引导指南"
+      "新成员快速理解陌生代码库",
+      "接手大型项目的架构梳理",
+      "提交前评估改动影响范围",
+      "团队代码评审与新人入职培训",
+      "知识库 Wiki 转为可视化图谱"
     ],
-    "quickStart": "/plugin marketplace add KnowifyLab/Understand-Anything\n/plugin install understand-anything\n/understand\n/understand-dashboard",
+    "quickStart": "/plugin marketplace add KnowifyLab/Understand-Anything\n/plugin install understand-anything\n/understand\n/understand-dashboard\ncurl -fsSL https://raw.githubusercontent.com/KnowifyLab/Understand-Anything/main/install.sh | bash",
     "categories": [
       "人工智能",
-      "数据可视化"
+      "效率工具"
     ],
     "tags": [
       "知识图谱",
       "代码分析",
       "AI编程",
-      "Claude Code",
-      "开发者工具",
-      "可视化"
+      "架构可视化",
+      "多平台插件",
+      "入职培训"
     ],
-    "translatedAt": "2026-12-15T14:45:59.558Z"
+    "translatedAt": "2026-12-22T23:56:04.644Z"
   },
   "LewisOrton/tailremote": {
     "positioning": "极轻量远程桌面主机，浏览器直连超低延迟串流屏幕",
@@ -15696,5 +15695,200 @@
       "公众号排版"
     ],
     "translatedAt": "2026-12-22T01:44:23.693Z"
+  },
+  "trycua/cua": {
+    "positioning": "让 AI 智能体操控桌面与浏览器的开源自动化框架及基准",
+    "summary": "Cua 核心的 Cua Driver 让任意智能体通过 CLI、MCP 或类型化 SDK 检查并操作 macOS、Windows、Linux 上的原生应用与浏览器，且支持后台操作不抢占用户焦点。项目还包含 Apple Silicon 上的 Lume 虚拟机管理、跨系统沙箱 SDK、Cua Bench 评测与训练轨迹导出，以及可平滑扩展的云端专用 macOS 环境，覆盖从本地自动化到规模化训练评估的完整链路。",
+    "scenarios": [
+      "AI 代理自动化操作桌面应用",
+      "构建计算机使用智能体评测基准",
+      "Apple Silicon 上管理 macOS 虚拟机",
+      "生成强化学习训练轨迹数据",
+      "通过 MCP 为编码智能体接入桌面"
+    ],
+    "quickStart": "/bin/bash -c \"$(curl -fsSL https://cua.ai/driver/install.sh)\"\nirm https://cua.ai/driver/install.ps1 | iex",
+    "categories": [
+      "人工智能",
+      "CLI工具"
+    ],
+    "tags": [
+      "智能体",
+      "桌面自动化",
+      "计算机使用",
+      "虚拟机",
+      "MCP",
+      "基准测试"
+    ],
+    "translatedAt": "2026-12-22T23:55:45.928Z"
+  },
+  "CopilotKit/openfuse": {
+    "positioning": "带浏览器、终端和文件的个人智能体，任务可持续运行",
+    "summary": "基于 CopilotKit 与 AG-UI 构建的开源个人智能体应用，配备持久化 Chromium 浏览器、隔离 Linux 终端和文件工作区，支持 iOS、Android 与 Web。具备持久化任务计划、页面变化与价格监控、Gmail 与日历处理、PDF 表单填写及消费分析等能力。注意：该项目已停止维护，官方已将其并入 OpenBot 作为皮肤。",
+    "scenarios": [
+      "自动浏览网页并总结内容",
+      "监控页面变化与价格阈值",
+      "邮件与日历智能处理",
+      "表单填写与 PDF 文档处理",
+      "交易数据分析与消费追踪"
+    ],
+    "quickStart": "git clone https://github.com/CopilotKit/openfuse.git openfuse\ncd openfuse\npnpm install --frozen-lockfile\ncp .env.example .env\nnpx copilotkit@latest login\nnpx copilotkit@latest project select\npnpm dev\npnpm dev:web",
+    "categories": [
+      "人工智能",
+      "效率工具"
+    ],
+    "tags": [
+      "AI智能体",
+      "个人助理",
+      "浏览器自动化",
+      "任务持久化",
+      "跨平台应用"
+    ],
+    "translatedAt": "2026-12-22T23:55:47.656Z"
+  },
+  "mater1996/travel-planning": {
+    "positioning": "Codex 旅行规划插件，整合多源数据生成带来源行程页",
+    "summary": "面向 Codex 的旅行研究与行程交付插件：先给出多个路线方案供用户确认，再按需查询地图、交通、住宿、天气和社区体验，最后生成带来源的 itinerary.json 与可独立打开的响应式 itinerary.html。数据源涵盖高德、飞猪、飞常准、小红书、OpenStreetMap 和 Open-Meteo，按需配置且支持降级。插件只做只读查询，不代订不付款，动态信息以查询时点快照为准。",
+    "scenarios": [
+      "规划多日自由行行程",
+      "比较城市间交通出行路线",
+      "查询航班火车酒店信息",
+      "搜索目的地近期玩法与避坑",
+      "生成可分享的行程网页"
+    ],
+    "quickStart": "cd /absolute/path/to/travel-planning\ncodex plugin marketplace add \"$PWD\" --json\ncodex plugin add travel-planning@local --json\ncodex plugin list",
+    "categories": [
+      "人工智能",
+      "效率工具"
+    ],
+    "tags": [
+      "旅行规划",
+      "Codex插件",
+      "MCP",
+      "多数据源",
+      "行程生成"
+    ],
+    "translatedAt": "2026-12-22T23:55:49.579Z"
+  },
+  "RayrenSX/iPhoneMirror": {
+    "positioning": "Windows 开源的 iPhone/iPad 投屏控制工具",
+    "summary": "通过 USB 或局域网 AirPlay 将 iPhone/iPad 画面与系统音频镜像到 Windows，支持多设备会话和鼠标键盘控制。可截图、录屏，并通过 RTMP/SRT/WHIP 推流或接入 OBS 与虚拟摄像头。媒体全程本地处理，无云端中继，内置独立驱动管理器。",
+    "scenarios": [
+      "手机画面投到电脑桌面演示",
+      "多台设备同时投屏管理",
+      "键鼠操控手机游戏与应用",
+      "录制直播手机屏幕内容",
+      "OBS 无缝接入手机画面"
+    ],
+    "quickStart": "git clone https://github.com/RayrenSX/iPhoneMirror.git\ncd iPhoneMirror\n./build.ps1 -Configuration Release",
+    "categories": [
+      "效率工具"
+    ],
+    "tags": [
+      "iPhone投屏",
+      "屏幕镜像",
+      "AirPlay",
+      "键鼠控制",
+      "OBS推流",
+      "Windows"
+    ],
+    "translatedAt": "2026-12-22T23:55:50.052Z"
+  },
+  "joeseesun/capwise": {
+    "positioning": "免费开源录屏与 AI 剪辑工作台，录完自动出双语字幕",
+    "summary": "灵录 Capwise 是基于 Rust 与 GPUI 构建的原生录屏剪辑工具，支持整屏、窗口或区域录制，停止录制即可自动听写、校对并翻译成双语字幕，还能按文字剪掉说错的片段。集成配音、配乐、贴纸、封面工坊与提词器，并提供 CLI 批量导出课程视频。基础录制、编辑与导出免费，无需注册。",
+    "scenarios": [
+      "录制软件教程与产品演示",
+      "在线课程视频批量剪辑导出",
+      "给视频生成双语字幕",
+      "录制配音讲解与口播视频",
+      "为多平台制作视频封面"
+    ],
+    "quickStart": "brew install --cask joeseesun/tap/capwise",
+    "categories": [
+      "效率工具",
+      "人工智能"
+    ],
+    "tags": [
+      "录屏",
+      "视频剪辑",
+      "双语字幕",
+      "AI剪辑",
+      "配音",
+      "提词器"
+    ],
+    "translatedAt": "2026-12-22T23:55:51.355Z"
+  },
+  "GeminiLight/SocialCoach": {
+    "positioning": "AI 情商教练，通过真实情境对练提升社交沟通能力",
+    "summary": "SocialCoach 是一款 AI 情商教练应用，提供覆盖职场、家庭、学校等 7 类情境的 63 个角色扮演场景，帮你练习谈加薪、拒绝加班、设立边界等难开口的对话。教练反馈基于你的原话复盘，并根据 34 项技能的熟练度推荐个性化练习路径。支持 3D 实景练习、中英双语、自带模型密钥（BYOK）与自部署，练习记录保存在浏览器中。",
+    "scenarios": [
+      "练习谈加薪、拒绝加班等职场对话",
+      "与伴侣、父母沟通家庭分歧",
+      "设立边界，如请朋友还钱",
+      "自部署为个人社交技能训练工具",
+      "社交情绪学习（SEL）教学参考"
+    ],
+    "quickStart": "git clone https://github.com/GeminiLight/SocialCoach.git\ncd SocialCoach/app\npnpm install\ncp .env.example .env.local\npnpm dev",
+    "categories": [
+      "人工智能",
+      "学习资源"
+    ],
+    "tags": [
+      "AI教练",
+      "社交技能",
+      "角色扮演",
+      "情商训练",
+      "个性化学习",
+      "自托管"
+    ],
+    "translatedAt": "2026-12-22T23:56:07.316Z"
+  },
+  "aitvbee/tvbee-sender": {
+    "positioning": "1.4MB 极轻 Android TV 装机与远程推送客户端",
+    "summary": "TVBee 助手是一款纯原生 Kotlin 编写的 Android TV 装机工具，安装包仅 1.4 MB，零 AndroidX、零 WebView、零广告免登录。电视端输入 4 位口令即可一键装齐整套常用应用，也可通过 6 位推送码让家人用手机浏览器远程推送软件。兼容 Android 4.4 至 15+ 的电视、盒子与投影，支持 ADB 静默安装与 SHA-256、签名双重校验，客户端源码公开可审计。",
+    "scenarios": [
+      "给新电视一键装齐常用软件",
+      "异地帮父母远程安装电视应用",
+      "老旧安卓盒子焕新装应用",
+      "U 盘离线安装本地 APK",
+      "电视端拼音搜索安装应用"
+    ],
+    "quickStart": "git clone https://github.com/aitvbee/tvbee-sender.git\ncd tvbee-sender/android\ngradle :app:assembleDebug",
+    "categories": [
+      "移动开发",
+      "效率工具"
+    ],
+    "tags": [
+      "Android TV",
+      "电视装机",
+      "远程推送",
+      "Kotlin",
+      "电视盒子"
+    ],
+    "translatedAt": "2026-12-22T23:56:08.432Z"
+  },
+  "CopilotKit/OpenDots": {
+    "positioning": "持久化 AI 智能体工作区模板，跨文本、通话与 Slack 协作",
+    "summary": "OpenDots 是一个开源 AI 智能体工作区模板，每个智能体（Dot）拥有独立角色、指令与专属计算机，可在聊天、实时通话与 Slack 间持续协作。内置 Spaces 文档工作区、人工审批卡片、MCP 工具连接与浏览器隔离等能力，基于 CopilotKit 与 AG-UI 构建。注意：该项目已停止维护，功能已并入 OpenBot 作为皮肤，新开发请前往 CopilotKit/OpenBot。",
+    "scenarios": [
+      "搭建专属 AI 员工团队",
+      "智能体调研并撰写文档",
+      "Slack 中 @ 智能体协作",
+      "语音通话驱动后台任务",
+      "MCP 工具审批式执行"
+    ],
+    "quickStart": "git clone https://github.com/CopilotKit/OpenDots.git\ncd OpenDots\nnpm ci\ncp .env.example .env\nnpm run dev",
+    "categories": [
+      "人工智能",
+      "自托管服务"
+    ],
+    "tags": [
+      "AI智能体",
+      "人机协同",
+      "Slack集成",
+      "MCP工具",
+      "文档工作区"
+    ],
+    "translatedAt": "2026-12-22T23:56:23.880Z"
   }
 }
