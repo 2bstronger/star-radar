@@ -220,7 +220,7 @@
       "fingerprint": "blob:82d7d89cc9e44baea34d97906a76e8a3966d42d3"
     },
     "OpenBMB/MiniCPM-V": {
-      "active": true,
+      "active": false,
       "starredAt": "2026-09-02T07:54:02Z",
       "newPending": false,
       "fingerprint": "blob:d1e702880d89fc751bf598355823d1929e828252"
@@ -252,8 +252,8 @@
     "tt-a1i/archify": {
       "active": true,
       "starredAt": "2026-08-29T04:19:38Z",
-      "fingerprint": "blob:aff3d186b5924aca3e5fcc7b53de598f79c848bf",
-      "lastAttemptAt": "2026-12-16T08:59:04.640Z"
+      "fingerprint": "blob:eef1cebf259960478c7759409215e91eb3f7b617",
+      "lastAttemptAt": "2026-12-23T23:49:03.839Z"
     },
     "gauthierpiarrette/highball": {
       "active": true,
@@ -318,8 +318,8 @@
     "3441293738/creatorhub": {
       "active": true,
       "starredAt": "2026-08-26T02:54:31Z",
-      "fingerprint": "blob:bcf815ad19e5bf4a960b981f4cd17b286b888587",
-      "lastAttemptAt": "2026-12-16T08:59:05.048Z"
+      "fingerprint": "blob:85a722c1e2c0eb1060c1e5a89c14f3c980c62045",
+      "lastAttemptAt": "2026-12-23T23:49:04.309Z"
     },
     "iAmCorey/Wake": {
       "active": true,
@@ -473,8 +473,8 @@
     "jundot/omlx": {
       "active": true,
       "starredAt": "2026-07-16T02:06:39Z",
-      "fingerprint": "blob:72c3b1322560fc3e2e6262898eea49aaf2dfc50b",
-      "lastAttemptAt": "2026-12-16T08:59:06.328Z"
+      "fingerprint": "blob:2863022fa5446c7b9cd936b3ffd8d8dd89685e03",
+      "lastAttemptAt": "2026-12-23T23:49:05.532Z"
     },
     "twpayne/chezmoi": {
       "active": true,
@@ -533,8 +533,8 @@
     "FrizzleM/SideInstaller": {
       "active": true,
       "starredAt": "2026-07-13T15:44:22Z",
-      "fingerprint": "blob:33787b19b522c37f06dfc743402c433bf84502a1",
-      "lastAttemptAt": "2026-12-16T08:59:06.875Z"
+      "fingerprint": "blob:7ba38cb04feb0aa4a84f15953c0408838a41dbf1",
+      "lastAttemptAt": "2026-12-23T23:49:06.155Z"
     },
     "raojiacui/prompt-lens": {
       "active": true,
@@ -545,8 +545,8 @@
     "dominostars/playtranslate": {
       "active": true,
       "starredAt": "2026-07-12T06:38:00Z",
-      "newPending": false,
-      "fingerprint": "blob:9567537e5ecacde7b2093f4e74917700a2c6988c"
+      "fingerprint": "blob:b86e2d3fe46f9fcf844ba206faac33b80b9c7c10",
+      "lastAttemptAt": "2026-12-23T23:49:06.255Z"
     },
     "BigDawnGhost/wenyi": {
       "active": true,
@@ -575,8 +575,8 @@
     "Crosstalk-Solutions/project-nomad": {
       "active": true,
       "starredAt": "2026-07-05T14:22:58Z",
-      "newPending": false,
-      "fingerprint": "blob:b92ea8c630926164bdbf134481724f30d0ef3363"
+      "fingerprint": "blob:6f25bb16befdaeef471fb53d90fb176656248579",
+      "lastAttemptAt": "2026-12-23T23:49:06.617Z"
     },
     "hyperfield/ai-file-sorter": {
       "active": true,
@@ -755,8 +755,8 @@
     "handsomestWei/patent-disclosure-skill": {
       "active": true,
       "starredAt": "2026-05-12T03:11:24Z",
-      "fingerprint": "blob:dfa445c8e871002566dbacc922af679e8c17c019",
-      "lastAttemptAt": "2026-12-16T08:59:08.974Z"
+      "fingerprint": "blob:2a2f2e6b466441761eb2bf3b4208903e61d98278",
+      "lastAttemptAt": "2026-12-23T23:49:11.626Z"
     },
     "wuyoscar/GPT-Image2-Skill": {
       "active": true,
@@ -958,8 +958,8 @@
     "xianyu110/awesome-openclaw-tutorial": {
       "active": true,
       "starredAt": "2026-03-20T03:04:52Z",
-      "newPending": false,
-      "fingerprint": "blob:db3b80ff340497e4b42394ea7e863cec46fa17e2"
+      "fingerprint": "blob:bdba7b93b7dc8c38f55d8dbeb4458fcc6f58b8ab",
+      "lastAttemptAt": "2026-12-23T23:49:15.190Z"
     },
     "lintsinghua/DeepAudit": {
       "active": true,
@@ -1222,8 +1222,8 @@
     "siderolabs/talos": {
       "active": true,
       "starredAt": "2026-01-14T05:29:11Z",
-      "newPending": false,
-      "fingerprint": "blob:9dc971c522b6d514a846203b9cf87de2b4151469"
+      "fingerprint": "blob:921214d2f98cd528aa6c46b7f57d11900ff1632e",
+      "lastAttemptAt": "2026-12-23T23:49:18.223Z"
     },
     "MiroMindAI/MiroThinker": {
       "active": true,
@@ -1430,8 +1430,8 @@
     "murtaza-nasir/speakr": {
       "active": true,
       "starredAt": "2025-05-27T10:23:00Z",
-      "fingerprint": "blob:ece0486c3ad92b18f9849f7c748fc9284e797a41",
-      "lastAttemptAt": "2026-12-16T08:59:20.187Z"
+      "fingerprint": "blob:4971165008091bd54cb8eac88a8814fc70f74f06",
+      "lastAttemptAt": "2026-12-23T23:49:20.167Z"
     },
     "crossplane/crossplane": {
       "active": true,
@@ -1684,8 +1684,8 @@
     "newmarcel/KeepingYouAwake": {
       "active": true,
       "starredAt": "2024-11-29T05:29:14Z",
-      "newPending": false,
-      "fingerprint": "blob:db2043e2e5a9b17a9390dc7d5b4cf744c2f7d831"
+      "fingerprint": "blob:c74f380a277a4350cfbb7271a3f3d1714ca55646",
+      "lastAttemptAt": "2026-12-23T23:49:22.664Z"
     },
     "abiosoft/colima": {
       "active": true,
@@ -2031,8 +2031,8 @@
     "usememos/memos": {
       "active": true,
       "starredAt": "2023-12-27T13:42:37Z",
-      "newPending": false,
-      "fingerprint": "blob:69210e53c4d2b84435362adae94997ca3c6db0a0"
+      "fingerprint": "blob:7c0d6ec518fe938e97d771e8610ae461810bf4df",
+      "lastAttemptAt": "2026-12-23T23:49:25.557Z"
     },
     "FluentRead/FluentRead": {
       "active": true,
@@ -2049,8 +2049,8 @@
     "rooktwo/rectg": {
       "active": true,
       "starredAt": "2023-12-18T16:51:21Z",
-      "fingerprint": "blob:f0ab7536e80c09c9b4f119531e5801a4b2a4113f",
-      "lastAttemptAt": "2026-12-16T08:59:28.911Z"
+      "fingerprint": "blob:a2c43b231407d683655cdf4359d25f6a6af75913",
+      "lastAttemptAt": "2026-12-23T23:49:25.887Z"
     },
     "pot-app/pot-desktop": {
       "active": true,
@@ -3662,8 +3662,8 @@
     "sqlpxc/airhand": {
       "active": true,
       "starredAt": "2026-11-20T09:31:45Z",
-      "fingerprint": "blob:94dc5cae8a68c4cd725f1f86d7298994ed0696ab",
-      "lastAttemptAt": "2026-12-16T08:59:03.291Z"
+      "fingerprint": "blob:917d067776c377cbc4a75db60266eeebf751fd48",
+      "lastAttemptAt": "2026-12-23T23:49:02.405Z"
     },
     "geo-fer/deja": {
       "active": true,
@@ -3790,6 +3790,12 @@
       "starredAt": "2026-12-22T05:07:54Z",
       "lastAttemptAt": "2026-12-22T23:55:34.786Z",
       "fingerprint": "blob:329676d9d6aaea16d62a106d0c88ab2bb74879a9"
+    },
+    "OpenBMB/MiniCPM-o": {
+      "active": true,
+      "starredAt": "2026-09-02T07:54:02Z",
+      "lastAttemptAt": "2026-12-23T23:49:03.479Z",
+      "fingerprint": "blob:74f01d6eb4f7b352304c056530c7e72aa95fafc5"
     }
   }
 }
