@@ -541,8 +541,8 @@
     "raojiacui/prompt-lens": {
       "active": true,
       "starredAt": "2026-07-12T06:41:33Z",
-      "fingerprint": "blob:694be09c447164e6707a6b0c84a518f8f5d59882",
-      "lastAttemptAt": "2026-12-01T09:01:58.380Z"
+      "fingerprint": "blob:73d715a47403cb2dc481e67aea0e5f3e51b17d4c",
+      "lastAttemptAt": "2026-12-25T23:30:52.584Z"
     },
     "dominostars/playtranslate": {
       "active": true,
@@ -888,8 +888,8 @@
     "Wei-Shaw/sub2api": {
       "active": true,
       "starredAt": "2026-04-02T02:49:19Z",
-      "fingerprint": "blob:fb8299bf1e161a42edcd22bbccd4e9a689876d9f",
-      "lastAttemptAt": "2026-12-18T22:58:08.017Z"
+      "fingerprint": "blob:6f780b3e90b67dece92997bb7aa722c675c2264c",
+      "lastAttemptAt": "2026-12-25T23:30:55.221Z"
     },
     "lhfer/claude-howto-zh-cn": {
       "active": true,
@@ -912,8 +912,8 @@
     "wechaty/wechaty": {
       "active": true,
       "starredAt": "2026-03-31T09:39:27Z",
-      "fingerprint": "blob:8213a99d772efd082a93a43e3dcf1d703c9852ae",
-      "lastAttemptAt": "2026-12-01T09:02:16.764Z"
+      "fingerprint": "blob:7a52f82512696356947aadd6487cc4733080aa9a",
+      "lastAttemptAt": "2026-12-25T23:30:55.488Z"
     },
     "lifedever/PasteMemo": {
       "active": true,
@@ -1002,8 +1002,8 @@
     "Lakr233/vphone-cli": {
       "active": true,
       "starredAt": "2026-03-01T15:23:29Z",
-      "fingerprint": "blob:12258eabf75f6c3c2818ad0de65d49c7e4e0ad75",
-      "lastAttemptAt": "2026-12-18T22:58:09.675Z"
+      "fingerprint": "blob:13669bd84e5f34a019df7c234aeb0e25766e01a4",
+      "lastAttemptAt": "2026-12-25T23:30:56.337Z"
     },
     "ResearAI/AutoFigure-Edit": {
       "active": true,
@@ -1025,8 +1025,8 @@
     "github/gh-aw": {
       "active": true,
       "starredAt": "2026-02-19T16:19:19Z",
-      "fingerprint": "blob:466d9396b7b4288925b8a731eaeaef9f6d7e0d0e",
-      "lastAttemptAt": "2026-12-18T22:58:10.073Z"
+      "fingerprint": "blob:4476d61e63a665854eafb100ffa41a7c27b4ff85",
+      "lastAttemptAt": "2026-12-25T23:30:56.606Z"
     },
     "google/langextract": {
       "active": true,
@@ -1104,8 +1104,8 @@
     "vikiboss/60s": {
       "active": true,
       "starredAt": "2026-02-13T07:07:28Z",
-      "newPending": false,
-      "fingerprint": "blob:a7f4cafa39868ae925af100d3555d4e3d99e7506"
+      "fingerprint": "blob:7480390326d2777d2e6eb98915af46ada81c094d",
+      "lastAttemptAt": "2026-12-25T23:30:57.745Z"
     },
     "readest/readest": {
       "active": true,
@@ -1236,8 +1236,8 @@
     "browser-use/browser-use": {
       "active": true,
       "starredAt": "2026-01-08T10:33:37Z",
-      "fingerprint": "blob:1249d334774f17a6d3be233b8341a0f683b0d4a0",
-      "lastAttemptAt": "2026-12-15T14:45:57.754Z"
+      "fingerprint": "blob:0893ef8c9f93e413d8338107cd8a77a6f0864162",
+      "lastAttemptAt": "2026-12-25T23:31:00.583Z"
     },
     "anomalyco/opencode": {
       "active": true,
@@ -1266,8 +1266,8 @@
     "selkies-project/selkies": {
       "active": true,
       "starredAt": "2025-10-28T06:53:07Z",
-      "fingerprint": "blob:719af51e25ddd4aaa81b42b602262aad6589e42b",
-      "lastAttemptAt": "2026-12-17T22:57:36.013Z"
+      "fingerprint": "blob:f4194b5e6e48fb77a7a2e9bf9f4c6bdee9c15f03",
+      "lastAttemptAt": "2026-12-25T23:31:01.185Z"
     },
     "nickrunning/wechat-selkies": {
       "active": true,
@@ -1355,8 +1355,8 @@
     "fishjar/kiss-translator": {
       "active": true,
       "starredAt": "2025-08-09T23:46:34Z",
-      "fingerprint": "blob:f16d2179202c5d494224b80474ec977711bed345",
-      "lastAttemptAt": "2026-12-18T22:58:15.993Z"
+      "fingerprint": "blob:38c1f824dbcda40ee8f8f6dc875ff24cd7886fc2",
+      "lastAttemptAt": "2026-12-25T23:31:05.126Z"
     },
     "ccfos/huatuo": {
       "active": true,
@@ -1378,8 +1378,8 @@
     "spin311/MicrosoftRewardsWebsite": {
       "active": true,
       "starredAt": "2025-08-02T22:51:33Z",
-      "fingerprint": "blob:b5a8e5af2c351cd2e7db4dfc5c4fab2b0657a6c5",
-      "lastAttemptAt": "2026-12-18T22:58:16.206Z"
+      "fingerprint": "blob:8845c9057797c06d7b94a882275506dc8d31453a",
+      "lastAttemptAt": "2026-12-25T23:31:05.761Z"
     },
     "SwaggyMacro/LottieViewConvert": {
       "active": true,
@@ -1420,8 +1420,8 @@
     "pipecat-ai/pipecat": {
       "active": true,
       "starredAt": "2025-06-09T08:56:16Z",
-      "fingerprint": "blob:ecfb82a21840994683ab28d99b4cb07a86c095d7",
-      "lastAttemptAt": "2026-12-18T22:58:16.689Z"
+      "fingerprint": "blob:385c8914eb695864fba51e0c741c4c6d6b5a629c",
+      "lastAttemptAt": "2026-12-25T23:31:07.150Z"
     },
     "JefferyHcool/BiliNote": {
       "active": true,
@@ -1509,7 +1509,8 @@
     "passteque/gluetun": {
       "active": true,
       "starredAt": "2025-03-19T02:36:30Z",
-      "fingerprint": "blob:2871f06686e9fe2a4e4c0d1a951fab7ff1d03724"
+      "fingerprint": "blob:cc6ec1b399769117611dee68148ed11f8ad6351d",
+      "lastAttemptAt": "2026-12-25T23:31:08.940Z"
     },
     "winfunc/deepreasoning": {
       "active": true,
@@ -1526,7 +1527,8 @@
     "LibreChat-AI/LibreChat": {
       "active": true,
       "starredAt": "2025-03-14T01:49:15Z",
-      "fingerprint": "blob:30ea086e024aa4c3ebb35f7156d556ceb9824de7"
+      "fingerprint": "blob:c037d623f7376a3eafd872c672e37f0175550794",
+      "lastAttemptAt": "2026-12-25T23:31:09.325Z"
     },
     "chatboxai/chatbox": {
       "active": true,
@@ -2003,8 +2005,8 @@
     "TriliumNext/Trilium": {
       "active": true,
       "starredAt": "2024-01-27T14:29:34Z",
-      "fingerprint": "blob:24cc3d1cb29146769dd4c195689774c2241b0778",
-      "lastAttemptAt": "2026-12-12T10:13:39.947Z"
+      "fingerprint": "blob:ee60db1efa14103e05b17230e7f6ad0816557077",
+      "lastAttemptAt": "2026-12-25T23:31:15.480Z"
     },
     "clash-verge-rev/clash-verge-rev": {
       "active": true,
@@ -2204,8 +2206,8 @@
     "wasi-master/13ft": {
       "active": true,
       "starredAt": "2023-10-30T07:52:47Z",
-      "newPending": false,
-      "fingerprint": "blob:f9f137b25adc64646ef45d3dd5685f0c1299d4ff"
+      "fingerprint": "blob:2254414a37299f6c99c3fff1bb1564080631d648",
+      "lastAttemptAt": "2026-12-25T23:31:17.487Z"
     },
     "eosphoros-ai/DB-GPT": {
       "active": true,
@@ -3700,14 +3702,14 @@
     "fullstorydev/grpcurl": {
       "active": true,
       "starredAt": "2026-12-10T08:28:49Z",
-      "lastAttemptAt": "2026-12-18T22:58:01.844Z",
-      "fingerprint": "blob:c381f2903aa008aead06f8787b2f674b3507e0ed"
+      "lastAttemptAt": "2026-12-25T23:30:49.132Z",
+      "fingerprint": "blob:275ab3095e173c8deb8a41bdd5d74c2dffe901d6"
     },
     "Blue-B/Cueaxis": {
       "active": true,
       "starredAt": "2026-08-19T08:36:53Z",
-      "lastAttemptAt": "2026-12-18T22:58:03.889Z",
-      "fingerprint": "blob:5cef42a457047307485a49a77c1621f73586a705"
+      "lastAttemptAt": "2026-12-25T23:30:51.398Z",
+      "fingerprint": "blob:2ce6a5e0dfc0cba8368eb57589538039d025e1b2"
     },
     "KnowifyLab/Understand-Anything": {
       "active": true,
