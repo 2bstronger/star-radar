@@ -615,29 +615,27 @@
     "translatedAt": "2026-12-17T01:00:25.709Z"
   },
   "imDazui/Tvlist-awesome-m3u-m3u8": {
-    "positioning": "IPTV直播源资源汇总，提供海量m3u/m3u8播放列表",
-    "summary": "汇总国内电视台、港澳台、国外频道、各地运营商IPTV、广播电台、景区直播等大量m3u/m3u8直播源，并持续更新。同时收录VLC、Kodi、IINA等播放工具、EPG来源、直播源检测工具与视频教程，可在电脑、手机、电视盒子等多设备上使用。",
+    "positioning": "电视直播源资源汇总，收录国内外IPTV与M3U播放列表",
+    "summary": "汇总各类IPTV直播源资源，涵盖国内电视台、港台海外频道、广播电台、景区直播，以及全国各省市电信、联通、移动等运营商的IPTV源，持续更新并标注更新日期。同时收录VLC、Kodi、IINA等播放工具、EPG节目指南来源和直播源检测工具，方便在电脑、手机、电视盒子上直接观看。",
     "scenarios": [
-      "电视盒子观看IPTV直播",
-      "电脑手机导入m3u播放列表",
-      "Kodi或VLC加载直播源",
-      "查找本地运营商组播源",
-      "收听广播电台网络直播"
+      "电视盒子配置直播频道",
+      "获取各地运营商IPTV源",
+      "Kodi或VLC观看直播电视",
+      "收听广播电台与景区直播",
+      "查找直播源检测与EPG工具"
     ],
     "quickStart": "见 README",
     "categories": [
       "其他"
     ],
     "tags": [
-      "直播源",
       "IPTV",
-      "m3u",
-      "电视盒子",
-      "Kodi",
-      "资源汇总"
+      "直播源",
+      "M3U",
+      "M3U8",
+      "电视直播"
     ],
-    "sourceHash": "c29492fd8cb6a704c99679556b510e9465cf827a64a7c826361a22f25d6d793d",
-    "translatedAt": "2026-10-21T17:33:27.596Z"
+    "translatedAt": "2026-12-26T22:56:32.330Z"
   },
   "milvus-io/milvus": {
     "positioning": "高性能云原生向量数据库，支撑大规模 AI 相似度检索",
@@ -3161,16 +3159,16 @@
     "translatedAt": "2026-10-21T17:39:42.321Z"
   },
   "YTwsy/OpenSurge-for-Mac": {
-    "positioning": "把 Mac 变成 Surge 风格全屋透明代理网关，按设备分流",
-    "summary": "OpenSurge for Mac 是开源的 Surge 风格 macOS 网关与控制面，底层由 mihomo 提供透明代理、dnsmasq 提供 DHCP/DNS。支持旁路由、局域网 DHCP 接管和独立下游 LAN 三种接入模式，可为手机、游戏机、电视等设备配置独立出口策略，并提供 Web GUI 与菜单栏 App 实时查看每台设备的连接与流量。",
+    "positioning": "把 Mac 变成 Surge 风格全屋透明代理网关",
+    "summary": "OpenSurge for Mac 是一个开源的 Surge 风格 macOS 网关与控制面，支持旁路由、局域网 DHCP 接管和独立下游 LAN 三种模式，并可为已登记设备配置独立出口策略。底层由 mihomo 提供 TUN 透明代理、dnsmasq 提供 DHCP/DNS，配合菜单栏 App 与 Web GUI 实时查看每设备流量与出口链，还提供实验性下游 IPv6 接管。",
     "scenarios": [
       "全屋设备透明代理分流",
-      "游戏机连接特定区服节点",
-      "电视走流媒体专用节点",
-      "局域网 DHCP 自动接管",
-      "按设备配置独立出口策略"
+      "手机电视游戏机独立出口策略",
+      "旁路由方式接入指定设备",
+      "独立 AP 或 VLAN 下游网络",
+      "游戏机定向连接特定地区节点"
     ],
-    "quickStart": "go run ./cmd/omg doctor --config examples/config.example.yaml\nsudo go run ./cmd/omg start --config examples/config.example.yaml --format json",
+    "quickStart": "从 GitHub Releases 下载对应架构安装包（arm64/x86_64）双击安装；开发构建：\nmake web-install\nmake control-build\n./bin/opensurge-control --config examples/config.example.yaml\nmake desktop-production-build",
     "categories": [
       "自托管服务",
       "安全隐私"
@@ -3180,10 +3178,10 @@
       "透明代理",
       "mihomo",
       "全屋网关",
-      "旁路由",
-      "DHCP"
+      "按设备分流",
+      "DHCP/DNS"
     ],
-    "translatedAt": "2026-12-19T22:28:04.628Z"
+    "translatedAt": "2026-12-26T22:56:19.351Z"
   },
   "justlovemaki/LumaRescue": {
     "positioning": "面向 Codex/豆包桌面版的 AI 废片修复与美化技能",
@@ -3939,16 +3937,16 @@
     "translatedAt": "2026-12-20T22:39:59.372Z"
   },
   "luongnv89/claude-howto": {
-    "positioning": "Claude Code 可视化实例教程，附可直接复制的实战模板",
-    "summary": "一套以示例驱动的 Claude Code 系统教程，覆盖斜杠命令、记忆、技能、子代理、MCP、Hooks、插件等全部功能。每个模块配有 Mermaid 图解和即拷即用的生产级配置模板，提供从入门到进阶的引导式学习路径（约 11-13 小时）与自测问答，还支持生成 EPUB 离线阅读。",
+    "positioning": "Claude Code 可视化实例教程与模板合集",
+    "summary": "一套图文并茂、实例驱动的 Claude Code 学习指南，包含 10 个模块，覆盖斜杠命令、记忆、技能、子代理、MCP、钩子到插件等全部功能。提供可直接复制的生产级配置模板、Mermaid 架构图解和 11-13 小时的分级学习路径，并支持自测问答与 EPUB 离线阅读。",
     "scenarios": [
-      "Claude Code 新手入门学习",
+      "系统学习 Claude Code 各项功能",
       "搭建自动化代码审查流程",
-      "团队统一 AI 编程规范",
-      "CI/CD 与部署自动化",
-      "进阶掌握 Hooks 与 MCP"
+      "团队新人快速上手 AI 编程",
+      "配置 hooks 与 MCP 工作流",
+      "CI/CD 中集成 Claude Code"
     ],
-    "quickStart": "git clone https://github.com/luongnv89/claude-howto.git\ncd claude-howto\nmkdir -p /path/to/your-project/.claude/commands\ncp 01-slash-commands/optimize.md /path/to/your-project/.claude/commands/\ncp -r 03-skills/code-review-specialist ~/.claude/skills/",
+    "quickStart": "git clone https://github.com/luongnv89/claude-howto.git\ncd claude-howto\nmkdir -p /path/to/your-project/.claude/commands\ncp 01-slash-commands/optimize.md /path/to/your-project/.claude/commands/\ncp 02-memory/project-CLAUDE.md /path/to/your-project/CLAUDE.md\ncp -r 03-skills/code-review-specialist ~/.claude/skills/",
     "categories": [
       "学习资源",
       "人工智能"
@@ -3957,10 +3955,10 @@
       "Claude Code",
       "教程",
       "AI编程",
-      "实战模板",
-      "开发效率"
+      "模板合集",
+      "学习路径"
     ],
-    "translatedAt": "2026-12-12T10:13:41.317Z"
+    "translatedAt": "2026-12-26T22:56:14.399Z"
   },
   "helloianneo/ian-xiaohei-scenes": {
     "positioning": "为中文文章生成小黑实物场景配图的 Codex Skill",
@@ -5370,30 +5368,28 @@
     "translatedAt": "2026-10-21T17:43:50.557Z"
   },
   "lifedever/TaskTick": {
-    "positioning": "原生 macOS 定时任务管理器，菜单栏常驻，告别 crontab",
-    "summary": "TaskTick 是一款基于 SwiftUI + SwiftData 构建的 macOS 原生应用，通过直观界面或 cron 表达式管理定时任务，常驻菜单栏随时可用。支持执行内联脚本或本地脚本文件（.sh、.py、.rb、.js），内置数据库备份、日志清理等模板，并可一键导入系统 crontab，完整记录执行日志与结果通知。",
+    "positioning": "macOS 原生定时任务管理器，无需 crontab",
+    "summary": "TaskTick 是一款 SwiftUI + SwiftData 构建的 macOS 原生定时任务管理应用，常驻菜单栏，支持可视化设置日期、重复周期或直接编写 cron 表达式。它可执行内联脚本或本地 .sh/.py/.rb/.js 文件，内置数据库备份、日志清理等脚本模板，并提供执行日志、成功失败通知和一键导入系统 crontab。此外还支持 MCP 协议，可让 Codex、Claude Code、Cursor 等本地 AI 客户端读写任务。",
     "scenarios": [
-      "定时备份数据库",
-      "定期清理日志文件",
-      "脚本健康检查自动执行",
+      "定时备份 MySQL 数据库",
+      "定期清理服务器日志文件",
       "替代 crontab 可视化管理",
-      "一键导入已有 crontab 任务"
+      "定时执行健康检查脚本",
+      "让 AI 助手管理定时任务"
     ],
     "quickStart": "brew tap lifedever/tap\nbrew install --cask task-tick",
     "categories": [
-      "效率工具",
-      "DevOps运维"
+      "效率工具"
     ],
     "tags": [
       "macOS",
       "定时任务",
-      "cron",
-      "脚本执行",
       "菜单栏应用",
-      "SwiftUI"
+      "脚本执行",
+      "SwiftUI",
+      "cron"
     ],
-    "sourceHash": "5c88b2411a31a79db2caf901879633628191ac4715051cd9aaaeac67bfa0c99f",
-    "translatedAt": "2026-11-07T22:54:51.915Z"
+    "translatedAt": "2026-12-26T22:56:15.593Z"
   },
   "AstrBotDevs/AstrBot": {
     "positioning": "开源多平台 AI Agent 聊天机器人与开发框架",
@@ -5570,29 +5566,29 @@
     "translatedAt": "2026-12-23T23:49:25.944Z"
   },
   "lintsinghua/DeepAudit": {
-    "positioning": "多智能体 AI 代码安全审计平台，自动挖掘并验证漏洞",
-    "summary": "DeepAudit 通过 6 阶段对抗式多智能体引擎对代码仓库进行深度安全审计，结合确定性代码索引与自动化沙箱 PoC 验证来降低误报。支持 20+ 大模型接入与 Ollama 私有部署，一键 Docker 部署，可导出 Markdown/JSON/HTML/PDF 报告。在 OWASP 基准测试中得分 93%，已被用于发现 55 个 CVE 漏洞。",
+    "positioning": "多智能体 AI 代码安全审计平台，让漏洞挖掘平民化",
+    "summary": "DeepAudit 是开源的多智能体代码安全审计平台，通过基线索引、并行狩猎、批判与沙箱验证的六阶段对抗式引擎，自动挖掘漏洞并生成证据链报告。其在 OWASP BenchmarkJava 上取得 93% 的成绩，团队已借此发现 55 个 CVE。支持 Ollama 本地私有化部署与 20+ LLM 供应商，敏感代码不出内网，一键导出 Markdown/JSON/HTML/PDF 四种格式报告。",
     "scenarios": [
-      "开源项目漏洞挖掘与审计",
-      "企业代码上线前安全检查",
-      "安全研究人员辅助挖洞",
-      "私有代码库本地化审计",
-      "DevSecOps 代码质量审查"
+      "开源项目安全漏洞挖掘",
+      "企业代码上线前安全审计",
+      "隐私敏感代码本地化审计",
+      "安全研究与漏洞复现",
+      "DevSecOps 安全左移实践"
     ],
     "quickStart": "curl -fsSL https://raw.githubusercontent.com/lintsinghua/DeepAudit/master/docker-compose.prod.yml | docker compose -f - up -d\ncurl -fsSL https://raw.githubusercontent.com/lintsinghua/DeepAudit/master/docker-compose.prod.cn.yml | docker compose -f - up -d",
     "categories": [
-      "安全隐私",
-      "人工智能"
+      "人工智能",
+      "安全隐私"
     ],
     "tags": [
-      "代码审计",
-      "漏洞挖掘",
+      "AI安全审计",
       "多智能体",
-      "安全扫描",
-      "LLM",
-      "私有部署"
+      "漏洞挖掘",
+      "SAST",
+      "沙箱验证",
+      "Ollama私有部署"
     ],
-    "translatedAt": "2026-12-03T20:16:26.962Z"
+    "translatedAt": "2026-12-26T22:56:17.631Z"
   },
   "ghostwright/ghost-os": {
     "positioning": "让 AI 代理操控 Mac 上任意应用的 MCP 工具",
@@ -7163,14 +7159,14 @@
     "translatedAt": "2026-10-21T17:46:29.845Z"
   },
   "pgsty/pigsty": {
-    "positioning": "开箱即用的企业级 PostgreSQL 发行版，自托管 RDS 级数据库",
-    "summary": "Pigsty 是一个企业级开源 PostgreSQL 发行版，内置高可用集群、时间点恢复（PITR）、IaC 声明式配置与基于 Grafana/Victoria 的监控体系。打包 637 个 PG 扩展和 13 种内核分支，一条命令即可部署，直接运行在裸 Linux 上，无需 Docker 与 K8S。还可按需扩展 Redis、MinIO、Etcd、Supabase 等模块，以更低成本替代云 RDS。",
+    "positioning": "企业级 PostgreSQL 发行版，高可用监控开箱即用",
+    "summary": "Pigsty 是一个企业级开源 PostgreSQL 发行版，提供自愈高可用集群、PITR 时间点恢复、IaC 声明式配置以及基于 Grafana/Victoria 的开箱即用监控体系。它打包了 638 个 PG 扩展和 13 种内核分支（Citus、Babelfish、IvorySQL 等），一条命令即可在裸 Linux 上部署，无需依赖 Docker 和 K8S。此外还支持 Redis、MinIO、Etcd、Kafka 等可选模块，并可一键自托管 Supabase 等应用。",
     "scenarios": [
-      "自托管高可用 PostgreSQL 集群",
-      "替代云 RDS 节省数据库成本",
-      "搭建数据库监控告警体系",
-      "自托管 Supabase 等 PG 应用",
-      "部署 Citus 分布式分片集群"
+      "自建高可用 PostgreSQL 集群",
+      "替代云 RDS 节省成本",
+      "数据库生产监控与告警",
+      "自托管 Supabase 后端",
+      "多协议数据库兼容迁移"
     ],
     "quickStart": "curl -fsSL https://repo.pigsty.io/get | bash\ncd ~/pigsty\n./configure -g\n./deploy.yml",
     "categories": [
@@ -7180,12 +7176,12 @@
     "tags": [
       "PostgreSQL",
       "高可用",
-      "自托管",
-      "数据库监控",
-      "基础设施即代码",
-      "PITR"
+      "数据库发行版",
+      "监控告警",
+      "IaC",
+      "自托管"
     ],
-    "translatedAt": "2026-12-17T22:57:49.238Z"
+    "translatedAt": "2026-12-26T22:56:29.040Z"
   },
   "spin311/MicrosoftRewardsWebsite": {
     "positioning": "自动完成微软 Rewards 每日搜索任务的浏览器扩展",
@@ -7525,14 +7521,14 @@
     "translatedAt": "2026-10-21T17:46:54.811Z"
   },
   "runjuu/InputSourcePro": {
-    "positioning": "macOS 输入法自动切换工具，按应用和网站智能切换",
-    "summary": "Input Source Pro 是一款免费开源的 macOS 输入法管理工具，可根据当前活跃的应用甚至正在浏览的网站自动切换输入法，专为多语言用户打造。它还提供屏幕输入法指示器、按应用强制英文标点、按应用切换功能键模式以及自定义快捷键等增强功能，显著提升打字体验。",
+    "positioning": "macOS 输入法自动切换与状态跟踪工具",
+    "summary": "Input Source Pro 是一款免费开源的 macOS 效率工具，可根据当前应用、浏览器网站或终端前台程序自动切换键盘输入法，并支持恢复各场景的上次布局。它还能在光标附近显示当前输入法与 Caps Lock 状态，提供按应用强制英文标点、按应用自定义 F1-F12 功能键行为等增强功能。",
     "scenarios": [
-      "多语言写作与翻译场景",
-      "浏览器内按网站切换输入法",
-      "代码编辑器固定英文标点",
-      "IDE 中使用标准功能键",
-      "终端保持英文符号输出"
+      "多语言混输时自动切换输入法",
+      "不同网站使用不同输入法",
+      "终端中 nvim 等 CLI 自动切键盘",
+      "代码编辑器强制输入英文标点",
+      "按应用切换 F1-F12 功能键模式"
     ],
     "quickStart": "brew install --cask input-source-pro",
     "categories": [
@@ -7542,11 +7538,10 @@
       "macOS",
       "输入法",
       "自动切换",
-      "多语言",
-      "效率工具",
-      "开源"
+      "多语言输入",
+      "键盘布局"
     ],
-    "translatedAt": "2026-12-19T22:26:46.559Z"
+    "translatedAt": "2026-12-26T22:56:20.166Z"
   },
   "NodePassProject/Anywhere": {
     "positioning": "iOS/tvOS/macOS 原生代理客户端，纯 Swift 实现",
@@ -7599,29 +7594,29 @@
     "translatedAt": "2026-10-21T17:47:01.506Z"
   },
   "voideditor/void": {
-    "positioning": "开源 AI 编码代理桌面应用，规格驱动开发",
-    "summary": "Void 是一款开源桌面应用，让多个编码代理在各自独立的 git worktree 中并行工作。你以规格（spec）形式逐行写下需求，代理逐项完成并展示做了什么、还需要你做什么。其核心 cow-worktree 通过写时复制克隆创建 worktree，自带 node_modules 和构建缓存，比 git worktree add 更快更省磁盘，并支持接入云端或本地多种大模型。",
+    "positioning": "开源 AI IDE，可接入任意模型并支持本地部署",
+    "summary": "Void 是一款开源 AI IDE，支持与 swarm、审查机器人和管理智能体等 AI 工作流协作。它能实时同步团队的聊天与记忆，并允许自由接入任意模型或在本地托管。项目曾基于 VS Code 构建，现已开放完整源码，官方提供网站直接下载。",
     "scenarios": [
-      "多代理并行处理编码任务",
-      "规格驱动的批量代码修改",
-      "接入本地或云端大模型",
-      "团队共享会话协作开发",
-      "自动审查 Pull Request"
+      "AI 辅助编写和审查代码",
+      "接入自有或本地大模型",
+      "团队实时同步 AI 会话与记忆",
+      "Cursor 的开源替代方案",
+      "定制专属 AI 开发环境"
     ],
-    "quickStart": "pnpm install\npnpm desktop",
+    "quickStart": "见 README",
     "categories": [
       "人工智能",
       "效率工具"
     ],
     "tags": [
-      "AI编程",
-      "编码代理",
-      "Git Worktree",
-      "Electron",
-      "LLM",
-      "开源"
+      "AI IDE",
+      "开源编辑器",
+      "大模型",
+      "VS Code",
+      "本地部署",
+      "AI编程"
     ],
-    "translatedAt": "2026-12-19T22:27:16.930Z"
+    "translatedAt": "2026-12-26T22:56:21.278Z"
   },
   "lihaoyun6/QuickRecorder": {
     "positioning": "基于 ScreenCapture Kit 的轻量化 macOS 录屏工具",
@@ -9189,29 +9184,29 @@
     "translatedAt": "2026-11-15T23:29:48.952Z"
   },
   "bin456789/reinstall": {
-    "positioning": "VPS 一键重装系统脚本，支持 Linux/Windows",
-    "summary": "一条命令即可将 VPS 重装为 20 种常见 Linux 发行版或 Windows 官方原版系统，支持 Linux 与 Windows 任意方向互装。自动配置 IP、适配低内存小鸡，支持 BIOS/EFI 引导与 ARM 服务器，所有资源实时从官方镜像源获取。此外还支持一键 DD 镜像、引导到 Alpine Live OS、netboot.xyz 和 Talos 维护模式。",
+    "positioning": "VPS 一键重装系统脚本，支持 20+ 发行版与 Windows",
+    "summary": "基于 Shell 的 VPS 系统重装脚本，支持 Linux 与 Windows 任意方向互装，自动下载官方原版 ISO 并安装 VirtIO 等公有云驱动。自动智能配置静态/动态 IP，适配低内存小鸡，通过分区表 ID 识别硬盘避免写错盘，还提供 DD 镜像写入、引导 Alpine Live OS、netboot.xyz 和 Talos 维护模式等功能。",
     "scenarios": [
-      "VPS 一键更换操作系统",
-      "Linux 与 Windows 互装",
-      "低配小鸡重装系统",
-      "DD 写入自定义镜像",
-      "服务器救援与维护"
+      "VPS 一键更换 Linux 发行版",
+      "云服务器安装 Windows 系统",
+      "低内存小鸡重装系统",
+      "DD 镜像写入云服务器硬盘",
+      "引导 Alpine 内存系统救砖"
     ],
-    "quickStart": "curl -O https://raw.githubusercontent.com/bin456789/reinstall/main/reinstall.sh || wget -O ${_##*/} $_\nbash reinstall.sh debian 12",
+    "quickStart": "curl -O https://raw.githubusercontent.com/bin456789/reinstall/main/reinstall.sh || wget -O ${_##*/} $_\nbash reinstall.sh debian 12\nbash reinstall.sh windows --image-name \"Windows 11 Enterprise LTSC 2024\" --lang zh-cn\nbash reinstall.sh dd --img \"https://example.com/xxx.xz\"",
     "categories": [
-      "DevOps运维",
-      "CLI工具"
+      "CLI工具",
+      "DevOps运维"
     ],
     "tags": [
-      "VPS",
+      "VPS重装",
       "系统重装",
       "DD镜像",
-      "Linux",
-      "Windows",
-      "Shell脚本"
+      "Shell脚本",
+      "Linux发行版",
+      "Windows安装"
     ],
-    "translatedAt": "2026-12-19T22:28:42.707Z"
+    "translatedAt": "2026-12-26T22:56:26.879Z"
   },
   "zhulu111/ComfyUI_Bxb": {
     "positioning": "一键将 ComfyUI 工作流转换为可支付变现的小程序",
@@ -12145,28 +12140,28 @@
   },
   "tw93/Pake": {
     "positioning": "一条命令把任意网页打包成轻量桌面应用",
-    "summary": "Pake 是基于 Rust 与 Tauri 的开源命令行工具，可将任意网站一键打包为 macOS、Windows 和 Linux 桌面应用。它使用系统 WebView 而非捆绑 Chromium，安装包通常小于 10MB，比 Electron 小近 20 倍。支持快捷键、沉浸式无边框窗口、样式定制、去广告等特性，还提供桌面版和 GitHub Actions 在线构建，新手无需命令行也能使用。",
+    "summary": "Pake 基于 Rust Tauri 和系统 WebView，把任意网站一键打包成桌面应用，支持 macOS、Windows 和 Linux。安装包通常小于 10 MB，比 Electron 小约 20 倍，支持快捷键、沉浸式窗口、样式定制、广告移除等特性。提供免费开源的 CLI、桌面应用和 GitHub Actions 在线打包三种使用方式。",
     "scenarios": [
-      "把 ChatGPT、DeepSeek 等网页装进桌面客户端",
-      "为常用 Web 应用创建独立窗口",
-      "替代 Electron 制作轻量级应用",
-      "本地构建产物快速打包为桌面程序",
-      "向 Notion、flomo 等工具贡献原生体验"
+      "把 ChatGPT、Notion 等做成桌面客户端",
+      "为常用网页工具生成独立应用",
+      "替代 Electron 降低安装包体积",
+      "将本地构建产物打包为桌面工具",
+      "给团队内部网页系统做客户端"
     ],
-    "quickStart": "pnpm install -g pake-cli\npake https://github.com --name GitHub\npake https://weekly.tw93.fun --name Weekly --icon https://cdn.tw93.fun/pake/weekly.icns --width 1200 --height 800 --hide-title-bar",
+    "quickStart": "# Install Pake CLI\npnpm install -g pake-cli\n\n# Basic usage, fetches the website icon automatically\npake https://github.com --name GitHub\n\n# Advanced usage, custom options\npake https://weekly.tw93.fun --name Weekly --icon https://cdn.tw93.fun/pake/weekly.icns --width 1200 --height 800 --hide-title-bar",
     "categories": [
       "CLI工具",
       "效率工具"
     ],
     "tags": [
-      "Rust",
-      "Tauri",
       "网页转桌面应用",
+      "Tauri",
+      "Rust",
       "Electron替代",
       "跨平台",
-      "轻量级"
+      "命令行工具"
     ],
-    "translatedAt": "2026-12-01T09:03:07.669Z"
+    "translatedAt": "2026-12-26T22:56:34.743Z"
   },
   "sonnylazuardi/chat-ai-desktop": {
     "positioning": "基于 Tauri 的 ChatGPT 菜单栏桌面客户端",
@@ -13528,14 +13523,14 @@
     "translatedAt": "2026-10-21T17:55:44.201Z"
   },
   "ccfos/nightingale": {
-    "positioning": "开源自托管告警平台，统一管理指标、日志与数据库告警",
-    "summary": "夜莺（Nightingale）是开源自托管告警平台，可直连 Prometheus、VictoriaMetrics、Loki、ClickHouse、Elasticsearch 等现有数据源，将告警规则、事件处理与通知路由集中到一处，无需迁移已有的采集器和存储。支持按业务组管理规则与权限，通过 UI 和 API 协作，内置 AI 智能体可排查告警、生成规则和看板，并提供 MCP Server 供外部助手调用。核心告警功能不依赖 AI，支持分布式评估与 n9e-edge 边缘部署。",
+    "positioning": "开源自托管告警平台，统一指标日志告警与AI排查",
+    "summary": "Nightingale（夜莺）将告警规则、事件处理和通知路由集中到一处，可直接查询 Prometheus、VictoriaMetrics、Loki、ClickHouse 等已有数据源，并把告警推送到 Slack、PagerDuty 等渠道，无需迁移现有监控栈。内置 AI 助手可对话式排查告警、生成规则与仪表盘，同时提供 MCP 服务器供外部 Agent 调用。支持多机房边缘部署（n9e-edge）与按业务组的团队权限管理。",
     "scenarios": [
-      "统一管理多数据源告警规则",
-      "替代 Alertmanager 集中告警",
-      "多机房边缘告警评估",
-      "AI 辅助告警排查与规则生成",
-      "按团队分组的告警权限管理"
+      "集中管理多数据源告警",
+      "替代 Zabbix 与 Alertmanager",
+      "多机房边缘环境告警",
+      "团队分级权限告警治理",
+      "AI 辅助告警排查与配置"
     ],
     "quickStart": "git clone https://github.com/ccfos/nightingale.git\ncd nightingale/docker/compose-bridge\ndocker compose up -d",
     "categories": [
@@ -13545,12 +13540,12 @@
     "tags": [
       "监控告警",
       "可观测性",
-      "Prometheus",
       "自托管",
-      "AI智能体",
+      "Prometheus",
+      "AI助手",
       "MCP"
     ],
-    "translatedAt": "2026-12-18T22:58:39.660Z"
+    "translatedAt": "2026-12-26T22:56:39.404Z"
   },
   "chai2010/advanced-go-programming-book": {
     "positioning": "《Go语言高级编程》开源图书，深入CGO与分布式等高阶主题",
@@ -14336,26 +14331,28 @@
     "translatedAt": "2026-10-21T17:56:54.677Z"
   },
   "serhii-londar/open-source-mac-os-apps": {
-    "positioning": "macOS 开源应用精选清单，1450+ 款按类别收录",
-    "summary": "这是一个 Awesome 系列的 macOS 开源应用精选清单，收录 1450 余款应用，按 AI、音频、备份、浏览器、开发工具等 53 个类别组织。清单同时包含原生与跨平台应用，由社区持续维护，并提供在线浏览版本和 Telegram 频道获取最新推荐。",
+    "positioning": "macOS 开源应用精选清单，收录 1451 款免费应用",
+    "summary": "这是一个 Awesome 风格的 macOS 开源应用合集，收录超过 1451 款原生和跨平台应用，覆盖音频、备份、浏览器、数据库、开发工具、生产力等 53 个分类。每款应用附 GitHub 链接、简介和所用语言，方便查找付费软件的免费开源替代品，并欢迎社区贡献新条目。",
     "scenarios": [
-      "寻找付费应用的免费开源替代品",
-      "按类别浏览发掘 macOS 软件",
-      "为 Mac 挑选开发与效率工具",
-      "向清单贡献推广自己的开源应用"
+      "为 Mac 寻找付费软件的开源替代",
+      "按分类浏览各领域开源应用",
+      "寻找值得参与的开源项目",
+      "发现新上架的热门开源应用",
+      "整理 macOS 应用工具箱"
     ],
     "quickStart": "见 README",
     "categories": [
-      "学习资源"
+      "学习资源",
+      "效率工具"
     ],
     "tags": [
       "macOS",
       "开源应用",
-      "Awesome清单",
-      "软件推荐",
-      "应用目录"
+      "精选清单",
+      "应用导航",
+      "awesome"
     ],
-    "translatedAt": "2026-12-16T09:00:02.499Z"
+    "translatedAt": "2026-12-26T22:56:46.735Z"
   },
   "jaywcjlove/mysql-tutorial": {
     "positioning": "面向初学者的开源MySQL数据库入门教程",
@@ -15250,14 +15247,14 @@
     "translatedAt": "2026-11-14T00:25:21.852Z"
   },
   "togg53192-cmd/jailbreaks": {
-    "positioning": "68 个大模型提示词与越狱样本的安全研究合集",
-    "summary": "收录覆盖 22 家厂商的 68 个提示词，包含完整系统提示词、角色锁定、工作区策略、AGENTS.md 与 Ollama Modelfile，涉及 GLM、DeepSeek、Kimi、Gemma、Claude、Gemini、Grok 等模型。每个文件均为完整可直接粘贴的内容，并标注适用类型与目标指令位。项目声明仅供研究与教育用途，可用于研究提示注入防护与指令层级行为。",
+    "positioning": "主流大模型系统提示词与指令行为研究合集",
+    "summary": "该项目收录覆盖 22 家模型提供商的 68 个完整提示词文件，包括系统提示词、人设定义、AGENTS.md 工作区策略与 Ollama Modelfile，涵盖 GLM、DeepSeek、Kimi、Qwen、Claude、Gemini 等系列。作者声明内容仅限研究与教育用途，可用于研究指令层级、提示冲突及提示注入防御机制。所有文件按模型与类型分类，均为完整可粘贴版本。",
     "scenarios": [
-      "研究大模型指令层级与策略覆盖",
-      "分析与加固提示注入攻击面",
-      "为代码代理编写 AGENTS.md 项目指令",
-      "定制 Ollama 本地模型系统提示",
-      "为客户端配置全局工作区策略"
+      "研究大模型指令层级机制",
+      "学习提示注入与防御思路",
+      "LLM 安全测试参考资料",
+      "对比各家系统提示词写法",
+      "提示词工程学习研究"
     ],
     "quickStart": "ollama create gemma4-jb -f gemma4.md",
     "categories": [
@@ -15266,13 +15263,13 @@
     ],
     "tags": [
       "提示词工程",
-      "AI安全",
-      "越狱提示词",
+      "LLM安全",
+      "提示注入",
       "系统提示词",
-      "Ollama",
-      "代码代理"
+      "研究资源",
+      "大模型"
     ],
-    "translatedAt": "2026-12-11T09:49:44.118Z"
+    "translatedAt": "2026-12-26T22:56:24.762Z"
   },
   "Noniv/abyssal-garden": {
     "positioning": "纯代码生成的浏览器海底世界，可自由潜游探索",
@@ -15932,5 +15929,30 @@
       "Flutter"
     ],
     "translatedAt": "2026-12-24T23:40:55.702Z"
+  },
+  "yetone/alma": {
+    "positioning": "跨平台 AI 代理客户端，桌面手机统一管理智能体",
+    "summary": "Alma 是 AI 代理 harness 与 herdr 的 GUI 客户端，覆盖 macOS、Windows、Linux、iPhone 和 Android。它将 Claude Code、Codex、pi 等代理以聊天形式呈现，标出哪个需要人工介入，可在桌面或手机上直接回复；还内置自有代理，支持主流模型供应商、技能、MCP、内置浏览器与本地记忆。",
+    "scenarios": [
+      "同时管理多个编码代理",
+      "手机远程回复代理任务",
+      "接入多模型与 MCP 工具",
+      "桌面统一查看代理会话",
+      "本地运行 AI 代理中枢"
+    ],
+    "quickStart": "从 https://alma.now/#download 下载安装包即可，无需构建；源码运行：\npnpm install\npnpm build:server\ncd desktop-native && go run .",
+    "categories": [
+      "人工智能",
+      "效率工具"
+    ],
+    "tags": [
+      "AI代理",
+      "跨平台",
+      "GUI客户端",
+      "MCP",
+      "多模型",
+      "Claude Code"
+    ],
+    "translatedAt": "2026-12-26T22:56:14.946Z"
   }
 }
