@@ -590,29 +590,29 @@
     "translatedAt": "2026-12-24T23:41:25.874Z"
   },
   "lissy93/dashy": {
-    "positioning": "可自托管的个人仪表盘，打造 Homelab 专属导航主页",
-    "summary": "Dashy 是一款高度可定制的自托管仪表盘，适用于 Homelab 与个人服务导航。支持实时状态监控、动态小部件、多主题与图标包、UI 可视化编辑，并提供多用户认证、SSO、云端加密备份等安全功能。配置简单，通过 YAML 文件或界面即可管理，支持 Docker 一键部署。",
+    "positioning": "可自托管的个人仪表盘，集中管理服务入口与状态",
+    "summary": "Dashy 是一个高度可定制的自托管个人主页，专为 homelab 用户集中管理各类应用与服务入口设计。支持实时状态监控、信息小部件、多主题与图标包，可通过 YAML 文件或内置 UI 编辑器配置。还内置即时搜索、键盘快捷键、多用户认证与 SSO、多页面支持、云备份同步等能力，并提供 30 多种语言界面。",
     "scenarios": [
-      "Homelab 服务统一导航入口",
-      "自托管应用在线状态监控",
-      "浏览器个性化起始页",
-      "多应用聚合工作台视图",
-      "内部工具与链接门户"
+      "Homelab 服务导航主页",
+      "自托管应用状态监控",
+      "浏览器起始页定制",
+      "团队内部工具入口管理",
+      "树莓派/NAS 轻量部署"
     ],
-    "quickStart": "docker run -p 4000:8080 lissy93/dashy\ndocker run -d \\\n  -p 4000:8080 \\\n  -v /path/to/your/user-data:/app/user-data \\\n  --name my-dashboard \\\n  --restart=always \\\n  lissy93/dashy:latest",
+    "quickStart": "docker run -p 4000:8080 lissy93/dashy\ndocker run -d -p 4000:8080 -v /path/to/your/user-data:/app/user-data --name my-dashboard --restart=always lissy93/dashy:latest",
     "categories": [
       "自托管服务",
       "效率工具"
     ],
     "tags": [
-      "自托管",
       "仪表盘",
-      "导航主页",
+      "自托管",
       "Homelab",
+      "起始页",
       "Docker",
-      "Vue"
+      "状态监控"
     ],
-    "translatedAt": "2026-12-17T01:00:25.709Z"
+    "translatedAt": "2026-12-29T02:34:01.244Z"
   },
   "imDazui/Tvlist-awesome-m3u-m3u8": {
     "positioning": "电视直播源资源汇总，收录国内外IPTV与M3U播放列表",
@@ -2052,16 +2052,16 @@
     "translatedAt": "2026-10-21T17:37:33.167Z"
   },
   "xuanyustudio/LocalMiniDrama": {
-    "positioning": "本地离线运行的 AI 短剧生成工具，从剧本到成片一站式完成",
-    "summary": "一款本地优先的 AI 短剧与漫剧生成工具，覆盖故事生成、剧本编辑、角色/场景/道具制作、分镜生成到视频合成的完整流程，支持列表与画布双视图管理。接入通义、火山 Seedance、可灵、Gemini 等多家 AI 服务商，素材与数据全部保存在本机 SQLite 与本地文件中，不上云。",
+    "positioning": "本地离线运行的 AI 短剧生成工具，从故事到成片一站式完成",
+    "summary": "LocalMiniDrama 是一款开源本地 AI 短剧与漫剧生成桌面工具（Electron），覆盖故事生成、剧本编辑、角色/场景/道具提取、分镜制作、图片视频生成到自动合成全流程。支持通义、火山 Seedance、可灵、Gemini 等多家 AI 服务商，提供列表与画布双视图编排，剧本与素材数据全部存储在本机，无订阅费用。",
     "scenarios": [
       "批量生产 AI 短剧与漫剧",
-      "隐私敏感的剧本视频创作",
+      "剧本素材需保留在本机的创作",
       "低成本体验 AI 视频全流程",
-      "短剧工作流可视化管理",
-      "二次开发接入新 AI 服务商"
+      "小说长文改编成短剧视频",
+      "二次开发接入自有 AI 服务商"
     ],
-    "quickStart": "git clone https://github.com/xuanyustudio/LocalMiniDrama.git\ncd LocalMiniDrama\ncd backend-node && npm install\ncp configs/config.example.yaml configs/config.yaml\nnpm run migrate && npm start\ncd frontweb && npm install && npm run dev",
+    "quickStart": "git clone https://github.com/xuanyustudio/LocalMiniDrama.git\ncd LocalMiniDrama\ncd backend-node && npm install\ncp configs/config.example.yaml configs/config.yaml   # 填入 API Key\nnpm run migrate && npm start\ncd frontweb && npm install && npm run dev",
     "categories": [
       "人工智能",
       "效率工具"
@@ -2071,10 +2071,9 @@
       "视频生成",
       "本地离线",
       "分镜制作",
-      "Electron",
-      "Vue3"
+      "Electron"
     ],
-    "translatedAt": "2026-12-22T01:43:23.577Z"
+    "translatedAt": "2026-12-29T02:33:44.055Z"
   },
   "hicocos/tg-vault": {
     "positioning": "自托管的 Telegram 多账号转存与多云归档平台",
@@ -2280,27 +2279,28 @@
     "translatedAt": "2026-10-21T17:37:56.001Z"
   },
   "Hypostasis-Cat/HypoMux": {
-    "positioning": "Windows 多网卡聚合工具，多线路叠加提升下载吞吐",
-    "summary": "HypoMux 是一款面向 Windows 的开源多网卡聚合与分流工具，基于 Go 与 Wails v3 构建。它把下载任务的多个连接分配到有线、Wi-Fi、热点等多张活动网卡，实现连接级负载分配与智能流量调度，提供系统代理和虚拟网卡两种运行模式。支持按进程、域名、IP 的精细路由规则、加密 DNS、实时链路诊断，并可与 Clash 等代理软件联动。",
+    "positioning": "Windows 多网卡聚合工具，多线路带宽叠加加速下载",
+    "summary": "HypoMux 是开源的 Windows 多网卡聚合与分流工具，可将有线、Wi-Fi、手机热点等多条线路同时用于 Steam、IDM 等下载任务，实现多路径传输与智能流量调度。提供系统代理与虚拟网卡两种运行模式，支持按进程、域名或 IP 分流，并内置网络诊断与 DoH/DoT 加密 DNS。基于 Go 与 Wails v3 构建，桌面界面无需常驻管理员权限。",
     "scenarios": [
-      "Steam、IDM 多线程大文件下载",
-      "游戏平台更新器并发下载加速",
-      "有线宽带与 Wi-Fi 热点带宽叠加",
-      "与 Clash 等代理软件联动分流",
-      "多链路网络状态实时监控诊断"
+      "Steam/IDM 多线程下载提速",
+      "有线与手机热点带宽叠加",
+      "WeGame 等不支持代理的应用",
+      "多线路延迟丢包诊断",
+      "加密 DNS 保护解析隐私"
     ],
-    "quickStart": "go install github.com/wailsapp/wails/v3/cmd/wails3@v3.0.0\npnpm --dir desktop/frontend install --frozen-lockfile\nwails3 dev",
+    "quickStart": "见 README",
     "categories": [
-      "效率工具"
+      "效率工具",
+      "安全隐私"
     ],
     "tags": [
       "多网卡聚合",
       "网络加速",
-      "Windows",
-      "下载加速",
-      "流量分流"
+      "下载提速",
+      "流量分流",
+      "Windows"
     ],
-    "translatedAt": "2026-12-22T01:47:01.302Z"
+    "translatedAt": "2026-12-29T02:33:42.333Z"
   },
   "OpenBMB/PilotDeck": {
     "positioning": "开源Agent操作系统：白盒记忆、智能路由、后台常驻",
@@ -2527,28 +2527,28 @@
   },
   "hooosberg/AgentLimb": {
     "positioning": "开源 Chrome 扩展+本地 MCP 桥，让 AI 代理操控真实浏览器",
-    "summary": "AgentLimb 是 MIT 开源的 Chrome 扩展与 100% 本地 MCP 桥接器，让 Claude Code、Codex、Cursor 等任意 MCP 客户端控制你日常登录的真实 Chrome 浏览器。支持后台多标签页并发操作、多浏览器配置路由、免系统弹窗的原生文件上传，并提供网络请求捕获、控制台日志、JS 执行等 17 个工具。全程本地运行，零云端中继、零遥测、零 npm 运行时依赖。",
+    "summary": "AgentLimb 是 MIT 开源的 Chrome 扩展与 100% 本地 MCP 桥，让任何 MCP 客户端（Claude Code、Codex、Cursor 等）接管你日常使用的真实 Chrome，保留登录态与扩展。支持后台多标签页并行控制且不抢占前台焦点，提供原生静默文件上传、多 Profile 路由、网络/控制台捕获等 17 个工具，零云端中转、零遥测、零 npm 运行时依赖。",
     "scenarios": [
-      "AI 自动填写网页表单",
-      "批量上传内容与发布",
-      "多账号浏览器并行操作",
-      "网页调试与数据采集",
-      "自动化重复浏览器任务"
+      "AI 代理自动化网页操作",
+      "内容批量发布与表单填写",
+      "复用登录态执行浏览器任务",
+      "多账号多 Profile 并行管理",
+      "抓取网页网络与控制台日志"
     ],
-    "quickStart": "bash scripts/install.sh --client-name \"WorkBuddy\" --client-kind \"workbuddy\"\npowershell -ExecutionPolicy Bypass -File scripts/install.ps1 --client-name WorkBuddy --client-kind workbuddy\nnode bin/agentlimb.mjs status",
+    "quickStart": "node --version\nbash scripts/install.sh --client-name \"WorkBuddy\" --client-kind \"workbuddy\"\npowershell -ExecutionPolicy Bypass -File scripts/install.ps1 --client-name WorkBuddy --client-kind workbuddy",
     "categories": [
       "人工智能",
       "效率工具"
     ],
     "tags": [
-      "Chrome扩展",
-      "MCP",
       "浏览器自动化",
+      "MCP",
+      "Chrome扩展",
       "AI代理",
       "本地优先",
-      "开源"
+      "多标签控制"
     ],
-    "translatedAt": "2026-12-20T22:39:55.558Z"
+    "translatedAt": "2026-12-29T02:33:39.047Z"
   },
   "34306/vphone-aio": {
     "positioning": "一键脚本在 Mac 上运行已越狱的 iOS 虚拟手机",
@@ -3005,30 +3005,28 @@
     "translatedAt": "2026-10-21T17:39:25.707Z"
   },
   "pmh1314520/MCTier": {
-    "positioning": "跨网络虚拟局域网组网工具，无需公网IP即可游戏联机协作",
-    "summary": "MCTier 基于 EasyTier 与 WebRTC，将不同网络环境下的 Windows 与 Android 设备组入同一虚拟局域网，无需公网 IP 即可实现局域网游戏联机。除组网外还内置语音频道、聊天室、文件夹共享、屏幕共享与远程控制等协作功能，并支持扫码邀请、公开大厅广场和私有化部署信令服务。",
+    "positioning": "基于 EasyTier 的跨网络虚拟局域网联机工具",
+    "summary": "MCTier 基于 EasyTier 与 WebRTC，把不同网络下的设备组成同一个虚拟局域网，无需公网 IP 即可联机 Minecraft、泰拉瑞亚等局域网游戏。除组网外还内置语音频道、聊天室、文件夹共享、屏幕共享与远程控制等功能，支持 Windows 10/11 与 Android 双端，并可自建信令服务实现私有化部署。",
     "scenarios": [
       "Minecraft 等局域网游戏联机",
+      "与好友跨网络开黑联机",
       "跨网络访问本地开发调试服务",
-      "小团队语音协作与文件共享",
-      "手机与电脑远程互控协助",
-      "好友间屏幕共享与聊天室"
+      "小团队语音与屏幕共享协作",
+      "手机与电脑互控远程协助"
     ],
     "quickStart": "见 README",
     "categories": [
       "游戏娱乐",
-      "其他"
+      "效率工具"
     ],
     "tags": [
       "虚拟局域网",
       "游戏联机",
       "EasyTier",
-      "语音协作",
-      "远程控制",
-      "Minecraft"
+      "WebRTC",
+      "跨平台联机"
     ],
-    "sourceHash": "2cedaeea5ad202ad51356c59c3367a577c507ce66b59dd3e94d591f0c647054f",
-    "translatedAt": "2026-11-14T23:13:59.947Z"
+    "translatedAt": "2026-12-29T02:33:47.002Z"
   },
   "Jaksay/Linux-Router": {
     "positioning": "一键把 Debian/Armbian 设备变成带 Web 控制台的路由器",
@@ -3338,14 +3336,14 @@
     "translatedAt": "2026-10-21T17:40:03.023Z"
   },
   "MartinDelophy/ai-video-editor": {
-    "positioning": "浏览器本地运行的 AI 视频编辑器，人与 AI 共用时间线",
-    "summary": "Timeline Studio 是一个本地优先、运行在浏览器中的开源 AI 视频编辑器，提供类剪映的多轨时间线，集成 WebGPU AI 音乐生成、多语言配音、自动字幕、数字人和水印修复等能力，模型推理不上传素材。它还提供 Agent Skill 和 WebMCP 接口，让 Codex、Claude Code 等 AI 代理与创作者操作同一份可编辑时间线，并通过 WebCodecs 离线导出 MP4。",
+    "positioning": "浏览器本地运行的 AI 视频编辑器，人与 AI 智能体共用时间线",
+    "summary": "Timeline Studio 是一款在浏览器中本地优先运行的 AI 视频编辑器，提供剪映风格的多轨时间线，支持配音生成、自动字幕、AI 音乐、水印修复、视频超分和数字人等功能，模型通过 WebGPU/WASM 本地推理，媒体无需上传后端。项目内置 Agent Skill 与 WebMCP 工具，Codex、Claude Code 等 AI 智能体可与人在同一时间线上规划并执行剪辑，最终离线导出 MP4。",
     "scenarios": [
-      "浏览器内剪辑短视频",
-      "AI 生成配音与自动字幕",
-      "本地去除水印并修复画质",
-      "生成数字人口播视频",
-      "AI 代理自动化剪辑流程"
+      "浏览器内多轨视频剪辑",
+      "本地生成配音与自动字幕",
+      "AI 音乐生成与水印修复",
+      "数字人说话头像视频制作",
+      "AI 智能体自动化剪辑视频"
     ],
     "quickStart": "git clone https://github.com/MartinDelophy/ai-video-editor.git\ncd ai-video-editor\nnpm install\nnpm run dev",
     "categories": [
@@ -3353,14 +3351,13 @@
       "效率工具"
     ],
     "tags": [
-      "视频编辑",
-      "AI配音",
-      "自动字幕",
-      "数字人",
+      "AI视频剪辑",
+      "浏览器应用",
       "WebGPU",
-      "本地优先"
+      "自动字幕",
+      "数字人"
     ],
-    "translatedAt": "2026-11-23T00:24:32.883Z"
+    "translatedAt": "2026-12-29T02:33:42.230Z"
   },
   "HaujetZhao/SubTap": {
     "positioning": "字幕点读英语精听工具，点句即播、分级词库标注生词",
@@ -4062,26 +4059,28 @@
   },
   "AIEraDev/Clypra": {
     "positioning": "基于 Rust 与 GPU 加速的免费开源视频编辑器",
-    "summary": "Clypra 是一款 MIT 协议下完全免费的桌面视频编辑器，基于 Rust、Tauri v2 与 React 19 构建。它通过 VideoToolbox、D3D11VA、VAAPI 等硬件解码实现低于 10ms 的帧解码延迟，配合 GPU 原生渲染提供帧级精准的多轨时间线。支持 MP4、MOV、ProRes/H.264 等多格式导入导出，无水印、无订阅、无功能限制。",
+    "summary": "Clypra 是一款基于 Rust、Tauri v2 和 React 19 构建的桌面视频编辑器，支持多轨时间线、音频编辑、文字与合成特效，帧解码低于 10ms 并采用 GPU 原生渲染。采用 MIT 协议，无订阅、无水印、无导出限制，核心剪辑功能无需注册账号。",
     "scenarios": [
-      "短视频与 vlog 剪辑",
-      "多轨时间线精细剪辑",
-      "高清视频多格式导出",
-      "字幕文字特效与合成",
-      "跨平台桌面视频制作"
+      "多轨道视频剪辑与精修",
+      "无水印导出商用视频",
+      "自媒体视频内容制作",
+      "音频波形剪辑与混音",
+      "本地离线剪辑创作"
     ],
-    "quickStart": "brew install AIEraDev/tap/clypra\ngit clone https://github.com/AIEraDev/clypra.git\ncd clypra\nnpm ci\nnpm run tauri dev",
+    "quickStart": "brew install AIEraDev/tap/clypra\n\ngit clone https://github.com/AIEraDev/clypra.git\ncd clypra\nnpm ci\ncp .env.example .env\nnpm run setup:sidecars\nnpm run tauri dev",
     "categories": [
-      "设计资源"
+      "效率工具",
+      "其他"
     ],
     "tags": [
-      "视频剪辑",
+      "视频编辑",
+      "开源",
       "GPU加速",
-      "开源免费",
       "跨平台",
-      "Tauri"
+      "Tauri",
+      "Rust"
     ],
-    "translatedAt": "2026-12-05T01:58:50.204Z"
+    "translatedAt": "2026-12-29T02:33:42.283Z"
   },
   "SkyBlue997/enableMacosAI": {
     "positioning": "国行 Mac 一键解锁完整 Apple 智能与新 Siri 的工具",
@@ -5786,29 +5785,29 @@
     "translatedAt": "2026-12-16T08:59:27.737Z"
   },
   "linshenkx/prompt-optimizer": {
-    "positioning": "AI 提示词优化工具，一键优化提示词提升 AI 输出质量",
-    "summary": "Prompt Optimizer 是一款开源 AI 提示词优化工具，支持一键优化、多轮迭代改进、变量模板和 Arena 多模型对比评测，帮助用户写出结构更清晰的提示词并获得更好的 AI 输出。它集成 OpenAI、Gemini、DeepSeek 等主流模型，还提供文生图与视频提示词工作区，并可通过 MCP 接入 Claude Desktop、Cursor 等客户端。提供网页版、桌面应用、Chrome 扩展和 Docker 部署四种使用方式，数据默认本地存储。",
+    "positioning": "AI 提示词优化工具，一键优化提示词提升输出质量",
+    "summary": "Prompt Optimizer 是一款开源 AI 提示词优化工具，支持一键优化、多轮迭代改进和多模型对比评测，帮助用户写出更清晰的提示词并获得更好的 AI 输出。它提供 Web 应用、桌面应用、Chrome 扩展和 Docker 四种使用方式，集成 OpenAI、Gemini、DeepSeek 等主流模型，并支持图像与视频提示词优化以及 MCP 集成。",
     "scenarios": [
-      "优化系统提示词与用户提示词",
-      "多模型对比挑选合适模型",
-      "沉淀可复用的提示词模板资产",
-      "文生图与视频提示词创作",
-      "通过 MCP 集成到 AI 编程工具"
+      "优化提示词提升 AI 回复质量",
+      "同一任务对比多个模型表现",
+      "沉淀管理可复用的提示词资产",
+      "通过 MCP 在 AI 助手中调用",
+      "自托管私有化部署使用"
     ],
-    "quickStart": "# 在线使用：https://prompt.always200.com\ndocker run -d -p 8081:80 --restart unless-stopped --name prompt-optimizer linshen/prompt-optimizer",
+    "quickStart": "docker run -d -p 8081:80 --restart unless-stopped --name prompt-optimizer linshen/prompt-optimizer\ndocker compose --env-file .env -f docker/docker-compose.yml up -d",
     "categories": [
       "人工智能",
       "效率工具"
     ],
     "tags": [
       "提示词优化",
-      "提示词工程",
       "LLM",
-      "多模型对比",
+      "提示词工程",
+      "Chrome扩展",
       "MCP",
-      "Chrome扩展"
+      "多模型"
     ],
-    "translatedAt": "2026-12-22T01:43:44.526Z"
+    "translatedAt": "2026-12-29T02:33:51.168Z"
   },
   "ResearAI/AutoFigure-Edit": {
     "positioning": "将论文方法文本自动转为可编辑SVG科研插图的AI工具",
@@ -5986,16 +5985,16 @@
     "translatedAt": "2026-12-25T23:31:03.858Z"
   },
   "rustfs/rustfs": {
-    "positioning": "Rust 打造的高性能 S3 兼容分布式对象存储",
-    "summary": "RustFS 是用 Rust 构建的高性能分布式对象存储系统，兼容 S3 API，支持与 MinIO、Ceph 等平台迁移共存。采用 Apache 2.0 许可证，针对数据湖、AI 与大数据工作负载优化，内置 Web 控制台、服务端加密、版本控制、纠删码与 K8s Helm 部署等企业级特性。",
+    "positioning": "Rust 编写的高性能开源 S3 兼容对象存储系统",
+    "summary": "RustFS 是用 Rust 构建的分布式对象存储系统，提供广泛的 S3 API 兼容性，针对数据湖、AI 与大数据工作负载优化。它采用 Apache 2.0 宽松许可证，支持纠删码、版本控制、服务端加密、桶复制与 Web 控制台等企业级特性，并可与 MinIO、Ceph 等 S3 兼容平台迁移共存。",
     "scenarios": [
-      "数据湖与 AI 训练数据存储",
-      "私有化部署替代 MinIO",
-      "Kubernetes 云原生存储",
-      "大数据高吞吐存储",
-      "边缘与 IoT 设备存储"
+      "搭建自托管对象存储服务",
+      "数据湖与大数据存储底座",
+      "AI 训练数据的存储方案",
+      "从 MinIO 平滑迁移数据",
+      "云原生 Kubernetes 部署"
     ],
-    "quickStart": "curl -O https://rustfs.com/install_rustfs.sh && bash install_rustfs.sh\nmkdir -p data logs && chown -R 10001:10001 data logs\ndocker run -d -p 9000:9000 -p 9001:9001 -v $(pwd)/data:/data -v $(pwd)/logs:/logs rustfs/rustfs:latest\ndocker compose -f docker-compose-simple.yml up -d",
+    "quickStart": "curl -O https://rustfs.com/install_rustfs.sh && bash install_rustfs.sh\ndocker run -d -p 9000:9000 -p 127.0.0.1:9001:9001 -v $(pwd)/data:/data -v $(pwd)/logs:/logs rustfs/rustfs:latest",
     "categories": [
       "自托管服务",
       "DevOps运维"
@@ -6005,10 +6004,10 @@
       "S3兼容",
       "Rust",
       "分布式存储",
-      "数据湖",
-      "MinIO"
+      "MinIO替代",
+      "数据湖"
     ],
-    "translatedAt": "2026-12-20T22:40:05.968Z"
+    "translatedAt": "2026-12-29T02:33:55.213Z"
   },
   "subframe7536/maple-font": {
     "positioning": "圆润连字等宽编程字体，中英文 2:1 完美对齐",
@@ -6711,14 +6710,14 @@
     "translatedAt": "2026-12-08T06:31:04.912Z"
   },
   "code-yeongyu/oh-my-openagent": {
-    "positioning": "终端 AI 编排代理，一条命令调度多模型完成任务",
-    "summary": "OmO 是一个终端 AI 代理工具，输入 ultrawork (ulw) 关键词即可让代理先读代码库、规划、逐步验证直到完成工作。输入 mass ulw 可将任务拆解成多代理执行图，各部分并行运行在最合适的模型上。内置基于 git 仓库的记忆系统避免重复解释需求，支持 Claude、ChatGPT、Kimi、GLM 等订阅登录，技能按需加载。",
+    "positioning": "终端AI智能体编排工具，一句话驱动多模型完成复杂任务",
+    "summary": "OmO 是一个终端 AI 智能体工具，一条 omo 命令即可将提示词转化为研究成果、演示文稿或前后端代码。在提示中加入 ultrawork 关键词，智能体会先读懂代码库、规划并逐步验证；输入 mass ulw 则将任务拆解为智能体图并行执行，各环节由最合适的模型负责并校验结果。内置基于 git 仓库的记忆系统避免重复犯错，支持 Claude、ChatGPT、Kimi、GLM 等订阅登录混用模型。",
     "scenarios": [
-      "上万来源的深度调研",
-      "全栈开发与代码重构",
-      "复杂任务多代理并行执行",
-      "大规模代码库迁移改造",
-      "搭建机器学习流水线"
+      "复杂代码重构与迁移",
+      "海量资料深度调研",
+      "全栈功能开发",
+      "机器学习流水线搭建",
+      "多模型混合降本提效"
     ],
     "quickStart": "curl -fsSL https://get.omo.dev/install.sh | bash\nomo",
     "categories": [
@@ -6726,14 +6725,13 @@
       "CLI工具"
     ],
     "tags": [
-      "AI代理",
+      "AI智能体",
       "多模型编排",
-      "自动编程",
-      "终端工具",
-      "记忆系统",
-      "任务拆解"
+      "命令行工具",
+      "编程助手",
+      "记忆系统"
     ],
-    "translatedAt": "2026-12-01T09:02:34.616Z"
+    "translatedAt": "2026-12-29T02:33:59.961Z"
   },
   "siderolabs/talos": {
     "positioning": "为 Kubernetes 而生的安全、不可变、极简操作系统",
@@ -7307,38 +7305,39 @@
     "translatedAt": "2026-11-07T00:23:13.214Z"
   },
   "ccfos/huatuo": {
-    "positioning": "基于 eBPF 的 Linux 内核级可观测性与自动追踪平台",
-    "summary": "华佗（HUATUO）是滴滴开源、已进入 CNCF Landscape 的云原生操作系统可观测性项目。它融合 kprobes、tracepoints、ftrace 与 eBPF 等内核动态追踪技术，以低于 1% 的性能开销提供内存、CPU 调度、网络、块 I/O 等子系统的细粒度指标，支持事件驱动的运行时上下文捕获、AutoTracing 自动快照与持续性能剖析。项目可对接 Prometheus、Grafana、Pyroscope、Elasticsearch 等主流观测栈，自动关联 Kubernetes 容器标签，并覆盖 GPU、NPU 等异构算力硬件。",
+    "positioning": "基于 eBPF 的 Linux 内核级可观测性平台，内置 MCP 服务",
+    "summary": "HUATUO 是滴滴开源、已进入 CNCF Landscape 的云原生操作系统可观测性项目，结合 kprobes、tracepoints、ftrace 与 eBPF 技术，提供内核级细粒度指标、运行时上下文自动捕获与 AutoTracing 自动追踪，性能开销低于 1%。内置 MCP 服务器，可将内核遥测数据接入 AI 助手进行故障调查、热点剖析与基线对比，并兼容 Prometheus、Grafana 等主流观测生态。",
     "scenarios": [
-      "云原生系统故障排查",
-      "CPU/IO 性能抖动定位",
-      "持续性能剖析与调优",
-      "K8s 集群内核监控",
-      "AI 算力基础设施观测"
+      "云原生环境性能抖动排查",
+      "CPU 与 IO 突增故障定位",
+      "系统持续性能剖析",
+      "GPU/NPU 异构算力监控",
+      "AI 助手内核遥测分析"
     ],
     "quickStart": "docker run --privileged --pid=host --cgroupns=host --network=host -v /sys:/sys -v /run:/run huatuo/huatuo-bamai:latest\ncurl -s localhost:19704/metrics\nmake compose-dev-up",
     "categories": [
-      "DevOps运维"
+      "DevOps运维",
+      "人工智能"
     ],
     "tags": [
       "eBPF",
-      "可观测性",
       "Linux内核",
+      "可观测性",
       "性能剖析",
-      "Kubernetes",
-      "云原生"
+      "MCP",
+      "Kubernetes"
     ],
-    "translatedAt": "2026-12-10T08:28:28.045Z"
+    "translatedAt": "2026-12-29T02:33:56.600Z"
   },
   "moeru-ai/airi": {
-    "positioning": "开源 AI 数字生命容器，实时语音陪伴还能陪你玩游戏",
-    "summary": "AIRI 是复刻 Neuro-sama 的开源 AI 伙伴项目，让你轻松拥有属于自己的数字生命。它支持实时语音对话、VRM 与 Live2D 虚拟形象驱动，能玩 Minecraft、Factorio 等游戏，也可在 Discord、Telegram、iMessage 中聊天。项目基于 WebGPU 等 Web 技术构建，桌面端可调用 CUDA/Metal 加速，覆盖浏览器、Windows、macOS 与移动端，并接入 OpenAI、Claude、DeepSeek 等数十家 LLM 服务商。",
+    "positioning": "开源自托管 AI 虚拟伙伴，支持语音对话和游戏陪玩",
+    "summary": "AIRI 是受 Neuro-sama 启发的开源数字生命项目，支持 Live2D 和 VRM 虚拟形象，提供实时语音聊天、长期记忆、说话检测等能力。它可以在浏览器、Windows/macOS 桌面端和移动端运行，能够陪你玩 Minecraft 和 Factorio，还能接入 Discord、Telegram、iMessage 等平台聊天，并支持 OpenAI、Claude、Ollama 等数十种 LLM 提供商。",
     "scenarios": [
-      "打造个人 AI 虚拟主播",
-      "桌面端 AI 语音陪伴",
-      "AI 陪玩 Minecraft 与 Factorio",
-      "Discord、Telegram 群聊互动",
-      "Live2D 与 VRM 形象展示"
+      "打造个人 AI 伴侣或电子宠物",
+      "AI 虚拟主播直播陪伴",
+      "让 AI 自动玩 Minecraft、Factorio",
+      "在 Discord、Telegram 与 AI 聊天",
+      "VRM / Live2D 数字人形象展示"
     ],
     "quickStart": "winget install MoeruAI.AIRI\nbrew install --cask airi\nnix run github:moeru-ai/airi",
     "categories": [
@@ -7346,14 +7345,14 @@
       "游戏娱乐"
     ],
     "tags": [
-      "AI伙伴",
+      "AI伴侣",
       "虚拟主播",
-      "实时语音",
+      "语音对话",
       "Live2D",
       "VRM",
-      "数字生命"
+      "游戏陪玩"
     ],
-    "translatedAt": "2026-12-17T01:00:26.522Z"
+    "translatedAt": "2026-12-29T02:33:53.517Z"
   },
   "pipecat-ai/pipecat": {
     "positioning": "开源Python框架，用于构建实时语音与多模态AI智能体",
@@ -10844,28 +10843,28 @@
     "translatedAt": "2026-12-09T04:14:08.712Z"
   },
   "Loyalsoldier/clash-rules": {
-    "positioning": "面向 Clash Premium 内核的每日自动更新分流规则集",
-    "summary": "本项目为 Clash Premium 内核及其 GUI 客户端（如 ClashX Pro、Clash for Windows、clash-verge-rev、OpenClash 等）提供 RULE-SET 规则集，涵盖直连、代理、广告、私有网络、Apple、Google、Telegram IP 段、中国大陆 IP 等多种列表。数据来源于 v2ray-rules-dat、domain-list-community、dnsmasq-china-list 等知名项目，并通过 GitHub Actions 每天自动构建。只需在配置文件中添加 rule-providers 和 rules 即可使用，支持白名单与黑名单两种配置模式。",
+    "positioning": "Clash Premium 内核分流规则集，每日自动更新",
+    "summary": "本项目为 Clash Premium 内核及其 GUI 客户端（ClashX Pro、Clash for Windows、clash-verge-rev 等）提供规则集（RULE-SET），涵盖直连、代理、广告拦截、Apple、Google、Telegram 等 13 组域名与 IP 列表。数据来源于 v2ray-rules-dat、dnsmasq-china-list、geoip 等知名项目，通过 GitHub Actions 每天早上 6:30 自动构建，并提供白名单与黑名单两种配置模式。",
     "scenarios": [
-      "Clash 客户端流量分流",
-      "广告域名过滤拦截",
-      "国内网站与 IP 直连",
-      "Telegram IP 段走代理",
-      "OpenClash 软路由规则配置"
+      "Clash 客户端国内外流量分流",
+      "广告与跟踪域名拦截",
+      "软路由家庭网关分流配置",
+      "Telegram 服务精确路由",
+      "iCloud 等国内可直连服务分流"
     ],
-    "quickStart": "见 README",
+    "quickStart": "rule-providers:\n  reject:\n    type: http\n    behavior: domain\n    url: \"https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/reject.txt\"\n    path: ./ruleset/reject.yaml\n    interval: 86400\n\n  direct:\n    type: http\n    behavior: domain\n    url: \"https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/direct.txt\"\n    path: ./ruleset/direct.yaml\n    interval: 86400\n\n  proxy:\n    type: http\n    behavior: domain\n    url: \"https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/proxy.txt\"\n    path: ./ruleset/proxy.yaml\n    interval: 86400\n\nrules:\n  - RULE-SET,proxy,PROXY\n  - RULE-SET,direct,DIRECT",
     "categories": [
       "安全隐私"
     ],
     "tags": [
       "Clash",
-      "规则集",
-      "代理分流",
+      "分流规则",
+      "代理",
       "广告拦截",
-      "GFWList"
+      "GFWList",
+      "每日更新"
     ],
-    "sourceHash": "fd7b8606972215c86389070b7ca9c7106074b1b7559fb0a38050c1b6b9f7ac71",
-    "translatedAt": "2026-11-14T23:16:43.380Z"
+    "translatedAt": "2026-12-29T02:34:37.418Z"
   },
   "bytebase/bytebase": {
     "positioning": "开源数据库治理平台，统一管控变更、访问与合规",
@@ -11575,27 +11574,28 @@
     "translatedAt": "2026-10-21T17:53:05.438Z"
   },
   "jerrykuku/luci-theme-argon": {
-    "positioning": "OpenWrt LuCI 主题，自定义登录背景与明暗模式",
-    "summary": "Argon 是一款简洁清爽的 OpenWrt LuCI 主题，内置 Argon Config 配置面板，无需额外插件即可管理主题设置。支持用图片或视频自定义登录页背景，提供经典侧边栏与居中卡片两种登录布局，明暗模式可手动切换或跟随系统。对大多数第三方 LuCI 应用做了布局与表格适配，桌面和移动端均响应式显示。",
+    "positioning": "清爽美观的 OpenWrt LuCI 主题，可定制登录页与明暗模式",
+    "summary": "Argon 是一款简洁清爽的 OpenWrt LuCI 主题，内置 Argon Config 配置面板，无需额外插件即可管理主题外观。支持用图片或视频自定义登录背景、两种登录布局，以及明暗模式的自动与手动切换。对主流第三方 LuCI 应用做了桌面与移动端适配，并提供 Bing、Unsplash、Wallhaven 在线壁纸。",
     "scenarios": [
       "美化 OpenWrt 路由器管理界面",
       "自定义路由器登录页背景",
-      "明暗模式自适应的管理主题",
-      "适配第三方 LuCI 插件界面",
-      "移动端管理路由器界面"
+      "明暗模式跟随系统切换",
+      "适配第三方 LuCI 应用界面",
+      "移动端路由器管理优化"
     ],
     "quickStart": "opkg update\nopkg install ./luci-theme-argon_*.ipk\napk update\napk add --allow-untrusted ./luci-theme-argon-*.apk",
     "categories": [
-      "自托管服务"
+      "自托管服务",
+      "设计资源"
     ],
     "tags": [
       "OpenWrt",
       "LuCI",
       "路由器",
-      "主题美化",
+      "主题",
       "明暗模式"
     ],
-    "translatedAt": "2026-12-22T01:45:05.198Z"
+    "translatedAt": "2026-12-29T02:34:10.083Z"
   },
   "tiimgreen/github-cheat-sheet": {
     "positioning": "Git 与 GitHub 实用技巧与隐藏功能速查表",
@@ -12111,29 +12111,29 @@
     "translatedAt": "2026-10-21T17:53:53.623Z"
   },
   "f/prompts.chat": {
-    "positioning": "全球最大的开源AI提示词库，支持社区分享与自托管",
-    "summary": "prompts.chat（原名 Awesome ChatGPT Prompts）是一个由社区共同维护的AI提示词集合，适用于 ChatGPT、Claude、Gemini 等主流AI助手，提供 CSV、Markdown 和 Hugging Face 数据集等多种格式。除提示词分享外，还提供提示词工程互动教程、儿童提示词游戏，并支持通过 CLI、MCP Server 和 Claude Code 插件集成，也可自托管为组织私有提示词库。",
+    "positioning": "全球最大的开源 AI 提示词库，支持私有自托管",
+    "summary": "prompts.chat（前身 Awesome ChatGPT Prompts）是一个社区驱动的 AI 提示词分享与收藏平台，收录的提示词适用于 ChatGPT、Claude、Gemini、Llama 等主流模型。除提示词外，还提供机器人与机器人团队分享、免费交互式提示工程教程、面向 8-14 岁儿童的趣味学习，以及带品牌定制和认证功能的私有化部署方案，并可通过 CLI 和 MCP 服务器集成到 AI 工具中。",
     "scenarios": [
-      "为AI对话寻找高质量提示词",
-      "团队自建私有提示词库",
-      "为AI工具接入MCP提示词服务",
-      "系统学习提示词工程",
-      "儿童AI沟通启蒙教育"
+      "为 AI 助手查找优质提示词",
+      "企业自建私有提示词库",
+      "系统学习提示工程技巧",
+      "儿童游戏化学习 AI 对话",
+      "通过 MCP 接入编程助手"
     ],
-    "quickStart": "npx prompts.chat new my-prompt-library\ncd my-prompt-library",
+    "quickStart": "npx prompts.chat new my-prompt-library\ncd my-prompt-library\ngit clone https://github.com/f/prompts.chat.git\ncd prompts.chat\nnpm install && npm run setup",
     "categories": [
       "人工智能",
       "学习资源"
     ],
     "tags": [
-      "提示词工程",
+      "提示词",
+      "提示工程",
       "ChatGPT",
-      "LLM",
       "自托管",
-      "开源社区",
-      "MCP"
+      "MCP",
+      "开源"
     ],
-    "translatedAt": "2026-12-10T08:28:26.202Z"
+    "translatedAt": "2026-12-29T02:34:06.387Z"
   },
   "tw93/Pake": {
     "positioning": "一条命令把任意网页打包成轻量桌面应用",
@@ -15662,14 +15662,14 @@
     "translatedAt": "2026-12-24T23:40:48.527Z"
   },
   "betterblueblue/blue-editor": {
-    "positioning": "约3.4MB的免费开源本地Markdown所见即所得编辑器",
-    "summary": "Blue Editor 是基于 Tauri 2 + Rust + ProseMirror 的本地 Markdown 编辑器，安装包仅约 3.4MB，直接读写本地文件，免注册、断网可用。原生支持 9 种 Mermaid 图表与 KaTeX 公式实时预览，内置六套文房风皮肤、本地时光机快照和中文一键排版。写完可一键复制到微信公众号、知乎、掘金，或导出 PNG 长图、Word、PDF 和单文件 HTML。",
+    "positioning": "轻快的本地 Markdown 编辑器，所见即所得一键排版发布",
+    "summary": "基于 Tauri 2 + Rust + ProseMirror 构建，Windows 安装包仅约 3.4 MiB，打开与写作响应轻快。直接读写本地 Markdown 文件，免注册、断网可用，内置 Mermaid 图表、KaTeX 公式、6 套浅深皮肤与本地历史快照。写完可一键复制到公众号、知乎、掘金，或导出长图、Word、PDF、EPUB 电子书。",
     "scenarios": [
-      "公众号、知乎文章排版发布",
-      "技术笔记与工作总结写作",
-      "编写含流程图时序图的文档",
-      "断网环境下的纯本地写作",
-      "长文大纲跳转与结构整理"
+      "撰写公众号与自媒体文章",
+      "记录技术笔记与工作总结",
+      "导出长图与电子书",
+      "断网环境的本地写作",
+      "编写含 Mermaid 图表的文档"
     ],
     "quickStart": "brew tap betterblueblue/tap\nbrew install --cask blue-editor\nscoop bucket add betterblueblue https://github.com/betterblueblue/scoop-bucket\nscoop install betterblueblue/blue-editor",
     "categories": [
@@ -15679,11 +15679,11 @@
       "Markdown编辑器",
       "所见即所得",
       "本地优先",
-      "Mermaid图表",
-      "Tauri",
-      "公众号排版"
+      "公众号排版",
+      "Mermaid",
+      "跨平台"
     ],
-    "translatedAt": "2026-12-22T01:44:23.693Z"
+    "translatedAt": "2026-12-29T02:33:41.131Z"
   },
   "trycua/cua": {
     "positioning": "让 AI 智能体操控桌面与浏览器的开源自动化框架及基准",
