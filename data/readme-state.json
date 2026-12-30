@@ -51,8 +51,8 @@
     "ShenSeanChen/waku-agent": {
       "active": true,
       "starredAt": "2026-10-21T09:13:31Z",
-      "fingerprint": "blob:004623ef56fbe636244701cf7554478533a00620",
-      "lastAttemptAt": "2026-12-07T01:22:15.741Z"
+      "fingerprint": "blob:3051fe1a88b30448fe04d8efd8cc1fc15abdd2e7",
+      "lastAttemptAt": "2026-12-30T00:54:39.477Z"
     },
     "anywhere-labs/dsh-desktop": {
       "active": true,
@@ -326,8 +326,8 @@
     "iAmCorey/Wake": {
       "active": true,
       "starredAt": "2026-08-23T02:36:25Z",
-      "fingerprint": "blob:8c5f19747f8a757f239f2679a41bd617394d5568",
-      "lastAttemptAt": "2026-12-22T23:55:43.428Z"
+      "fingerprint": "blob:85160598da40e799b929ee95c027ef8df5e0826c",
+      "lastAttemptAt": "2026-12-30T00:54:41.145Z"
     },
     "geeklee/srt-whiteboard-animation": {
       "active": true,
@@ -434,8 +434,8 @@
     "AIsouler/MyClash": {
       "active": true,
       "starredAt": "2026-07-29T02:31:20Z",
-      "fingerprint": "blob:bc5b5f8a8288ac966aa323e2c70d559428d2d3b2",
-      "lastAttemptAt": "2026-12-22T23:55:46.978Z"
+      "fingerprint": "blob:8a523dca8999936915832eeef0a7031cbc2cf8eb",
+      "lastAttemptAt": "2026-12-30T00:54:41.764Z"
     },
     "MDX-Tom/gpt-instruct": {
       "active": true,
@@ -668,8 +668,8 @@
     "jackwener/OpenCLI": {
       "active": true,
       "starredAt": "2026-05-27T09:56:49Z",
-      "fingerprint": "blob:0af6c054b4ed5be02119992ffc43788e47e279b9",
-      "lastAttemptAt": "2026-12-22T23:55:51.369Z"
+      "fingerprint": "blob:612ecef4c75ff2c40b7f41d31a43f0034c656341",
+      "lastAttemptAt": "2026-12-30T00:54:43.736Z"
     },
     "daeuniverse/dae": {
       "active": true,
@@ -716,8 +716,8 @@
     "himomohi/AirTranslate": {
       "active": true,
       "starredAt": "2026-05-22T10:06:01Z",
-      "fingerprint": "blob:69a29ca6a683b81f674bec587dd64e9934df25c9",
-      "lastAttemptAt": "2026-12-22T23:55:51.927Z"
+      "fingerprint": "blob:0857bcaca17cb2b8ccff5cdb799e886ece6c8243",
+      "lastAttemptAt": "2026-12-30T00:54:44.197Z"
     },
     "buoooou/v2ray-clash-clients-download": {
       "active": true,
@@ -782,8 +782,8 @@
     "cosmicstack-labs/mercury-agent": {
       "active": true,
       "starredAt": "2026-04-27T22:02:19Z",
-      "fingerprint": "blob:ba78c3150b745d9e92407a15e205e3dc3c4b4fba",
-      "lastAttemptAt": "2026-12-08T06:30:40.294Z"
+      "fingerprint": "blob:1b44bc5569b13079901c7c3859188d8d5eb1d854",
+      "lastAttemptAt": "2026-12-30T00:54:45.284Z"
     },
     "YaoFANGUK/video-subtitle-remover": {
       "active": true,
@@ -1111,8 +1111,8 @@
     "readest/readest": {
       "active": true,
       "starredAt": "2026-02-13T07:05:33Z",
-      "newPending": false,
-      "fingerprint": "blob:402d18df6e40dc3df3a47c7e9d77e9c6d25d9417"
+      "fingerprint": "blob:8d6fc0ecef705e7073108157437bcab0f812489f",
+      "lastAttemptAt": "2026-12-30T00:54:52.489Z"
     },
     "sipeed/picoclaw": {
       "active": true,
@@ -1314,8 +1314,8 @@
     "hesreallyhim/awesome-claude-code": {
       "active": true,
       "starredAt": "2025-09-08T09:32:10Z",
-      "fingerprint": "blob:f41aca83923491b844f4b0f6fa441bb4718cc4b2",
-      "lastAttemptAt": "2026-12-22T23:56:01.741Z"
+      "fingerprint": "blob:5ef8f620e42cf724fef1c8bc581ddbc12008076e",
+      "lastAttemptAt": "2026-12-30T00:54:55.193Z"
     },
     "winfunc/opcode": {
       "active": true,
@@ -1374,7 +1374,8 @@
     "TG-Twilight/AWAvenue-Ads-Rule": {
       "active": true,
       "starredAt": "2025-08-03T18:13:25Z",
-      "fingerprint": "blob:fa14ff63c16ed8d0fec78a68503c4c2c33dda6c3"
+      "fingerprint": "blob:22d9590bf00557214e9fe5677289321dc835e312",
+      "lastAttemptAt": "2026-12-30T00:54:55.884Z"
     },
     "spin311/MicrosoftRewardsWebsite": {
       "active": true,
@@ -1552,8 +1553,8 @@
     "WEIFENG2333/VideoCaptioner": {
       "active": true,
       "starredAt": "2025-02-07T13:46:46Z",
-      "newPending": false,
-      "fingerprint": "blob:161ae3a714bac3258d9f6b88fcf817dd75a9a442"
+      "fingerprint": "blob:ffd6917a5fef89fab3a909af5cbcb139b30d0523",
+      "lastAttemptAt": "2026-12-30T00:54:57.775Z"
     },
     "ZingerLittleBee/dockerman.app": {
       "active": true,
@@ -2486,14 +2487,14 @@
     "zhayujie/CowAgent": {
       "active": true,
       "starredAt": "2023-06-22T21:49:50Z",
-      "fingerprint": "blob:53c62843b9a9f242667204cd634687e6f08181d3",
-      "lastAttemptAt": "2026-12-22T23:56:14.185Z"
+      "fingerprint": "blob:3f16428c7577e71a10f520cd3d4623517e28ac2d",
+      "lastAttemptAt": "2026-12-30T00:55:06.333Z"
     },
     "langbot-app/LangBot": {
       "active": true,
       "starredAt": "2023-06-22T19:06:39Z",
-      "fingerprint": "blob:84ca64e29669b744f4add21b45d81e0e4c1da855",
-      "lastAttemptAt": "2026-12-22T23:56:14.204Z"
+      "fingerprint": "blob:053892ff44afddd09268c80640caf77a94ca8b23",
+      "lastAttemptAt": "2026-12-30T00:55:06.364Z"
     },
     "YunYouJun/birthday": {
       "active": true,
@@ -2534,8 +2535,8 @@
     "jesseduffield/lazygit": {
       "active": true,
       "starredAt": "2023-06-07T04:45:44Z",
-      "fingerprint": "blob:313f8f4097e357a87a4f8131767bc216b71e073f",
-      "lastAttemptAt": "2026-12-22T23:56:14.544Z"
+      "fingerprint": "blob:a4d786b5bf4505194a5fa8db7401b6abb805d407",
+      "lastAttemptAt": "2026-12-30T00:55:06.673Z"
     },
     "spacedriveapp/spacedrive": {
       "active": true,
@@ -2641,8 +2642,8 @@
     "langgenius/dify": {
       "active": true,
       "starredAt": "2023-05-15T02:40:02Z",
-      "fingerprint": "blob:54d3113d44931c2f617de2be2996a7cb6df51532",
-      "lastAttemptAt": "2026-12-16T08:59:33.426Z"
+      "fingerprint": "blob:628902fede4aecb7e68c0c31e6b466ab64f07110",
+      "lastAttemptAt": "2026-12-30T00:55:07.583Z"
     },
     "labring/FastGPT": {
       "active": true,
@@ -3641,8 +3642,8 @@
     "nicolargo/glances": {
       "active": true,
       "starredAt": "2021-09-23T00:57:51Z",
-      "fingerprint": "blob:fd6eb767952af898ca4bf1bc38cad2dd8445f49c",
-      "lastAttemptAt": "2026-12-22T23:56:24.211Z"
+      "fingerprint": "blob:c421ed2b69e062711d1770338572812edb23e6c0",
+      "lastAttemptAt": "2026-12-30T00:55:14.296Z"
     },
     "jlevy/the-art-of-command-line": {
       "active": true,
@@ -3788,14 +3789,14 @@
     "RayrenSX/iPhoneMirror": {
       "active": true,
       "starredAt": "2026-12-22T05:09:31Z",
-      "lastAttemptAt": "2026-12-22T23:55:34.765Z",
-      "fingerprint": "blob:af4c799b2bc460c548529a33c57b575428eab752"
+      "lastAttemptAt": "2026-12-30T00:54:38.547Z",
+      "fingerprint": "blob:3e1fdca4f313deba6abd38e07d8be99acb2a6a99"
     },
     "trycua/cua": {
       "active": true,
       "starredAt": "2026-12-22T05:07:54Z",
-      "lastAttemptAt": "2026-12-22T23:55:34.786Z",
-      "fingerprint": "blob:329676d9d6aaea16d62a106d0c88ab2bb74879a9"
+      "lastAttemptAt": "2026-12-30T00:54:38.583Z",
+      "fingerprint": "blob:0f759da1f17f2417c4870f4fbe0e5c99b3112db2"
     },
     "OpenBMB/MiniCPM-o": {
       "active": true,
