@@ -2504,28 +2504,28 @@
     "translatedAt": "2026-12-24T23:40:51.534Z"
   },
   "tt-a1i/archify": {
-    "positioning": "AI 编程助手的图表技能，把想法或代码库变成交互式可视化",
-    "summary": "Archify 是面向 Claude Code、Codex、Cursor 等 AI 编程助手的 Agent Skill，支持 10 种图表类型，可将想法、文档或代码库生成经过验证、可离线浏览的独立交互式 HTML 图表。内置架构诊断能发现依赖环、耦合模块与复杂度热点，还支持故事视频、PR 讲解、单页解答，以及 .excalidraw 与 .pptx 导出。",
+    "positioning": "AI 编程智能体的交互式图表生成技能，支持代码库架构诊断",
+    "summary": "Archify 是面向 Claude Code、Codex、Cursor 等 AI 编程智能体的开源技能，用一句话描述或直接读取代码库，即可生成经过校验的独立交互式 HTML 图表，并支持离线 Shift+E 直接编辑。提供 10 种图表类型、架构诊断（依赖环、模块耦合、复杂度热点）、一页式解答页、故事视频与 PR 图解，可导出 Excalidraw、PNG、MP4 等格式。",
     "scenarios": [
-      "梳理陌生代码库的架构结构",
-      "生成 PR 变更讲解图",
-      "API 与缓存调用流程梳理",
-      "技术方案演示与团队分享",
-      "生成故障复盘时间线"
+      "向智能体一句话生成架构图",
+      "阅读代码库生成带源码依据的架构图",
+      "架构诊断：依赖环与耦合热点",
+      "PR 变更可视化与 CI 防漂移检查",
+      "生成一页式技术问题解答页"
     ],
-    "quickStart": "npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent cursor --global --copy --yes\nnpx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent cursor --agent codex --agent claude-code --agent opencode --agent github-copilot --agent devin --global --copy --yes\ndsh plugin --profile web add @tt-a1i/archify-dsh@1.2.0",
+    "quickStart": "npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent cursor --global --copy --yes\ndsh plugin --profile web add @tt-a1i/archify-dsh@1.2.0",
     "categories": [
-      "数据可视化",
-      "效率工具"
+      "人工智能",
+      "数据可视化"
     ],
     "tags": [
       "AI智能体",
       "架构图",
-      "交互式图表",
+      "图表生成",
       "代码分析",
-      "Agent技能"
+      "Claude Code"
     ],
-    "translatedAt": "2026-12-23T23:49:17.639Z"
+    "translatedAt": "2026-12-31T00:34:21.779Z"
   },
   "hooosberg/AgentLimb": {
     "positioning": "开源 Chrome 扩展+本地 MCP 桥，让 AI 代理操控真实浏览器",
@@ -3436,29 +3436,29 @@
     "translatedAt": "2026-10-21T17:40:14.868Z"
   },
   "jundot/omlx": {
-    "positioning": "面向 Apple Silicon 的本地 LLM 推理服务器，菜单栏可视管理",
-    "summary": "oMLX 是基于 MLX 的推理服务器，为 Apple Silicon 优化，支持连续批处理与热内存/SSD 两级 KV 缓存，前缀缓存跨请求甚至重启后仍可复用。它提供 OpenAI 与 Anthropic 兼容 API，可同时服务文本 LLM、视觉语言、OCR、嵌入和重排模型，并配套原生 macOS 菜单栏应用与 Web 管理面板，支持多模型加载、LRU 淘汰、模型固定和 HuggingFace 在线下载。",
+    "positioning": "Mac 菜单栏管理的 Apple Silicon 本地 LLM 推理服务器",
+    "summary": "oMLX 是面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理与内存+SSD 两级 KV 缓存，兼容 OpenAI 和 Anthropic API。可在同一服务器中共载 LLM、视觉、OCR、嵌入与重排模型，通过原生 macOS 菜单栏应用或 CLI 管理，并内置 Web 管理面板、聊天界面和 HuggingFace 模型下载器。",
     "scenarios": [
-      "在 Mac 上本地运行大语言模型",
-      "为 Claude Code 等编码工具提供后端",
-      "本地部署视觉语言与 OCR 模型",
-      "搭建本地嵌入与文档重排服务",
-      "多模型常驻缓存与按需自动切换"
+      "本地部署大模型服务",
+      "为 AI 编程工具供模型",
+      "搭建私有 OpenAI 兼容接口",
+      "本地运行视觉与 OCR 模型",
+      "多模型按需加载与切换"
     ],
-    "quickStart": "brew tap jundot/omlx https://github.com/jundot/omlx\nbrew install jundot/omlx/omlx --with-custom-kernel\nomlx start\nomlx serve --model-dir ~/models",
+    "quickStart": "brew install --cask omlx\nomlx serve --model-dir ~/models",
     "categories": [
       "人工智能",
       "自托管服务"
     ],
     "tags": [
-      "LLM 推理",
-      "Apple Silicon",
-      "macOS",
       "MLX",
-      "OpenAI 兼容 API",
-      "本地部署"
+      "本地推理",
+      "macOS",
+      "OpenAI兼容",
+      "KV缓存",
+      "菜单栏应用"
     ],
-    "translatedAt": "2026-12-23T23:49:17.242Z"
+    "translatedAt": "2026-12-31T00:34:21.670Z"
   },
   "twpayne/chezmoi": {
     "positioning": "跨多台机器安全地管理 dotfiles 的命令行工具",
@@ -3760,28 +3760,29 @@
     "translatedAt": "2026-12-24T23:41:05.359Z"
   },
   "FrizzleM/SideInstaller": {
-    "positioning": "在 iPhone 上直接安装 SideStore，无需电脑",
-    "summary": "SideInstaller 是一款免费开源的 iOS 应用，把通常需要电脑完成的配对、签名与安装步骤全部搬到手机端，让用户直接装好 SideStore 和 LiveContainer 进行侧载。全程本地运行，Apple 账号凭据不离开设备，无服务器、无统计收集。还支持为应用开启 JIT、模拟 GPS 位置以及通过快捷指令管理已侧载应用。",
+    "positioning": "免电脑在 iPhone 上直接安装 SideStore 的开源侧载工具",
+    "summary": "SideInstaller 是一款开源 iOS 应用，可在设备本地完成配对、签名与安装，把 SideStore 和 LiveContainer 直接装到 iPhone/iPad 上，全程无需电脑。Apple 凭据仅在本地使用，无服务器、无统计，代码完全可审计。还内置快捷指令集成、JIT 启用、位置模拟和开发者门户等附加工具。",
     "scenarios": [
-      "没有电脑时在 iPhone 侧载应用",
-      "安装 SideStore 与 LiveContainer",
-      "为调试应用一键开启 JIT",
-      "通过快捷指令模拟 GPS 位置",
-      "管理并刷新已侧载的应用"
+      "无电脑环境侧载 iOS 应用",
+      "iPhone 上自装 SideStore",
+      "为侧载应用启用 JIT",
+      "快捷指令每日自动刷新签名",
+      "模拟 GPS 位置与路线"
     ],
     "quickStart": "curl -fsSL https://raw.githubusercontent.com/FrizzleM/siboot/main/ashell/install.sh | sh",
     "categories": [
       "移动开发",
-      "安全隐私"
+      "效率工具"
     ],
     "tags": [
       "iOS",
       "侧载",
       "SideStore",
-      "免电脑安装",
-      "Swift"
+      "IPA安装",
+      "免电脑",
+      "快捷指令"
     ],
-    "translatedAt": "2026-12-23T23:49:19.280Z"
+    "translatedAt": "2026-12-31T00:34:26.076Z"
   },
   "rokartur/BetterCmdTab": {
     "positioning": "免费开源的 macOS ⌘Tab 窗口切换器",
@@ -4719,14 +4720,14 @@
     "translatedAt": "2026-10-21T17:42:39.900Z"
   },
   "handsomestWei/patent-disclosure-skill": {
-    "positioning": "中国专利 AI 技能：挖掘专利点、编写交底书、解读与审查答复",
-    "summary": "这是一个遵循 AgentSkills 标准的 AI 技能包，内含交底书编写、专利布局、申请文件、案卷会稿等 11 个子技能，覆盖发明、实用新型、外观设计三类专利。它能从项目材料中挖掘可申请的专利点并生成可交付的交底书与附图，还能通俗解读公开专利、沉淀为 Obsidian 知识库。此外提供著录检索、政策简报与审查答复辅助，并支持外接专利检索与生图 MCP 扩展。",
+    "positioning": "中国专利智能助手：挖专利点、写交底书、解读专利、辅助审查答复",
+    "summary": "这是一套面向中国专利场景的 Agent 技能合集，覆盖发明、实用新型和外观设计三类专利。它能从项目材料中挖掘可申请的专利点、完成查新与脱敏，生成含结构图的可编辑交底书与申请文件，并支持 1+N 保护型专利布局、权利要求对照与审查意见答复辅助。公开专利可被解读成通俗笔记与图谱沉淀进 Obsidian，形成可检索、可关联的私有专利知识库，还能追踪审查政策动向。",
     "scenarios": [
-      "研发人员从项目材料挖专利点写交底书",
-      "规划核心加外围的 1+N 专利布局",
-      "通俗解读公开专利并沉淀到 Obsidian",
-      "拆解审查意见并起草答复稿",
-      "跟踪审查政策动向出影响简报"
+      "研发人员撰写专利交底书",
+      "读懂公开专利的权利要求",
+      "规划 1+N 专利保护布局",
+      "辅助起草审查意见答复",
+      "跟踪审查政策动向"
     ],
     "quickStart": "见 README",
     "categories": [
@@ -4736,12 +4737,11 @@
     "tags": [
       "专利",
       "交底书",
-      "AI技能",
       "Obsidian",
       "审查答复",
-      "Python"
+      "AI技能"
     ],
-    "translatedAt": "2026-12-23T23:49:24.475Z"
+    "translatedAt": "2026-12-31T00:34:29.262Z"
   },
   "saltpi/Aria.X": {
     "positioning": "面向苹果生态的原生下载管理器，内置 aria2 引擎",
@@ -6011,16 +6011,16 @@
     "translatedAt": "2026-12-29T02:33:55.213Z"
   },
   "subframe7536/maple-font": {
-    "positioning": "圆润连字等宽编程字体，中英文 2:1 完美对齐",
-    "summary": "Maple Mono 是一款开源等宽编程字体，采用圆角字形设计，内置智能连字、可变字重与 Nerd Font 图标，覆盖丰富的 Unicode 符号。中英文字符宽度严格 2:1 对齐，支持简繁日韩四种 CJK 字形，让多语言文本和 Markdown 表格保持整齐。同时提供细粒度的 OpenType 特性与构建配置，可在浏览器中定制生成专属字体。",
+    "positioning": "圆角连字等宽编程字体，中英文宽度完美 2:1 对齐",
+    "summary": "Maple Mono 是一款开源等宽编程字体，采用圆润字形设计，内置智能连字、字符变体和原生 Nerd Font 图标，支持可变字重与三种字宽。简繁日韩字形与拉丁字符严格 2:1 等宽，中英混排和 Markdown 表格不会错位，并提供细粒度的 OpenType 特性配置，可在浏览器 Playground 中定制生成专属字体版本。",
     "scenarios": [
-      "IDE 与终端界面美化",
-      "中英文混排对齐排版",
-      "Markdown 表格整齐显示",
-      "自定义生成专属编程字体",
-      "网页字体嵌入加载"
+      "IDE 与终端编程显示",
+      "Markdown 中英混排表格对齐",
+      "终端 Nerd Font 图标美化",
+      "网页字体嵌入加载",
+      "定制个人专属编程字体"
     ],
-    "quickStart": "# Scoop (Windows)\nscoop bucket add nerd-fonts\nscoop install Maple-Mono-NF\n# Homebrew (macOS, Linux)\nbrew install --cask font-maple-mono-nf\n# Arch Linux (archlinuxcn)\nparu -S ttf-maplemono-nf-unhinted",
+    "quickStart": "scoop bucket add nerd-fonts\nscoop install Maple-Mono-NF\nbrew install --cask font-maple-mono-nf\nparu -S ttf-maplemono-nf-unhinted",
     "categories": [
       "设计资源",
       "效率工具"
@@ -6029,11 +6029,11 @@
       "等宽字体",
       "编程字体",
       "连字",
-      "Nerd Font",
-      "中英文对齐",
-      "可变字重"
+      "Nerd Font 图标",
+      "可变字重",
+      "中英混排"
     ],
-    "translatedAt": "2026-11-23T00:24:54.356Z"
+    "translatedAt": "2026-12-31T00:34:27.573Z"
   },
   "HuLaSpark/HuLa": {
     "positioning": "基于 Rust+Vue3 的高性能跨平台即时通讯应用",
@@ -7381,29 +7381,29 @@
     "translatedAt": "2026-12-25T23:31:14.575Z"
   },
   "murtaza-nasir/speakr": {
-    "positioning": "自托管的AI语音转写与智能笔记平台，数据完全自主可控",
-    "summary": "Speakr 是一个自托管的音频转写与笔记应用，可将录音整理为可搜索、可共享的知识库。它支持多种转写引擎（OpenAI、WhisperX、腾讯云 ASR 等）、说话人分离、AI 摘要与跨录音语义搜索，并提供多用户协作、SSO 单点登录和 REST API。所有数据保存在自己的服务器上，隐私可控。",
+    "positioning": "自托管的录音转写、摘要与智能问答应用",
+    "summary": "Speakr 是一个自托管的 Web 应用，用于录制、转写和摘要会议、访谈、讲座等音频。转写文本与音频同步联动并可区分说话人，支持通过内置助手对单条录音或整个资料库提问，摘要和转写可使用本地模型或云端服务。此外还提供会议机器人接入 Teams/Zoom、文件夹标签管理、录音共享、版本历史与 REST API 等功能。",
     "scenarios": [
-      "会议录音转写与纪要生成",
-      "讲座与访谈内容整理归档",
-      "跨录音语义搜索与问答",
-      "团队多用户录音共享协作",
-      "播客视频字幕制作"
+      "团队会议记录与纪要生成",
+      "研究访谈转写与资料整理",
+      "课程讲座学习笔记提炼",
+      "桌游聚会录音回顾总结",
+      "客户沟通存档与共享协作"
     ],
-    "quickStart": "mkdir speakr && cd speakr\nmkdir -p uploads instance\nwget https://raw.githubusercontent.com/murtaza-nasir/speakr/master/config/docker-compose.example.yml -O docker-compose.yml\nwget https://raw.githubusercontent.com/murtaza-nasir/speakr/master/config/env.example -O .env\nnano .env\ndocker compose up -d",
+    "quickStart": "mkdir speakr && cd speakr\nmkdir -p uploads instance\ncurl -fL -o docker-compose.yml https://raw.githubusercontent.com/murtaza-nasir/speakr/master/config/docker-compose.example.yml\ncurl -fL -o .env https://raw.githubusercontent.com/murtaza-nasir/speakr/master/config/env.example\ndocker compose up -d",
     "categories": [
-      "人工智能",
-      "自托管服务"
+      "自托管服务",
+      "人工智能"
     ],
     "tags": [
       "语音转写",
-      "自托管",
-      "说话人识别",
-      "AI摘要",
       "会议记录",
-      "Docker部署"
+      "AI摘要",
+      "说话人识别",
+      "自托管",
+      "Docker"
     ],
-    "translatedAt": "2026-12-23T23:49:31.860Z"
+    "translatedAt": "2026-12-31T00:34:30.585Z"
   },
   "Talisik/Downlodr": {
     "positioning": "支持 1800+ 平台的桌面视频下载管理器",
@@ -8708,30 +8708,28 @@
     "translatedAt": "2026-11-11T00:12:25.690Z"
   },
   "libnyanpasu/clash-nyanpasu": {
-    "positioning": "多内核代理管理器，集流量分析与Material You界面于一体",
-    "summary": "Clash Nyanpasu 是一款跨平台的桌面代理管理工具，支持管理 Mihomo、Clash Rust、Meow 等多个代理内核，并提供订阅配置管理与 YAML/JavaScript/Lua 配置增强能力。它内置连接检查与流量分析（按进程、目标、规则等维度），可自定义仪表盘部件，采用 Tauri + React 构建，界面遵循 Material You 设计风格。",
+    "positioning": "集成多内核与流量分析的桌面代理管理器",
+    "summary": "Clash Nyanpasu 是一款支持 Mihomo、ClashRS、Meow 等多内核的代理管理器，覆盖 Windows、macOS 和 Linux。它集订阅与配置管理、YAML/JavaScript/Lua 配置增强、连接检查和按进程与目标的流量分析于一体，并提供可自定义的 Material You 界面。应用内可直接管理系统代理与 TUN 模式，基于 Rust、Tauri 和 React 构建。",
     "scenarios": [
-      "管理多个代理内核切换",
-      "导入订阅与本地配置",
-      "按进程分析流量去向",
-      "控制系统代理和TUN模式",
-      "自定义信息仪表盘"
+      "管理多代理内核与订阅配置",
+      "分析进程与目标的流量走向",
+      "一键切换系统代理或 TUN 模式",
+      "用 YAML、JS、Lua 增强配置",
+      "自定义仪表盘与主题界面"
     ],
     "quickStart": "见 README",
     "categories": [
-      "安全隐私",
-      "其他"
+      "安全隐私"
     ],
     "tags": [
       "代理管理",
+      "Clash",
       "Rust",
       "Tauri",
-      "Material You",
       "流量分析",
       "跨平台"
     ],
-    "sourceHash": "bdc510c9c6168f85e6b4adc05d04cc18871fa6d00cfc7b2e5bbb56af602f0873",
-    "translatedAt": "2026-11-15T23:29:39.248Z"
+    "translatedAt": "2026-12-31T00:34:41.913Z"
   },
   "CareyWang/sub-web": {
     "positioning": "基于 Vue 3 的订阅转换前端界面，自动生成订阅配置链接",
@@ -8807,30 +8805,29 @@
     "translatedAt": "2026-11-12T01:41:36.394Z"
   },
   "certimate-go/certimate": {
-    "positioning": "开源免费的自托管 SSL 证书全流程自动化管理工具",
-    "summary": "Certimate 是一款完全开源免费的自托管 SSL 证书 ACME 工具，通过可视化工作流实现证书申请、部署、续期、监控的全流程自动化。零依赖开箱即用，无需安装数据库或运行时，内存占用仅约 20 MB，支持 70+ 域名注册商和 160+ 部署目的地，兼容 Let's Encrypt、ZeroSSL、Google Trust Services 等多家 ACME CA。",
+    "positioning": "自托管 SSL 证书自动化管理工具，申请部署续期全流程可视化",
+    "summary": "开源免费的自托管 ACME 证书工具，通过可视化工作流实现证书申请、部署、续期、监控全流程自动化。支持 Let's Encrypt、ZeroSSL 等 CA，兼容 70+ 域名注册商和 160+ 部署目标（CDN、负载均衡、Kubernetes 等）。零依赖、内存占用仅约 20MB，数据本地存储，开箱即用。",
     "scenarios": [
-      "云服务器 HTTPS 证书自动续期",
-      "通配符和多域名证书批量申请",
-      "证书自动部署到 CDN 与负载均衡",
-      "Kubernetes 集群证书管理",
-      "证书到期监控与消息通知"
+      "自托管网站 HTTPS 证书自动化",
+      "多域名与泛域名证书统一管理",
+      "云上 CDN、负载均衡证书自动部署",
+      "Kubernetes 集群证书续期分发",
+      "证书到期监控与多渠道提醒"
     ],
-    "quickStart": "docker run -d \\\n  --name certimate \\\n  --restart unless-stopped \\\n  -p 8090:8090 \\\n  -v /etc/localtime:/etc/localtime:ro \\\n  -v /etc/timezone:/etc/timezone:ro \\\n  -v $(pwd)/data:/app/pb_data \\\n  certimate/certimate:latest\n\n./certimate serve",
+    "quickStart": "./certimate serve\ndocker run -d \\\n  --name certimate \\\n  --restart unless-stopped \\\n  -p 8090:8090 \\\n  -v /etc/localtime:/etc/localtime:ro \\\n  -v /etc/timezone:/etc/timezone:ro \\\n  -v $(pwd)/data:/app/pb_data \\\n  certimate/certimate:latest",
     "categories": [
       "自托管服务",
-      "DevOps运维"
+      "安全隐私"
     ],
     "tags": [
       "SSL证书",
       "ACME",
       "Let's Encrypt",
-      "自动化部署",
-      "自托管",
-      "HTTPS"
+      "HTTPS",
+      "自动化",
+      "自托管"
     ],
-    "sourceHash": "d911d7956677e85ceb7863da93206282bd06d69ca1d135da67cda518228a8909",
-    "translatedAt": "2026-11-15T23:29:47.480Z"
+    "translatedAt": "2026-12-31T00:34:32.900Z"
   },
   "acmesh-official/acme.sh": {
     "positioning": "纯 Shell 编写的 ACME 客户端，自动签发续期 SSL/TLS 证书",
@@ -9008,13 +9005,13 @@
   },
   "Huanshere/VideoLingo": {
     "positioning": "一键全自动的AI视频字幕翻译与配音工具",
-    "summary": "VideoLingo 集语音识别、字幕切割、翻译对齐与 AI 配音于一体，通过 Streamlit 界面一键处理视频。支持 yt-dlp 下载 YouTube 视频、词级时间戳对齐、AI 术语库保证译名一致，配音支持 GPT-SoVITS、OpenAI、Edge TTS 等多种方案，甚至可以克隆原声。项目提供 HTTP API 便于脚本化批量处理，并支持 Docker 部署。",
+    "summary": "VideoLingo 整合语音识别、字幕切割、翻译对齐与AI配音，通过 Streamlit 界面一键完成视频本地化全流程。支持词级时间轴对齐、自定义术语库保证翻译一致性，并可选用 GPT-SoVITS、CosyVoice 等多种 TTS 方案实现声音克隆配音。",
     "scenarios": [
-      "YouTube 视频搬运与本地化",
-      "为外语视频添加双语字幕",
-      "视频 AI 配音与声音克隆",
-      "短视频出海多语言翻译",
-      "批量制作本地化字幕"
+      "搬运外语视频并生成字幕",
+      "为视频添加双语字幕",
+      "声音克隆视频配音",
+      "YouTube视频下载翻译",
+      "视频内容多语言本地化"
     ],
     "quickStart": "git clone https://github.com/Huanshere/VideoLingo.git && cd VideoLingo\nuv run start.py\ndocker build -t videolingo .\ndocker run -d -p 8501:8501 --gpus all videolingo",
     "categories": [
@@ -9025,12 +9022,11 @@
       "视频翻译",
       "字幕生成",
       "AI配音",
-      "声音克隆",
       "语音识别",
-      "本地化"
+      "声音克隆",
+      "视频处理"
     ],
-    "sourceHash": "91e1da6174423c0676278bd395bfccdff7c00f410a782624d2c4998ecf1ccd6f",
-    "translatedAt": "2026-11-14T00:27:35.247Z"
+    "translatedAt": "2026-12-31T00:34:32.319Z"
   },
   "tsgrgo/windows-update-disabler": {
     "positioning": "轻量批处理脚本，一键彻底禁用 Windows 自动更新",
@@ -10052,27 +10048,28 @@
     "translatedAt": "2026-10-21T17:51:03.814Z"
   },
   "rooktwo/rectg": {
-    "positioning": "Telegram 中文频道群组导航目录，按主题发现优质资源",
-    "summary": "RecTG 收录了数百个 Telegram 中文频道与群组，按技术、资讯、资源、生活等主题分类整理，并提供远程工作、开源项目、限免软件等专题导航。网页版支持按名称、拼音或链接搜索和收藏，用户可通过 GitHub Issues 免费提交频道收录。",
+    "positioning": "Telegram 中文频道群组导航，按主题精选推荐优质资源",
+    "summary": "RecTG 收录数百个 Telegram 中文频道和群组，按新闻快讯、数码科技、开发运维、影视动漫、游戏娱乐等二十余个主题分类整理。提供网页版支持按名称、拼音或链接搜索，并通过 GitHub 接受免费提交收录。",
     "scenarios": [
-      "寻找优质中文频道资源",
-      "按主题发现新频道群组",
-      "搜索特定频道或群组",
-      "提交收录自己的频道",
-      "查找远程工作等专题资源"
+      "按主题发现优质TG频道",
+      "搜索中文群组资源",
+      "找科技开发学习类频道",
+      "免费提交频道收录",
+      "查找远程工作与开源动态"
     ],
     "quickStart": "见 README",
     "categories": [
+      "学习资源",
       "效率工具"
     ],
     "tags": [
       "Telegram",
       "频道导航",
-      "资源目录",
-      "群组推荐",
-      "中文社区"
+      "资源推荐",
+      "中文社区",
+      "资源分享"
     ],
-    "translatedAt": "2026-12-23T23:49:35.168Z"
+    "translatedAt": "2026-12-31T00:34:40.244Z"
   },
   "lollipopkit/flutter_server_box": {
     "positioning": "Flutter+Rust 打造的跨平台服务器管理与监控工具箱",
@@ -11889,14 +11886,14 @@
     "translatedAt": "2026-10-21T17:53:36.214Z"
   },
   "jeessy2/ddns-go": {
-    "positioning": "自动将公网 IPv4/IPv6 解析到域名的 DDNS 工具",
-    "summary": "ddns-go 是用 Go 编写的动态域名解析工具，自动获取公网 IPv4 或 IPv6 地址并同步到阿里云、腾讯云、Cloudflare、Dnspod 等 20 余家域名服务商。它支持网页端配置、多域名与多级域名解析、Webhook 通知，可跨 Mac、Windows、Linux 及 ARM 等架构以服务方式常驻运行。",
+    "positioning": "简单易用的 DDNS 工具，自动同步公网 IP 到域名解析",
+    "summary": "DDNS-GO 自动获取公网 IPv4 或 IPv6 地址，并更新对应域名的 DNS 记录，支持阿里云、腾讯云、Cloudflare、GoDaddy 等数十家域名服务商及自定义 Callback。它提供网页配置界面和日志查看，支持多域名、多服务商同时解析、TTL 设置与 Webhook 通知，可跨 Mac、Windows、Linux 及 ARM、x86、RISC-V 架构运行。",
     "scenarios": [
-      "家庭宽带动态域名解析",
-      "公网 IP 变化自动更新记录",
-      "NAS 远程访问域名绑定",
-      "IPv6 地址动态解析",
-      "多 DNS 服务商统一管理"
+      "家庭宽带动态 IP 绑定域名",
+      "IPv6 环境下的域名解析",
+      "群晖 NAS 远程访问配置",
+      "多域名多服务商统一管理",
+      "自托管服务公网可达"
     ],
     "quickStart": "docker run -d --name ddns-go --restart=always --net=host -v /opt/ddns-go:/root jeessy/ddns-go\nsudo ./ddns-go -s install",
     "categories": [
@@ -11907,12 +11904,10 @@
       "DDNS",
       "动态域名解析",
       "IPv6",
-      "Cloudflare",
-      "阿里云",
-      "自托管"
+      "Docker",
+      "Webhook"
     ],
-    "sourceHash": "39ae6afb6b9b0fe837bfe49de20054181907a9410ce6422abb92b3d6520da8f3",
-    "translatedAt": "2026-11-14T00:28:57.107Z"
+    "translatedAt": "2026-12-31T00:34:45.021Z"
   },
   "oldj/SwitchHosts": {
     "positioning": "轻松管理和快速切换 hosts 文件的跨平台桌面工具",
@@ -15069,28 +15064,28 @@
     "translatedAt": "2026-11-24T04:22:32.142Z"
   },
   "pingdotgg/t3code": {
-    "positioning": "开源编码代理控制平面，跨设备统一管理 AI 编码代理",
-    "summary": "T3 Code 在你的电脑上运行各类编码代理（Claude Code、Codex、OpenCode 等），并提供统一的桌面、Web 与手机端界面。支持在一个线程中切换模型、让代理之间交接任务，内置 Git 工作树与一键提交、推送、开 PR。直接驱动你已登录的代理订阅，不转售 token，源码 MIT 许可。",
+    "positioning": "开源编码智能体控制平台，用电脑或手机操控 AI 编程代理",
+    "summary": "T3 Code 是编码智能体的开源控制平面，在本地机器上运行 Claude Code、Codex 等 AI 编程代理，并提供统一的操作界面。支持桌面端、Web 和 iOS/Android 应用，可以在电脑上发起任务，再用手机审批下一步操作。复用已有的智能体订阅或 API 密钥，基于 MIT 协议免费开源。",
     "scenarios": [
-      "在手机上审批代理的下一步操作",
-      "多个 AI 编码代理统一管理",
-      "远程开发时随时接管任务线程",
-      "线程中途切换模型或交接任务",
-      "每线程独立工作树并行开发"
+      "统一管理多个 AI 编程代理",
+      "手机远程审批代理执行操作",
+      "多设备接力进行 vibe coding",
+      "本地代码上运行智能体开发",
+      "桌面与移动端切换开发任务"
     ],
-    "quickStart": "brew install --cask t3-code\ncurl -fsSL https://t3.codes/install.sh | sh\nnpx t3@latest",
+    "quickStart": "curl -fsSL https://t3.codes/install.sh | sh\nirm https://t3.codes/install.ps1 | iex\nnpx t3@latest",
     "categories": [
       "人工智能",
       "效率工具"
     ],
     "tags": [
-      "AI编码代理",
+      "AI编程",
+      "智能体编排",
+      "远程控制",
       "Claude Code",
-      "Codex",
-      "远程开发",
       "跨设备协作"
     ],
-    "translatedAt": "2026-12-11T09:49:39.690Z"
+    "translatedAt": "2026-12-31T00:34:17.116Z"
   },
   "ihmily/network-proxy-guide": {
     "positioning": "从零基础到精通的网络代理技术开源教程",
@@ -15344,29 +15339,29 @@
     "translatedAt": "2026-11-20T01:23:28.253Z"
   },
   "sqlpxc/airhand": {
-    "positioning": "Rust 编写的高性能低延迟远程桌面，支持自建中继服务器",
-    "summary": "Airhand 是一款跨平台远程桌面软件，屏幕经 GPU 硬件编码（AV1/HEVC/H.264）最高 120 fps，通过 QUIC + BBR 传输，网络变慢时跳到最新帧避免延迟堆积。支持端到端加密、P2P 直连打洞、6 位控制码连接，中继服务器用 Docker Compose 一键部署；同一程序可作被控端和主控端，覆盖 Windows、macOS、Linux、Android、iOS 和浏览器。",
+    "positioning": "基于 QUIC 的低延迟远程桌面，端到端加密、可自建中继",
+    "summary": "Airhand 是用 Rust 编写的高性能远程桌面，画面在 GPU 上以 AV1/HEVC/H.264 硬件编码、经 QUIC 传输，最高可达 120 fps，网络拥塞时跳到最新帧避免延迟堆积。局域网内输入 IP 即可直连，跨网络可自建中继服务器配合 6 位控制码使用，全程端到端加密，中继无法窥探画面与输入。客户端覆盖 Windows、macOS、Linux、Android、iOS 与浏览器，还提供隐私模式、无线副屏、远程终端和手柄转发等特性。",
     "scenarios": [
-      "远程办公与服务器运维",
-      "手机控制电脑或电视",
-      "无线副屏扩展桌面",
-      "远程游戏手柄串流",
-      "浏览器免安装远程协助"
+      "远程办公控制公司或家里电脑",
+      "帮亲友远程排查电脑问题",
+      "手机平板当电脑无线副屏",
+      "手机远程管理无公网IP主机",
+      "远程运行命令行程序与终端"
     ],
-    "quickStart": "git clone https://github.com/sqlpxc/airhand.git\ncd airhand\ndocker compose up -d\ndocker compose logs airhand | grep fingerprint\ncd web\nAIRHAND_SERVER=relay.example.com:4433 AIRHAND_SERVER_FP=<fingerprint> docker compose up -d",
+    "quickStart": "git clone https://github.com/sqlpxc/airhand.git\ncd airhand\ndocker compose up -d\ncargo build --locked --release --manifest-path desktop/Cargo.toml",
     "categories": [
       "自托管服务",
       "效率工具"
     ],
     "tags": [
       "远程桌面",
-      "QUIC",
-      "硬件编码",
+      "低延迟",
       "端到端加密",
-      "Rust",
+      "QUIC",
+      "自托管",
       "跨平台"
     ],
-    "translatedAt": "2026-12-23T23:49:10.863Z"
+    "translatedAt": "2026-12-31T00:34:24.918Z"
   },
   "geo-fer/deja": {
     "positioning": "基于历史学习的 zsh 智能行内命令预测补全工具",
@@ -15882,27 +15877,27 @@
     "translatedAt": "2026-12-22T23:56:23.880Z"
   },
   "OpenBMB/MiniCPM-o": {
-    "positioning": "可在手机端运行的开源全模态大模型，支持实时全双工交互",
-    "summary": "MiniCPM-o 是由清华 NLP 实验室与面壁智能开源的全模态大模型系列，包含全双工全模态智能体模型 MiniCPM-o 5.5、视觉语言模型 MiniCPM-V 4.7 等多个版本。系列模型通过 MoE 架构和推理优化可在手机等端侧设备流畅运行，支持边看边听边说、语音克隆、工具调用等能力，并适配 transformers、vLLM、Ollama、llama.cpp 等主流框架。",
+    "positioning": "开源全双工全模态智能体模型，边看边听边说边行动",
+    "summary": "MiniCPM-o 5.5 是首个原生全双工全模态智能体模型，基于 35B-A3B MoE 架构，能在说话与推理的同时持续处理实时音视频并调用工具，支持可定制的全双工交互和端侧低延迟推理。同系列 MiniCPM-V 4.7 提供图像、文档和视频理解能力，可流畅运行在手机端侧。项目由清华 THUNLP 与面壁智能开发，代码与权重以 Apache-2.0 协议开源。",
     "scenarios": [
+      "实时语音视频交互应用",
+      "边对话边调用工具的智能体",
       "手机端侧多模态推理",
-      "实时语音视频全双工对话",
-      "图像与文档内容理解",
-      "语音克隆与角色扮演",
-      "多模态智能体工具调用"
+      "图像文档视频内容理解",
+      "数字人实时对话与直播"
     ],
     "quickStart": "见 README",
     "categories": [
       "人工智能"
     ],
     "tags": [
-      "多模态大模型",
+      "多模态",
       "全双工交互",
-      "端侧部署",
-      "视觉语言模型",
-      "语音对话"
+      "端侧推理",
+      "智能体",
+      "开源大模型"
     ],
-    "translatedAt": "2026-12-23T23:49:13.119Z"
+    "translatedAt": "2026-12-31T00:34:21.138Z"
   },
   "ccch1mneyyy/dsh-Go": {
     "positioning": "把 AI 编程 Agent 装进口袋的跨平台客户端",
@@ -15953,5 +15948,53 @@
       "Claude Code"
     ],
     "translatedAt": "2026-12-26T22:56:14.946Z"
+  },
+  "rokartur/bettercmdtab": {
+    "positioning": "macOS 开源 ⌘Tab 替代工具，支持窗口预览与平铺",
+    "summary": "BetterCmdTab 是一款免费开源的 macOS 原生 ⌘Tab 替换工具，提供列表、网格和实时窗口预览多种切换视图。内置模糊搜索、浏览器标签页选择和窗口平铺功能，支持固定常用应用、自定义热键与外观配置。无遥测数据收集，仅需辅助功能权限即可使用。",
+    "scenarios": [
+      "多窗口应用快速切换",
+      "按标签页切换浏览器窗口",
+      "键盘快捷平铺整理窗口",
+      "替代系统默认 ⌘Tab 体验",
+      "多显示器间移动和切换窗口"
+    ],
+    "quickStart": "brew install --cask bettercmdtab\nbrew install --cask bettercmdtab@beta",
+    "categories": [
+      "效率工具"
+    ],
+    "tags": [
+      "macOS",
+      "窗口切换",
+      "窗口管理",
+      "应用启动器",
+      "键盘效率"
+    ],
+    "translatedAt": "2026-12-31T00:34:18.464Z"
+  },
+  "TrueObject/chsrc": {
+    "positioning": "全平台通用换源命令行工具，一键切换软件镜像源",
+    "summary": "chsrc 是用 C11 编写的全平台通用换源工具，支持 Linux、Windows、macOS、BSD、Android 等系统环境，可一键为 65+ 目标（npm、pip、brew、apt 等各类包管理器和语言生态）切换镜像源。支持自动测速选优、指定镜像站、自定义 URL 以及项目级局部换源。它同时也是一个换源框架，无需精通 C 语言即可编写新的换源方法。",
+    "scenarios": [
+      "新装系统快速配置软件源",
+      "包管理器切换国内镜像加速下载",
+      "CI 环境统一配置镜像源",
+      "项目级局部换源不污染全局",
+      "国产 CPU 与嵌入式设备换源"
+    ],
+    "quickStart": "scoop install chsrc\nwinget install TrueObject.chsrc\nbrew install chsrc\ncurl https://chsrc.run/posix | bash\nchsrc set ruby",
+    "categories": [
+      "CLI工具",
+      "效率工具"
+    ],
+    "tags": [
+      "换源",
+      "镜像源",
+      "命令行工具",
+      "包管理器",
+      "跨平台",
+      "C语言"
+    ],
+    "translatedAt": "2026-12-31T00:34:35.323Z"
   }
 }
