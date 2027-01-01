@@ -242,8 +242,8 @@
     "matthart1983/netwatch": {
       "active": true,
       "starredAt": "2026-08-30T05:28:27Z",
-      "fingerprint": "blob:af1c27291bb94acc834d6d0482d2505fa061aace",
-      "lastAttemptAt": "2026-12-24T23:40:39.426Z"
+      "fingerprint": "blob:8c31c76b51b2e2359d834f9d76bf6b950e789ec4",
+      "lastAttemptAt": "2027-01-01T00:52:30.659Z"
     },
     "Giammarco-Ferranti/deja": {
       "active": false,
@@ -320,8 +320,8 @@
     "3441293738/creatorhub": {
       "active": true,
       "starredAt": "2026-08-26T02:54:31Z",
-      "fingerprint": "blob:85a722c1e2c0eb1060c1e5a89c14f3c980c62045",
-      "lastAttemptAt": "2026-12-23T23:49:04.309Z"
+      "fingerprint": "blob:4fbb7dba8b17495ef4f6c5c867a528f3da9e6355",
+      "lastAttemptAt": "2027-01-01T00:52:31.308Z"
     },
     "iAmCorey/Wake": {
       "active": true,
@@ -440,8 +440,8 @@
     "MDX-Tom/gpt-instruct": {
       "active": true,
       "starredAt": "2026-07-28T03:12:26Z",
-      "fingerprint": "blob:8096cbf63d7d2dace18a2402c8c1e8c1a2e1e93a",
-      "lastAttemptAt": "2026-12-24T23:40:45.994Z"
+      "fingerprint": "blob:6c888eef336a56c034e8fd40e7b1c21918b77143",
+      "lastAttemptAt": "2027-01-01T00:52:32.545Z"
     },
     "shengjidaguai-china/goutoujunshi": {
       "active": true,
@@ -506,8 +506,8 @@
     "QuixoticHeart/rule-set": {
       "active": true,
       "starredAt": "2026-07-15T21:17:02Z",
-      "fingerprint": "blob:fe83cad455579e4253fd813e449e4a6a98c04962",
-      "lastAttemptAt": "2026-12-24T23:40:48.988Z"
+      "fingerprint": "blob:dcecdba6b56e9da7652a5265bcd8566815c80dc1",
+      "lastAttemptAt": "2027-01-01T00:52:33.432Z"
     },
     "SimonAKing/Gwitter": {
       "active": true,
@@ -620,8 +620,8 @@
     "sigoden/dufs": {
       "active": true,
       "starredAt": "2026-06-04T10:59:36Z",
-      "fingerprint": "blob:87340b2d63b33dccd5e3e9258a7f063f1fca1b37",
-      "lastAttemptAt": "2026-12-24T23:40:53.432Z"
+      "fingerprint": "blob:538db1aec65538d1c3d5e7b4d6da5c4e7bdd8470",
+      "lastAttemptAt": "2027-01-01T00:52:35.794Z"
     },
     "LingyiChen-AI/JadeAI": {
       "active": true,
@@ -686,8 +686,8 @@
     "BigPizzaV3/CodexPlusPlus": {
       "active": true,
       "starredAt": "2026-05-26T09:18:01Z",
-      "fingerprint": "blob:dfdf44d1f64f983d56e228ceb022e72f04cccb34",
-      "lastAttemptAt": "2026-12-24T23:40:57.210Z"
+      "fingerprint": "blob:134534f4d1bce2fc214be9bf7f44da253f50930b",
+      "lastAttemptAt": "2027-01-01T00:52:37.978Z"
     },
     "colbymchenry/codegraph": {
       "active": true,
@@ -704,8 +704,8 @@
     "UniClipboard/UniClipboard": {
       "active": true,
       "starredAt": "2026-05-25T18:32:29Z",
-      "fingerprint": "blob:089e63f69171cd3efc8ba8877c1fde8fbdc3fc7a",
-      "lastAttemptAt": "2026-12-24T23:40:57.594Z"
+      "fingerprint": "blob:e24bd01ce09ec3c62d88dc695a3fb62bb394394b",
+      "lastAttemptAt": "2027-01-01T00:52:38.750Z"
     },
     "jipika/WaifuX": {
       "active": true,
@@ -925,8 +925,8 @@
     "hacksider/Deep-Live-Cam": {
       "active": true,
       "starredAt": "2026-03-28T21:47:43Z",
-      "fingerprint": "blob:e1b35e591e4fe82f45c2fd80066a91fb5cb7afda",
-      "lastAttemptAt": "2026-12-13T08:03:26.225Z"
+      "fingerprint": "blob:c93906449fca35829446accfb0722c4abf1aba50",
+      "lastAttemptAt": "2027-01-01T00:52:46.153Z"
     },
     "AstrBotDevs/AstrBot": {
       "active": true,
@@ -985,8 +985,8 @@
     "engigu/baihu-panel": {
       "active": true,
       "starredAt": "2026-03-05T09:20:15Z",
-      "fingerprint": "blob:5d7592e252d4cb4088f24007008974fee9bf04c7",
-      "lastAttemptAt": "2026-12-24T23:41:03.055Z"
+      "fingerprint": "blob:871c69955588034715cff7fa7cfb34d099b8564a",
+      "lastAttemptAt": "2027-01-01T00:52:46.624Z"
     },
     "hikariming/openkoto": {
       "active": true,
@@ -1489,7 +1489,8 @@
     "xykt/NetQuality": {
       "active": true,
       "starredAt": "2025-04-01T04:00:21Z",
-      "fingerprint": "blob:f8df971ba8867a6a2b62b80465bf520b546ebd0b"
+      "fingerprint": "blob:a8a02afbbebce3b43638c4a8432a938b214b75a7",
+      "lastAttemptAt": "2027-01-01T00:52:50.590Z"
     },
     "ViggoZ/hackernews-cn": {
       "active": true,
@@ -1500,8 +1501,8 @@
     "GopeedLab/gopeed": {
       "active": true,
       "starredAt": "2025-03-20T12:42:00Z",
-      "fingerprint": "blob:e7d9d2737f2cef462904fd3e2f54380941248832",
-      "lastAttemptAt": "2026-12-14T08:41:03.148Z"
+      "fingerprint": "blob:6e60fdf2b74d0ff5aec7260a3e8be289de802cc1",
+      "lastAttemptAt": "2027-01-01T00:52:50.738Z"
     },
     "monkeyWie/gopeed-extension-bilibili": {
       "active": true,
@@ -1565,8 +1566,8 @@
     "lobehub/lobehub": {
       "active": true,
       "starredAt": "2025-02-06T08:51:37Z",
-      "fingerprint": "blob:52e2f87d663c3c05d0b69f3bac5c41c74fe2adda",
-      "lastAttemptAt": "2026-12-18T22:58:18.290Z"
+      "fingerprint": "blob:a5b4771636e0d5cac920ec15cc31a84fadcd76a9",
+      "lastAttemptAt": "2027-01-01T00:52:51.466Z"
     },
     "authelia/authelia": {
       "active": true,
@@ -2192,8 +2193,8 @@
     "moonD4rk/HackBrowserData": {
       "active": true,
       "starredAt": "2023-11-04T16:44:57Z",
-      "fingerprint": "blob:4c95a0425f70815315ee970f8e5e81918b559502",
-      "lastAttemptAt": "2026-12-24T23:41:13.916Z"
+      "fingerprint": "blob:43112ee7885730edff95a60d43054d3747750783",
+      "lastAttemptAt": "2027-01-01T00:52:57.989Z"
     },
     "lookscanned/lookscanned.io": {
       "active": true,
@@ -2263,8 +2264,8 @@
     "qarmin/czkawka": {
       "active": true,
       "starredAt": "2023-10-11T08:02:30Z",
-      "fingerprint": "blob:dc5eb6912ee61faac235599a1dee69db3bfa2780",
-      "lastAttemptAt": "2026-12-24T23:41:14.790Z"
+      "fingerprint": "blob:2d6c4dfcf0d2956fa245f57897e0f817b9385692",
+      "lastAttemptAt": "2027-01-01T00:52:58.588Z"
     },
     "facebookresearch/nougat": {
       "active": true,
@@ -2947,8 +2948,8 @@
     "DIYgod/RSSHub": {
       "active": true,
       "starredAt": "2022-12-16T15:40:25Z",
-      "fingerprint": "blob:17cbd6e59b6e946ef8001e25754bb6a489750515",
-      "lastAttemptAt": "2026-12-22T23:56:18.070Z"
+      "fingerprint": "blob:a5a333a357b2deeaf85b8667f8e44b4ff8b21b72",
+      "lastAttemptAt": "2027-01-01T00:53:05.390Z"
     },
     "zas023/JdBuyer": {
       "active": true,
@@ -3724,14 +3725,14 @@
     "7788dev/PandaTv": {
       "active": true,
       "starredAt": "2026-12-16T14:36:31Z",
-      "lastAttemptAt": "2026-12-24T23:40:36.397Z",
-      "fingerprint": "blob:103206f369a7474940d2b3293d8f50c114630669"
+      "lastAttemptAt": "2027-01-01T00:52:28.504Z",
+      "fingerprint": "blob:17267835ef0607d265e566829811d05c41ff0863"
     },
     "LewisOrton/tailremote": {
       "active": true,
       "starredAt": "2026-12-16T14:33:42Z",
-      "lastAttemptAt": "2026-12-24T23:40:36.417Z",
-      "fingerprint": "blob:e38d3295fd6c3fe8e7c5713e7aff823e80c1703a"
+      "lastAttemptAt": "2027-01-01T00:52:28.538Z",
+      "fingerprint": "blob:3641fb18c9aa1378dd4f6735985dde7750f4f85d"
     },
     "lollipopkit/ServerBox": {
       "active": true,
@@ -3742,8 +3743,8 @@
     "stablyai/orca": {
       "active": true,
       "starredAt": "2026-12-17T09:25:46Z",
-      "lastAttemptAt": "2026-12-24T23:40:36.422Z",
-      "fingerprint": "blob:ecf88afab599ec1b651bafbd4c3dd03d9f13ed1f"
+      "lastAttemptAt": "2027-01-01T00:52:28.498Z",
+      "fingerprint": "blob:3a7e988eaa9e8caf9962cf4c855e6408ac2d8ffe"
     },
     "betterblueblue/blue-editor": {
       "active": true,
@@ -3808,8 +3809,8 @@
     "ccch1mneyyy/dsh-Go": {
       "active": true,
       "starredAt": "2026-12-24T01:43:12Z",
-      "lastAttemptAt": "2026-12-24T23:40:35.977Z",
-      "fingerprint": "blob:e046a0d8019521b09c2c7de4913706423ca5cfcd"
+      "lastAttemptAt": "2027-01-01T00:52:28.309Z",
+      "fingerprint": "blob:5f250a2c1145b75f6f3c5dde59bcd2fa79cb7c38"
     },
     "yetone/alma": {
       "active": true,
@@ -3828,6 +3829,12 @@
       "starredAt": "2024-07-03T14:46:37Z",
       "lastAttemptAt": "2026-12-31T00:34:26.333Z",
       "fingerprint": "blob:5995d14792df6b2121a60baca9cbd277ce24b38c"
+    },
+    "GrowingGit/GitHub-Chinese-Top-Charts": {
+      "active": true,
+      "starredAt": "2023-07-01T12:58:35Z",
+      "lastAttemptAt": "2027-01-01T00:53:00.499Z",
+      "fingerprint": "blob:5ba4384ac8e5c72af9c090f4080c619891d002e2"
     }
   }
 }

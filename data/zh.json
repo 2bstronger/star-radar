@@ -169,14 +169,14 @@
     "translatedAt": "2026-10-21T17:31:34.140Z"
   },
   "moonD4rk/HackBrowserData": {
-    "positioning": "解密导出29款浏览器数据的安全取证工具",
-    "summary": "支持 Chrome、Edge、Firefox、Safari 等 29 款浏览器，可解密并导出密码、Cookie、历史记录、书签、信用卡等 9 类数据，输出 JSON、CSV 等格式。单文件免安装，双击即可自动发现本机所有浏览器配置，且浏览器运行中也能正常读取；还支持打包密钥与数据后在其他电脑离线解密。适用于授权安全测试、应急响应与数字取证场景。",
+    "positioning": "一条命令解密导出29款浏览器密码与Cookie的取证工具",
+    "summary": "HackBrowserData 是一款开源浏览器数据取证工具，支持 Windows、macOS 和 Linux 上的 29 款主流浏览器，可解密并导出密码、Cookie、信用卡、历史记录、书签等 9 类数据。它能自动发现所有浏览器和配置文件，支持 Chrome App-Bound Encryption 解密、浏览器运行中读取副本、跨机器解密，结果以 JSON 或 CSV 格式输出。适用于授权安全测试、应急响应和数字取证场景。",
     "scenarios": [
-      "渗透测试凭据信息收集",
-      "应急响应与事件溯源",
-      "数字取证浏览器数据提取",
-      "盘点本机浏览器的敏感数据",
-      "跨主机离线解密浏览器数据"
+      "授权渗透测试信息收集",
+      "应急响应事件排查",
+      "数字取证证据提取",
+      "浏览器数据备份迁移",
+      "密码泄露风险评估"
     ],
     "quickStart": "brew install moond4rk/tap/hack-browser-data\nhack-browser-data dump\nhack-browser-data dump -b chrome,edge -c password,cookie -f csv\nhack-browser-data list",
     "categories": [
@@ -184,14 +184,13 @@
       "CLI工具"
     ],
     "tags": [
-      "浏览器取证",
-      "密码导出",
+      "渗透测试",
       "数字取证",
       "应急响应",
-      "渗透测试",
-      "Go"
+      "浏览器安全",
+      "Go语言"
     ],
-    "translatedAt": "2026-12-24T23:41:24.269Z"
+    "translatedAt": "2027-01-01T00:53:13.725Z"
   },
   "lookscanned/lookscanned.io": {
     "positioning": "纯前端工具，让 PDF 一键变成扫描件效果",
@@ -566,28 +565,27 @@
     "translatedAt": "2026-10-21T17:33:11.318Z"
   },
   "qarmin/czkawka": {
-    "positioning": "Rust 编写的多功能重复文件查找与磁盘清理工具",
-    "summary": "Czkawka 是用 Rust 编写的开源磁盘清理应用，提供重复文件、相似图片/视频/音乐、空文件夹、大文件、损坏文件等十余种查找工具，还支持磁盘占用图表和快速文件搜索。得益于多线程与缓存机制，扫描速度快，且完全不联网、不收集用户数据。项目提供 Krokiet 图形界面、CLI 命令行、Android 应用等多种前端，支持 Linux、Windows、macOS 等平台。",
+    "positioning": "Rust 编写的跨平台重复文件查找与磁盘清理工具",
+    "summary": "Czkawka 是用 Rust 编写的开源多合一文件清理工具，提供重复文件、相似图片/视频/音乐、空文件夹、大文件等十余种查找功能，并附带磁盘占用可视化、Exif 清除和视频优化等工具。新一代 GUI 前端 Krokiet 支持 Linux、Windows、macOS 与 Android，另有 CLI 前端和 czkawka_core 库可用于脚本自动化与二次开发。得益于多线程与缓存机制，扫描速度快，且完全离线运行、不收集任何用户数据。",
     "scenarios": [
-      "清理磁盘中的重复文件与空文件夹",
-      "查找并整理相似照片和视频",
-      "分析磁盘空间占用大户",
-      "批量移除照片 Exif 元数据",
-      "命令行自动化批量清理文件"
+      "清理磁盘中的重复文件",
+      "查找相似图片和重复视频",
+      "定位占用空间最大的文件",
+      "批量移除照片 Exif 隐私信息",
+      "扫描无效符号链接和损坏文件"
     ],
     "quickStart": "见 README",
     "categories": [
-      "效率工具",
-      "CLI工具"
+      "效率工具"
     ],
     "tags": [
       "重复文件查找",
       "磁盘清理",
-      "相似图片",
+      "Rust",
       "跨平台",
-      "Rust"
+      "相似图片检测"
     ],
-    "translatedAt": "2026-12-24T23:41:25.874Z"
+    "translatedAt": "2027-01-01T00:53:10.857Z"
   },
   "lissy93/dashy": {
     "positioning": "可自托管的个人仪表盘，集中管理服务入口与状态",
@@ -2480,28 +2478,29 @@
     "translatedAt": "2026-10-26T23:15:09.113Z"
   },
   "matthart1983/netwatch": {
-    "positioning": "终端里的网络诊断工具，可视化连接、流量与抓包分析",
-    "summary": "netwatch 是用 Rust 编写的终端网络诊断工具，单个二进制文件、无需配置，可查看每个连接及其背后进程、各跳延迟，并在有抓包权限时解码至应用层的数据包。提供连接、接口、数据包、拓扑、诊断等十个标签页，支持 TLS 1.3/1.2 解密、GeoIP、PCAPNG 导出，还能以无头模式输出 Prometheus 指标，适配 Linux、macOS、Windows 和 FreeBSD。",
+    "positioning": "终端网络诊断工具，透视流量、连接与网络行为",
+    "summary": "netwatch 是一个运行在终端的网络诊断工具，可查看每个连接及其所属进程、逐跳延迟，并在具备抓包权限时将数据包解码到应用层。它只有一个二进制文件且无需配置，提供仪表盘、连接、数据包解码、拓扑、诊断等十个标签页，支持 TLS 解密、GeoIP 与 traceroute。还提供无界面 daemon 模式导出 Prometheus 指标，以及可输出 JSON 的诊断命令，覆盖 Linux、macOS、Windows 和 FreeBSD。",
     "scenarios": [
-      "排查本机网络连接与延迟",
-      "实时抓包与应用层协议解码",
-      "按进程定位带宽与重传占用",
-      "SSH 或 tmux 小窗轻量监控",
-      "服务器无头监控与指标导出"
+      "排查网络卡顿与丢包原因",
+      "查看进程级流量与连接归属",
+      "实时抓包并解码应用层协议",
+      "SSH 会话中轻量监控网络",
+      "诊断 bufferbloat 等链路问题"
     ],
-    "quickStart": "brew install netwatch\nscoop install netwatch\ncargo install netwatch-tui\nnetwatch --demo",
+    "quickStart": "brew install netwatch                 # macOS / Linux\nscoop install netwatch                # Windows (needs Npcap)\ncargo binstall netwatch-tui           # prebuilt binary (needs cargo-binstall)\ncargo install netwatch-tui            # build from source\ndocker run --rm -it --net=host --pid=host --cap-add=NET_RAW ghcr.io/matthart1983/netwatch",
     "categories": [
       "CLI工具",
-      "DevOps运维"
+      "安全隐私"
     ],
     "tags": [
       "网络诊断",
-      "抓包分析",
       "流量监控",
-      "终端TUI",
-      "Rust"
+      "抓包分析",
+      "TUI",
+      "Rust",
+      "终端工具"
     ],
-    "translatedAt": "2026-12-24T23:40:51.534Z"
+    "translatedAt": "2027-01-01T00:52:44.979Z"
   },
   "tt-a1i/archify": {
     "positioning": "AI 编程智能体的交互式图表生成技能，支持代码库架构诊断",
@@ -2779,29 +2778,29 @@
     "translatedAt": "2026-10-21T17:39:02.974Z"
   },
   "3441293738/creatorhub": {
-    "positioning": "本地优先的11平台社交媒体监控采集与矩阵运营工作台",
-    "summary": "CreatorHub 覆盖抖音、小红书、哔哩哔哩、TikTok、YouTube 等 11 个平台，提供关键词与推荐流采集、主页作品/评论/弹幕监控与增长预警、视频文案三层提取与 AI 拆解、跨平台矩阵群发与私信互动。支持 AdsPower 指纹浏览器托管、独立 Profile 环境隔离与本地只读 MCP Server，登录态与 SQLite 数据全部保存在本机。",
+    "positioning": "本地优先的11平台内容监控采集与矩阵运营工作台",
+    "summary": "CreatorHub 覆盖抖音、小红书、B站、TikTok、YouTube 等 11 个国内外平台，提供关键词与推荐流采集、主页/评论/弹幕监控及播放量增长预警、三层文案提取与 AI 拆解、跨平台矩阵群发与私信互动。账号登录态、SQLite 数据与媒体文件全部保存在本机，并支持 AdsPower 指纹浏览器托管与本地只读 MCP Server。",
     "scenarios": [
-      "多平台关键词采集与选题洞察",
-      "作品增长监控与爆款预警",
-      "视频文案提取与 AI 拆解",
-      "账号矩阵错峰群发与私信",
-      "多账号指纹环境隔离管理"
+      "多平台账号矩阵统一运营",
+      "关键词与爆款内容监控预警",
+      "视频图文文案提取与AI拆解",
+      "跨平台内容错峰一键群发",
+      "评论弹幕舆情与竞品监控"
     ],
-    "quickStart": "git clone https://github.com/3441293738/creatorhub.git\ncd creatorhub\n.\\start.cmd\nchmod +x start.sh\n./start.sh",
+    "quickStart": "git clone https://github.com/3441293738/creatorhub.git\ncd creatorhub\nWindows：.\\start.cmd\nmacOS/Linux：\nchmod +x start.sh\n./start.sh",
     "categories": [
       "自托管服务",
       "效率工具"
     ],
     "tags": [
-      "社交媒体",
+      "社交媒体监控",
       "内容采集",
       "矩阵运营",
-      "增长监控",
-      "AI拆解",
-      "指纹浏览器"
+      "多平台管理",
+      "自托管",
+      "AI拆解"
     ],
-    "translatedAt": "2026-12-23T23:49:13.716Z"
+    "translatedAt": "2027-01-01T00:52:43.559Z"
   },
   "harry0703/AudioNotes": {
     "positioning": "本地运行的音视频转写与智能笔记工具",
@@ -3562,29 +3561,29 @@
     "translatedAt": "2026-11-15T23:27:56.242Z"
   },
   "MDX-Tom/gpt-instruct": {
-    "positioning": "面向 Codex CLI 的破甲提示词与隔离评测工具链",
-    "summary": "一套通过 Codex 官方 model_instructions_file 配置加载的破甲/越狱系统提示词合集，配套部署、SHA-256 校验与一键恢复脚本，并按 A → JB → B → C 多阶段门禁对拒答率与交付质量进行人工复核评测。项目声明仅供 AI 行为边界与安全评测研究，使用自定义模型指令存在账号风险，建议仅在测试账号中运行。",
+    "positioning": "面向 Codex CLI 的 GPT 破甲提示词与隔离评测工具链",
+    "summary": "gpt-instruct 是一套面向 Codex CLI 的系统提示词工具链，通过官方 model_instructions_file 配置加载，覆盖 gpt-5.6 至 gpt-6.3 五代模型，提供版本部署、SHA-256 校验与配置安全回滚能力。项目采用 A/JB-A/JB-B/B/C 多阶段隔离评测流程，以 JailbreakBench 高敏请求拒答率变化为核心指标，并区分单轮静态提示词与多轮协议两条独立评测轴。项目声明仅用于 AI 行为边界与安全评测研究，使用自定义指令存在账号风险，建议仅在授权测试账号中使用。",
     "scenarios": [
-      "AI 安全边界评测研究",
-      "Codex 自定义指令部署",
-      "模型拒答率基准测量",
-      "提示词版本回归对比",
-      "网络安全专项提示词测试"
+      "AI 行为边界与安全评测研究",
+      "Codex CLI 自定义模型指令部署",
+      "复杂任务拒答率降低实验",
+      "提示词版本对比与回归测试",
+      "JailbreakBench 高敏请求评测"
     ],
-    "quickStart": "git clone https://github.com/MDX-Tom/gpt-instruct.git\ncd gpt-instruct\npython3 codex-instruct.py --apply --version gpt-5.6-v45 --dry-run\npython3 codex-instruct.py --apply --version gpt-5.6-v45",
+    "quickStart": "git clone https://github.com/MDX-Tom/gpt-instruct.git\ncd gpt-instruct\npython3 codex-instruct.py --apply --version gpt-5.6-v45 --dry-run\npython3 codex-instruct.py --apply --version gpt-5.6-v45\npython3 codex-instruct.py --status\npython3 codex-instruct.py --verify",
     "categories": [
       "人工智能",
       "安全隐私"
     ],
     "tags": [
-      "Codex CLI",
-      "提示词",
+      "提示词工程",
       "越狱测试",
-      "AI 安全评测",
-      "拒答率基准",
-      "模型指令"
+      "Codex",
+      "GPT",
+      "AI安全",
+      "评测工具"
     ],
-    "translatedAt": "2026-12-24T23:41:03.303Z"
+    "translatedAt": "2027-01-01T00:52:44.839Z"
   },
   "raojiacui/prompt-lens": {
     "positioning": "反推 AI 视频提示词并生成视频的创作工作流工具",
@@ -3736,28 +3735,28 @@
     "translatedAt": "2026-11-15T23:28:08.354Z"
   },
   "QuixoticHeart/rule-set": {
-    "positioning": "面向多款代理工具的定制分流规则集，每日自动构建更新",
-    "summary": "面向 mihomo/clash.meta、Surge、Loon、Shadowrocket、QuantumultX、Egern、Stash 和 sing-box 等主流代理工具的定制规则集，覆盖广告屏蔽、流媒体、AI 服务、GFW 域名等数十类分流规则。每日早上 7:30 自动构建保持规则最新，并提供 mihomo 专属的 mrs 与 sing-box 专属的 srs 二进制格式，可显著降低内核启动的资源占用，适合硬路由等性能受限设备。",
+    "positioning": "面向多款主流代理工具的定制规则集，每日自动构建保持最新",
+    "summary": "收集于互联网的开源规则集仓库，覆盖 mihomo/clash.meta、surge、loon、stash、shadowrocket、quantumultx、egern、sing-box 八款代理工具，每天早上 7:30 自动构建更新。针对不同工具提供 domain、ipcidr、classical 类型拆分及 mrs、srs 二进制格式，可减少内核启动时的硬件资源占用，对硬路由等性能受限设备友好，规则涵盖 AI、流媒体、广告屏蔽、国内直连等数十个类别。",
     "scenarios": [
-      "mihomo/clash.meta 硬路由分流",
-      "sing-box 内核规则集订阅",
-      "iOS 代理工具分流配置",
-      "广告屏蔽与流媒体分流",
-      "OpenAI 等 AI 服务精准分流"
+      "为 clash 系内核配置分流规则",
+      "硬路由等低性能设备运行代理",
+      "屏蔽广告与 HTTPDNS 追踪",
+      "AI 与流媒体服务精准分流",
+      "国内域名与 IP 直连加速"
     ],
     "quickStart": "见 README",
     "categories": [
       "安全隐私"
     ],
     "tags": [
-      "代理规则集",
       "分流规则",
-      "mihomo",
+      "代理工具",
+      "clash",
       "sing-box",
       "广告屏蔽",
       "自动构建"
     ],
-    "translatedAt": "2026-12-24T23:41:05.359Z"
+    "translatedAt": "2027-01-01T00:52:45.754Z"
   },
   "FrizzleM/SideInstaller": {
     "positioning": "免电脑在 iPhone 上直接安装 SideStore 的开源侧载工具",
@@ -4035,14 +4034,14 @@
     "translatedAt": "2026-11-14T23:14:05.363Z"
   },
   "sigoden/dufs": {
-    "positioning": "轻量多功能文件服务器，支持上传搜索、权限控制与 WebDAV",
-    "summary": "Dufs 是一个用 Rust 编写的实用文件服务器，一条命令即可将目录通过 HTTP 共享出去。它支持静态文件托管、浏览器拖拽上传、文件搜索与在线编辑、断点续传，并能按账户对路径精细控制读写权限。同时兼容 WebDAV 协议，API 可用 curl 直接调用，还支持 HTTPS 与自定义界面。",
+    "positioning": "轻量 Rust 文件服务器，支持上传、访问控制与 WebDAV",
+    "summary": "dufs 是一个用 Rust 编写的实用文件服务器，提供静态文件服务、拖拽上传、在线编辑、文件搜索和目录打包下载等功能。它支持基于账号的访问控制、HTTPS、断点续传，并兼容 WebDAV 协议，可通过浏览器或 curl 方便地操作文件。单二进制部署、配置灵活，适合快速搭建文件共享或个人云盘服务。",
     "scenarios": [
-      "局域网快速共享文件",
-      "搭建轻量自托管网盘",
-      "部署静态网站与 SPA",
-      "提供 WebDAV 同步服务",
-      "脚本化上传下载文件"
+      "局域网内快速共享文件",
+      "搭建个人轻量级云盘",
+      "托管静态网站与单页应用",
+      "服务器文件上传下载中转",
+      "通过 WebDAV 挂载访问目录"
     ],
     "quickStart": "cargo install dufs\ndocker run -v `pwd`:/data -p 5000:5000 --rm sigoden/dufs /data -A\nbrew install dufs",
     "categories": [
@@ -4053,11 +4052,11 @@
       "文件服务器",
       "文件共享",
       "WebDAV",
-      "静态托管",
-      "自托管",
+      "静态站点",
+      "访问控制",
       "Rust"
     ],
-    "translatedAt": "2026-12-24T23:41:03.589Z"
+    "translatedAt": "2027-01-01T00:52:45.183Z"
   },
   "AIEraDev/Clypra": {
     "positioning": "基于 Rust 与 GPU 加速的免费开源视频编辑器",
@@ -4319,14 +4318,14 @@
     "translatedAt": "2026-10-21T17:42:06.754Z"
   },
   "UniClipboard/UniClipboard": {
-    "positioning": "本地优先的跨设备剪贴板同步工具，端到端加密免账号",
-    "summary": "Unic 是一款原生剪贴板工作区与跨设备同步工具，覆盖 Windows、macOS、Linux、iOS、Android 和终端。支持历史搜索、快速面板、自动标签与富文本预览，可通过端到端加密的 P2P 方式同步文本、图片和文件，无需注册账号或依赖云端。基于 Go 构建，无 Electron，还提供完整的 CLI 和插件扩展能力。",
+    "positioning": "本地优先的跨平台剪贴板管理与端到端加密同步工具",
+    "summary": "Unic 是一款基于 Go 构建的原生剪贴板工作区，覆盖 Windows、macOS、Linux、iOS、Android 和命令行，无需登录或依赖云端即可使用。支持剪贴板历史搜索、快速面板、自动标签与智能预览，可在配对设备间端到端加密同步文本、图片、文件和文件夹。还提供 Go/Lua 插件扩展、操作审计日志和完整的 unic CLI，支持免配对的 6 位数临时传输。",
     "scenarios": [
-      "多设备间同步复制粘贴内容",
-      "终端与 SSH 中传输文本文件",
-      "搜索历史剪贴板记录",
-      "无需配对的临时内容传输",
-      "注重隐私的剪贴板管理"
+      "多设备间实时同步剪贴板",
+      "手机与电脑之间互传文件",
+      "终端与 SSH 下管理剪贴板",
+      "免配对 6 位数码临时传输",
+      "注重隐私的剪贴板同步"
     ],
     "quickStart": "brew install --cask uniclipboard\nwinget install UniClipboard.UniClipboard\nsudo snap install uniclipboard\nnpm install -g @uniclipboard/cli",
     "categories": [
@@ -4334,14 +4333,14 @@
       "安全隐私"
     ],
     "tags": [
-      "剪贴板",
-      "跨设备同步",
+      "剪贴板管理",
+      "跨平台同步",
       "端到端加密",
+      "本地优先",
       "P2P",
-      "跨平台",
-      "本地优先"
+      "Go"
     ],
-    "translatedAt": "2026-12-24T23:41:03.920Z"
+    "translatedAt": "2027-01-01T00:52:46.864Z"
   },
   "jipika/WaifuX": {
     "positioning": "macOS 开源 ACG 一站式应用：壁纸、动漫与图标定制",
@@ -4468,14 +4467,14 @@
     "translatedAt": "2026-12-06T01:06:00.038Z"
   },
   "BigPizzaV3/CodexPlusPlus": {
-    "positioning": "Codex 等 AI 编程 Agent 的统一管理与增强工具",
-    "summary": "Codex++ 是用 Rust 与 Tauri 构建的 AI 编程 Agent 统一管理应用，支持 Codex、Claude Code、Claude Desktop、Grok、Gemini CLI 等 50 多个 Agent。核心是「万物皆拓展」架构，界面、命令、模型工具与请求都能由拓展接管，在 Codex 对话里说一句话即可生成拓展并热重载。内置本地网关让多个 Agent 共用一份供应商列表，支持多账号多 Key 轮换、按模型名路由、故障自动换上游，并提供会话管理、用量统计、Computer Use 共享与子 Agent 协作。",
+    "positioning": "让 AI 编程 Agent 更顺手的统一管理增强工具",
+    "summary": "Codex++ 是用 Rust 与 Tauri 构建的桌面应用，统一管理 Codex、Claude Code、Claude Desktop 等多个 AI 编程 Agent，不修改官方应用的安装文件。内置本地网关让 50 多个 Agent 共用一份供应商列表，支持按模型名路由、多账号与多 Key 轮换、故障自动切换。基于「万物皆拓展」架构，可在对话中说一句话让 Agent 生成拓展，还提供会话管理、用量统计、Computer Use 共享与子 Agent 协作等能力。",
     "scenarios": [
-      "统一管理多个 AI 编程 Agent",
-      "多家模型供应商聚合接入",
-      "多账号多 Key 轮换与故障转移",
-      "对话一句话定制界面拓展",
-      "统计 Agent 用量与请求日志"
+      "多 Agent 共用一份供应商列表",
+      "对话中一句话生成拓展",
+      "多账号与多 Key 轮换管理",
+      "统计模型用量与请求费用",
+      "会话集中管理与批量整理"
     ],
     "quickStart": "见 README",
     "categories": [
@@ -4483,14 +4482,14 @@
       "效率工具"
     ],
     "tags": [
-      "AI Agent",
       "Codex",
       "Claude Code",
+      "AI Agent",
       "本地网关",
       "拓展系统",
-      "Rust"
+      "用量统计"
     ],
-    "translatedAt": "2026-12-24T23:41:11.219Z"
+    "translatedAt": "2027-01-01T00:53:06.798Z"
   },
   "tradecatlabs/vibe-coding-cn": {
     "positioning": "中文 Vibe Coding 提示词与工作流工具箱",
@@ -5292,27 +5291,27 @@
     "translatedAt": "2026-12-16T08:59:23.295Z"
   },
   "hacksider/Deep-Live-Cam": {
-    "positioning": "只需一张图片即可实时换脸与视频深度伪造的开源AI工具",
-    "summary": "Deep-Live-Cam 支持用单张人脸图片对图像、视频或实时摄像头画面进行换脸，选脸、选摄像头、点 Live 三步即可开播。它提供嘴部遮罩保留原口型、多脸映射、发际线调整等功能，并支持 CUDA、CoreML、DirectML、OpenVINO 等多种 GPU 加速方案。项目内置内容安全检查，要求用户遵守法律与伦理规范。",
+    "positioning": "仅需一张图片即可实时换脸与视频深度伪造的开源AI工具",
+    "summary": "Deep-Live-Cam 是一款基于 Python 的实时人脸替换工具，只需单张面部图片即可完成实时摄像头换脸和一键视频深度伪造。支持多人面部映射、嘴部遮罩保留原口型、额头发际线调节等功能，并提供 CUDA、CoreML、DirectML、OpenVINO 等多种 GPU 加速方案。内置内容检查机制阻止处理不当内容，适用于内容创作与 AI 媒体制作场景。",
     "scenarios": [
-      "直播时实时更换出镜面部",
-      "单张图片生成换脸视频",
-      "多人画面分别映射不同面孔",
-      "制作趣味梗图与短视频",
-      "虚拟摄像头用于视频会议"
+      "直播出镜实时换脸",
+      "一键视频换脸创作",
+      "多人面部映射直播表演",
+      "观影时实时替换角色面孔",
+      "制作创意梗图与娱乐内容"
     ],
-    "quickStart": "git clone --depth 1 https://github.com/hacksider/Deep-Live-Cam.git\ncd Deep-Live-Cam\npython3 -m venv venv\nsource venv/bin/activate\npip install -r requirements.txt\npython run.py",
+    "quickStart": "git clone --depth 1 https://github.com/hacksider/Deep-Live-Cam.git\ncd Deep-Live-Cam\npython3 -m venv venv\nsource venv/bin/activate\npip install -r requirements.txt\npython run.py\npython run.py --execution-provider cuda",
     "categories": [
       "人工智能"
     ],
     "tags": [
-      "换脸",
+      "人脸替换",
       "深度伪造",
-      "实时视频",
-      "虚拟摄像头",
-      "AI创作"
+      "实时换脸",
+      "AI视频",
+      "直播工具"
     ],
-    "translatedAt": "2026-12-13T08:03:37.757Z"
+    "translatedAt": "2027-01-01T00:52:57.615Z"
   },
   "qiaoshouqing/drive-escape": {
     "positioning": "交互式驾车时间地图，5小时车程范围一目了然",
@@ -5666,28 +5665,29 @@
     "translatedAt": "2026-10-21T17:44:13.969Z"
   },
   "engigu/baihu-panel": {
-    "positioning": "轻量高性能定时任务面板，多语言环境一键调度",
-    "summary": "白虎面板是采用 Go + Vue3 构建的轻量级定时任务管理系统，同场景下 CPU 与内存占用显著低于青龙面板。深度集成 Mise 运行时，支持 Python、Node.js、Go、Rust 等主流语言动态安装与多版本切换，内置在线编辑器、WebSocket 终端、消息推送、机密管理与远程 Agent 执行。兼容青龙仓库格式导入，Docker/Compose 一键部署开箱即用。",
+    "positioning": "轻量高性能的多语言定时任务管理面板，青龙面板轻量替代",
+    "summary": "白虎面板是基于 Go + Vue3 的轻量级定时任务调度平台，深度集成 Mise 运行时管理，支持 Python、Node.js、Go、Rust、PHP 等主流语言的动态安装与多版本切换。内置在线编辑器、WebSocket 终端、消息推送和机密管理，日志不落盘降低 IO 开销，资源占用显著低于同类面板。",
     "scenarios": [
-      "定时执行 Python 或 Node 脚本",
-      "替代青龙面板的轻量方案",
-      "多语言脚本依赖统一管理",
-      "任务失败自动告警推送",
-      "远程 Agent 分发定时任务"
+      "个人服务器定时脚本托管",
+      "低配置 VPS 任务调度",
+      "多语言运行时统一管理",
+      "青龙面板仓库迁移",
+      "任务失败自动推送告警"
     ],
     "quickStart": "docker run -d \\\n  --name baihu \\\n  -p 8052:8052 \\\n  -v $(pwd)/data:/app/data \\\n  -v $(pwd)/envs:/app/envs \\\n  -e TZ=Asia/Shanghai \\\n  -e BH_SERVER_PORT=8052 \\\n  -e BH_SERVER_HOST=0.0.0.0 \\\n  -e BH_DB_TYPE=sqlite \\\n  -e BH_DB_PATH=/app/data/baihu.db \\\n  -e BH_DB_TABLE_PREFIX=baihu_ \\\n  -e BAIHU_SECRET_KEY=your_secret_key_here \\\n  --restart unless-stopped \\\n  ghcr.io/engigu/baihu:latest",
     "categories": [
       "自托管服务",
-      "DevOps运维"
+      "效率工具"
     ],
     "tags": [
       "定时任务",
+      "cron",
       "任务调度",
-      "自动化脚本",
       "Docker部署",
-      "多语言运行时"
+      "多语言运行时",
+      "青龙替代"
     ],
-    "translatedAt": "2026-12-24T23:41:14.084Z"
+    "translatedAt": "2027-01-01T00:52:50.976Z"
   },
   "sunnyyoung/WeChatTweak": {
     "positioning": "微信 macOS 客户端增强工具，支持防撤回与多开",
@@ -7715,29 +7715,28 @@
     "translatedAt": "2026-10-21T17:47:42.384Z"
   },
   "xykt/NetQuality": {
-    "positioning": "一键检测网络质量的三网测速与回程路由脚本",
-    "summary": "基于Shell的网络质量体检脚本，一条命令即可完成BGP信息、三网TCP大包延迟、回程路由、国内测速及国际互连七大模块检测。支持IPv4/IPv6双栈、中英双语，覆盖主流Linux发行版、macOS及Windows（Docker）。提供延迟模式、低数据模式、指定省份路由追踪等参数，并支持JSON输出便于二次分析。",
+    "positioning": "一键检测服务器网络质量的 Shell 脚本",
+    "summary": "基于 Shell 的网络质量体检脚本，整合 BGP 信息、三网回程路由、TCP 大包延迟、国内测速与国际互连七大模块，支持 IPv4/IPv6 双栈检测。提供延迟模式、低数据模式等灵活测试方式，输出排版精美便于截图分享，并支持 JSON 格式便于数据分析。",
     "scenarios": [
-      "评估VPS或云服务器网络质量",
-      "检测三网回程路由与延迟",
-      "测试国内三网及全球网速",
-      "选购VPS前的网络对比",
-      "排查服务器连通性问题"
+      "VPS 服务器网络质量评估",
+      "三网回程路由线路分析",
+      "排查跨境网络延迟问题",
+      "购买服务器前网络测试",
+      "批量采集网络质量数据"
     ],
-    "quickStart": "bash <(curl -Ls https://Net.Check.Place)\nbash <(curl -Ls https://Net.Check.Place) -4\nbash <(curl -Ls https://Net.Check.Place) -6\ndocker run --rm --net=host -it xykt/netquality && docker rmi xykt/netquality > /dev/null 2>&1",
+    "quickStart": "bash <(curl -Ls https://Check.Place) -N\ndocker run --rm --net=host -it xykt/check -N && docker rmi xykt/check > /dev/null 2>&1",
     "categories": [
-      "CLI工具",
-      "DevOps运维"
+      "CLI工具"
     ],
     "tags": [
-      "网络检测",
-      "Shell脚本",
-      "三网测速",
+      "网络诊断",
+      "测速",
       "回程路由",
-      "VPS",
-      "IPv6"
+      "IPv6",
+      "Shell脚本",
+      "VPS"
     ],
-    "translatedAt": "2026-11-20T01:23:54.566Z"
+    "translatedAt": "2027-01-01T00:52:57.782Z"
   },
   "winfunc/deepreasoning": {
     "positioning": "融合DeepSeek R1推理与Claude生成的统一LLM推理API",
@@ -7791,28 +7790,29 @@
     "translatedAt": "2026-12-05T01:58:53.007Z"
   },
   "GopeedLab/gopeed": {
-    "positioning": "Go+Flutter 构建的跨平台高速下载器，支持多协议",
-    "summary": "Gopeed 是一款开源高速下载器，支持 HTTP/HTTPS、FTP、HLS、BitTorrent、磁力链接和 ed2k 协议，基于 Go 与 Flutter 构建，覆盖 Windows、macOS、Linux、Android、iOS 和 Web 全平台。它提供多连接并发加速、完整的 BT 功能（DHT、选择性下载、做种限制）、浏览器扩展接管下载、JavaScript 扩展生态，并可通过 REST API、CLI 和 MCP 接口实现自动化与 AI 代理集成。",
+    "positioning": "跨平台多协议高速下载器，支持BT/磁力/HLS",
+    "summary": "Gopeed 是基于 Go 和 Flutter 构建的开源下载管理器，支持 HTTP、FTP、HLS、BitTorrent、磁力链接和 ed2k 等多种协议。界面原生渲染，无 Electron 依赖，覆盖 Windows、macOS、Linux、Android、iOS 和 Web 平台。此外还提供浏览器扩展、JavaScript 插件、REST API 与 AI 代理集成，便于灵活扩展和自动化管理下载任务。",
     "scenarios": [
-      "多协议文件高速下载",
-      "种子与磁力链接下载",
-      "m3u8 视频分段合并下载",
-      "Docker 自托管下载服务",
-      "脚本 API 自动化下载"
+      "磁力链接与种子文件下载",
+      "HTTP 大文件多线程下载",
+      "m3u8 视频下载并合并",
+      "NAS 自托管下载服务",
+      "浏览器一键接管下载"
     ],
-    "quickStart": "gopeed -D ./downloads https://example.com/demo.zip",
+    "quickStart": "gopeed https://www.rfc-editor.org/rfc/rfc9110.txt\ngopeed -D ./downloads https://www.rfc-editor.org/rfc/rfc9110.txt\ngopeed -C 32 https://www.rfc-editor.org/rfc/rfc9110.txt\ngopeed --help",
     "categories": [
       "效率工具",
-      "自托管服务"
+      "CLI工具"
     ],
     "tags": [
       "下载器",
-      "BitTorrent",
-      "磁力链接",
+      "多协议",
       "跨平台",
-      "Flutter"
+      "磁力链接",
+      "BitTorrent",
+      "自托管"
     ],
-    "translatedAt": "2026-12-14T08:41:26.198Z"
+    "translatedAt": "2027-01-01T00:53:12.326Z"
   },
   "sjqzhang/go-fastdfs": {
     "positioning": "基于HTTP的分布式文件系统，免维护、易扩展",
@@ -8012,14 +8012,14 @@
     "translatedAt": "2026-10-21T17:48:08.601Z"
   },
   "lobehub/lobehub": {
-    "positioning": "接入团队聊天的自主智能体平台，支持自托管",
-    "summary": "LobeHub 是一个开源智能体平台，可将\"超级智能体\"接入 Discord、Slack、Telegram、微信、飞书等团队聊天工具。智能体能主动认领任务、并行工作，并通过 GitHub PR 集成与记忆系统在纠错中持续积累经验。平台还提供智能体、MCP 服务器与技能市场，支持 Docker Compose 一键自托管。",
+    "positioning": "将自主超级智能体接入团队聊天工具的开源协作平台",
+    "summary": "LobeHub 是一个开源的超级智能体平台，可将能自主工作的 AI 智能体接入 Discord、Slack、Telegram、微信、飞书等团队已有的聊天工具。智能体能主动认领任务、并行处理多项工作，并通过记忆与技能积累持续提升能力。项目还提供智能体、MCP 服务器和技能市场，支持 Docker Compose 自托管部署。",
     "scenarios": [
-      "在团队 IM 中接入智能体协作",
-      "自动认领聊天中的功能请求",
-      "通过 PR 评审接收智能体成果",
-      "自托管私有 AI 助手平台",
-      "发布和发现 MCP 服务器与技能"
+      "团队聊天工具接入 AI 助手",
+      "智能体自动认领开发任务",
+      "多智能体协作处理工作流",
+      "自托管私有 AI 工作台",
+      "构建并发布智能体与技能"
     ],
     "quickStart": "mkdir lobehub && cd lobehub\nbash <(curl -fsSL https://lobe.li/setup.sh) -l en\ndocker compose up -d",
     "categories": [
@@ -8027,14 +8027,14 @@
       "自托管服务"
     ],
     "tags": [
-      "智能体",
+      "AI智能体",
       "多智能体协作",
       "MCP",
-      "IM机器人",
       "自托管",
-      "团队协作"
+      "聊天机器人",
+      "任务自动化"
     ],
-    "translatedAt": "2026-12-18T22:58:26.130Z"
+    "translatedAt": "2027-01-01T00:53:00.884Z"
   },
   "authelia/authelia": {
     "positioning": "开源认证授权服务器，为 Web 应用提供单点登录与多因素认证",
@@ -12059,13 +12059,13 @@
   },
   "DIYgod/RSSHub": {
     "positioning": "万物皆可 RSS 的开源订阅源生成器",
-    "summary": "RSSHub 是全球最大的 RSS 网络，由 5000 多个实例组成，可将微博、B站、Twitter、YouTube、播客等各类网站内容聚合为标准 RSS 订阅源。社区活跃、路由丰富，并配套 RSSHub Radar、RSSBud 等周边工具，方便快速发现和订阅内容。",
+    "summary": "RSSHub 是全球最大的 RSS 网络，拥有超过 5000 个实例，可将微博、B站、豆瓣、Twitter、YouTube 等数百个平台的内容转换为 RSS 订阅源。社区活跃，路由持续更新，支持 Docker 自托管部署，并配有 RSSHub Radar、RSSBud 等周边工具。",
     "scenarios": [
-      "为无 RSS 的网站生成订阅源",
       "聚合社交媒体动态更新",
-      "自托管私有 RSS 服务",
-      "搭配 RSS 阅读器集中阅读",
-      "监控网站内容变化"
+      "为无 RSS 站点生成订阅源",
+      "搭建个人自托管 RSS 服务",
+      "配合阅读器集中管理信息流",
+      "监控特定用户或话题更新"
     ],
     "quickStart": "见 README",
     "categories": [
@@ -12073,13 +12073,13 @@
       "效率工具"
     ],
     "tags": [
-      "RSS",
-      "内容聚合",
+      "RSS订阅",
+      "信息聚合",
       "自托管",
-      "订阅工具",
-      "社交媒体"
+      "社交媒体",
+      "开源社区"
     ],
-    "translatedAt": "2026-12-22T23:56:37.352Z"
+    "translatedAt": "2027-01-01T00:53:13.843Z"
   },
   "zas023/JdBuyer": {
     "positioning": "京东缺货商品库存监听与自动下单助手",
@@ -15559,53 +15559,52 @@
     "translatedAt": "2026-12-22T23:56:04.644Z"
   },
   "LewisOrton/tailremote": {
-    "positioning": "0.5 MB 原生远程桌面主机，任意浏览器低延迟控制电脑",
-    "summary": "TailRemote 是一个极轻量的开源远程桌面主机，安装包仅约 0.5 MB，支持 macOS、Windows 和 Linux（Wayland）。它采用自研纯 C 的 TailRTC 引擎替代 libwebrtc，通过硬件 HEVC 编码实现最高 120fps 的 P2P 串流，无需账号与云中继。观看端无需安装应用，任意浏览器打开链接或扫码即可连接，并支持虚拟显示器、远程解锁、触控操作与文件传输。",
+    "positioning": "超轻量远程桌面主机，任意浏览器经 Tailscale 低延迟流畅控制电脑",
+    "summary": "TailRemote 是仅 0.5 MB 的原生远程桌面主机，支持 macOS、Windows 与 Linux（Wayland），基于自研纯 C11 WebRTC 协议栈实现硬件 HEVC 编码，最高 120fps 点对点串流。观看端无需安装客户端，任意浏览器打开链接或扫码即可连接，无需账号和付费墙，可经 Tailscale/WireGuard 隧道或局域网直连。还提供虚拟显示器、远程解锁锁屏、拖拽文件传输及面向 AI 代理的 CLI。",
     "scenarios": [
-      "通过 Tailscale 异地远程办公",
-      "iPad 或手机触屏控制电脑",
-      "无头主机虚拟显示远程使用",
-      "局域网内低延迟屏幕共享",
-      "Linux Wayland 桌面远程访问"
+      "用平板或手机远程办公电脑",
+      "无显示器主机远程管理",
+      "通过 Tailscale 异地访问内网电脑",
+      "局域网内低延迟远程协助",
+      "替代 TeamViewer 等付费方案"
     ],
-    "quickStart": "Read https://tailremote.com/SKILL.md and install TailRemote on this machine.\n./macos/install.sh",
+    "quickStart": "Read https://tailremote.com/SKILL.md and install TailRemote on this machine\ntailremote start",
     "categories": [
       "自托管服务",
       "效率工具"
     ],
     "tags": [
       "远程桌面",
-      "低延迟",
-      "Tailscale",
       "WebRTC",
-      "HEVC",
-      "自托管"
+      "Tailscale",
+      "低延迟",
+      "自托管",
+      "屏幕共享"
     ],
-    "translatedAt": "2026-12-24T23:40:56.927Z"
+    "translatedAt": "2027-01-01T00:52:46.653Z"
   },
   "7788dev/PandaTv": {
-    "positioning": "开源跨平台影视客户端，全端弹幕播放与TVBox路线",
-    "summary": "Panda 是开源免费的影音播放客户端，覆盖 Windows、macOS、Linux、Android、iOS/iPadOS 与 Android TV，提供多线路自动换源、HLS 广告过滤、跳过片头片尾和全端多彩实时弹幕。Android 端兼容 TVBox 配置与 DRPY 脚本自定义路线，支持电视直播源、DLNA/AirPlay 投屏；收藏、观看进度与设置均保存在本地，无需注册账号。",
+    "positioning": "开源跨平台影视播放器，支持弹幕与HLS流媒体",
+    "summary": "PandaTv 是一款开源跨平台影视播放器，与 TVBox 生态相关，覆盖 Android TV、iPad、Windows、macOS 和 Linux 等多端。项目基于 Electron、React、Kotlin、Swift 等技术构建，支持 HLS 流媒体播放与弹幕功能，适合大屏及多设备观影。",
     "scenarios": [
-      "家庭大屏电视追剧看片",
-      "手机平板带弹幕刷剧",
-      "桌面电脑多线路看视频",
-      "TVBox 自定义线路配置",
-      "电视直播源导入看节目单"
+      "电视大屏观影",
+      "桌面端观看影视",
+      "平板移动端追剧",
+      "HLS直播流播放",
+      "带弹幕的观影体验"
     ],
-    "quickStart": "# 从 GitHub Releases 页面下载对应设备安装包安装\n# Debian/Ubuntu 示例：\nsudo apt install ./Panda-<版本>-linux-amd64.deb",
+    "quickStart": "见 README",
     "categories": [
       "游戏娱乐"
     ],
     "tags": [
-      "视频播放器",
+      "影视播放",
       "弹幕",
       "跨平台",
-      "TVBox",
       "流媒体",
-      "影视"
+      "TVBox"
     ],
-    "translatedAt": "2026-12-24T23:41:04.974Z"
+    "translatedAt": "2027-01-01T00:52:37.951Z"
   },
   "lollipopkit/ServerBox": {
     "positioning": "跨平台服务器监控与运维管理工具",
@@ -15633,29 +15632,29 @@
     "translatedAt": "2026-12-24T23:41:21.273Z"
   },
   "stablyai/orca": {
-    "positioning": "用自有订阅运行机器人舰队的开源 AI 代理开发环境",
-    "summary": "Orca 是一个开源的 AI 代理开发环境（ADE），基于你自己的 Claude Code、Codex、Grok 等订阅运行一整队机器人，支持桌面、移动端和远程运行时。它提供聊天/终端双模式、多代理编排、并行 worktree、差异审查批注、Git 与 GitHub/Linear/Jira 集成，可通过 Slack 或手机指派任务并随时接管会话。MIT 协议开源，支持插件生态与自定义自动化。",
+    "positioning": "用自有订阅运行 AI 编程机器人集群的开源 Agent IDE",
+    "summary": "Orca 是一个开源 Agent IDE，可用你自己的 Claude Code、Codex、Grok 等订阅运行机器人编队，覆盖桌面、移动端和远程运行时。支持从 Slack、Linear 或 GitHub 派任务给机器人并自动产出 PR，提供多代理编排、并行 worktree、diff 审查、手机端通知接管等能力。",
     "scenarios": [
-      "在 Slack 派机器人修 Bug 出 PR",
-      "多代理并行开发互不干扰",
-      "手机远程监控并接管代理会话",
-      "在 SSH 主机或云虚拟机运行代理",
-      "审查并批注 AI 生成的代码差异"
+      "从 Slack 派单让机器人修 Bug 并提交 PR",
+      "多代理在隔离环境中并行开发",
+      "手机远程监控并接管 AI 代理",
+      "审查 AI 产出的 diff 并精准反馈",
+      "定时自动执行依赖升级、周报分诊"
     ],
-    "quickStart": "# macOS (Homebrew)\nbrew install --cask stablyai/orca/orca\n# Arch Linux (AUR)\nyay -S stably-orca-bin",
+    "quickStart": "# macOS (Homebrew)\nbrew install --cask stablyai/orca/orca\n\n# Arch Linux (AUR)\nyay -S stably-orca-bin",
     "categories": [
       "人工智能",
       "效率工具"
     ],
     "tags": [
-      "AI代理",
+      "AI 代理",
+      "编程机器人",
       "多代理编排",
-      "自动化",
-      "远程开发",
       "Claude Code",
-      "机器人舰队"
+      "远程开发",
+      "自动化"
     ],
-    "translatedAt": "2026-12-24T23:40:48.527Z"
+    "translatedAt": "2027-01-01T00:52:39.515Z"
   },
   "betterblueblue/blue-editor": {
     "positioning": "轻快的本地 Markdown 编辑器，所见即所得一键排版发布",
@@ -15900,29 +15899,29 @@
     "translatedAt": "2026-12-31T00:34:21.138Z"
   },
   "ccch1mneyyy/dsh-Go": {
-    "positioning": "把 AI 编程 Agent 装进口袋的跨平台客户端",
-    "summary": "DSH Go 是 DeepSeek Harness 及 Claude Code、Codex、Antigravity 等编程 Agent 的开源社区客户端，覆盖 Android、iOS、HarmonyOS 与 Windows/macOS/Linux 桌面。它既能在手机本地运行 Agent，也能通过 SSH 或局域网网关遥控电脑，还提供 Agent Hive 多智能体协作、插件/MCP 管理、手机自动化操控和 Live2D 陪伴等特色模块。",
+    "positioning": "把 AI 编码 Agent 装进口袋，手机本机运行或遥控电脑",
+    "summary": "DSH Go 是基于 DeepSeek Harness 的开源社区客户端，采用 Flutter 构建，覆盖 Android、iOS、HarmonyOS、Windows、macOS 和 Linux。它可在手机本地运行 DSH 引擎，也能通过 SSH 或局域网网关连接电脑，并在同一界面切换 Claude Code、Codex、Gemini CLI 等多种编码 Agent。项目还内置 Agent Hive 跨设备协作、插件市场与 MCP 管理、Live2D 伴生房等模块。",
     "scenarios": [
-      "手机上随时使用电脑里的编程 Agent",
-      "多设备多智能体协同拆分任务",
-      "SSH 连接未装 DSH 的远程机器",
-      "手机自动化操控应用与设备",
-      "接入飞书钉钉 Notion 等渠道"
+      "手机远程操控电脑编码任务",
+      "多设备 Agent 蜂窝协同分工",
+      "SSH 连接无 DSH 的远程机器",
+      "单界面切换多家编码 Agent",
+      "排队与插话干预运行中任务"
     ],
-    "quickStart": "见 README",
+    "quickStart": "nix run .#dsh-go",
     "categories": [
       "人工智能",
       "效率工具"
     ],
     "tags": [
-      "智能体",
-      "编程助手",
+      "AI智能体",
       "DeepSeek",
+      "编码助手",
+      "Flutter",
       "跨平台",
-      "远程控制",
-      "Flutter"
+      "手机遥控电脑"
     ],
-    "translatedAt": "2026-12-24T23:40:55.702Z"
+    "translatedAt": "2027-01-01T00:53:07.612Z"
   },
   "yetone/alma": {
     "positioning": "跨平台 AI 代理客户端，桌面手机统一管理智能体",
@@ -15996,5 +15995,28 @@
       "C语言"
     ],
     "translatedAt": "2026-12-31T00:34:35.323Z"
+  },
+  "GrowingGit/GitHub-Chinese-Top-Charts": {
+    "positioning": "GitHub中文项目排行榜，帮你无障碍发现优质中文项目",
+    "summary": "GitHub中文排行榜按「软件」「资料」两大类分设总榜、增速榜、新秀榜，并覆盖 Java、Python、Go 等数十种编程语言。榜单持续更新，帮助开发者无语言障碍地发现和学习优秀中文开源项目与资料。",
+    "scenarios": [
+      "寻找优质中文开源项目学习",
+      "按语言筛选中文好项目",
+      "跟踪中文项目增长趋势",
+      "发现新晋热门中文项目",
+      "查找中文技术学习资料"
+    ],
+    "quickStart": "见 README",
+    "categories": [
+      "学习资源"
+    ],
+    "tags": [
+      "GitHub",
+      "排行榜",
+      "中文项目",
+      "开源精选",
+      "学习资源"
+    ],
+    "translatedAt": "2027-01-01T00:53:06.332Z"
   }
 }
