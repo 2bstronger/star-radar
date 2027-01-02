@@ -218,14 +218,14 @@
     "translatedAt": "2026-10-21T17:31:58.298Z"
   },
   "wasi-master/13ft": {
-    "positioning": "自托管付费墙绕过服务，伪装爬虫读取付费全文",
-    "summary": "13ft 是 12ft.io 的自托管替代品，通过伪装成 GoogleBot 获取搜索引擎可索引的完整页面内容，从而绕过付费墙并屏蔽广告。它支持多源回退绕过策略、书签快捷调用、界面多语言本地化，并可配置外部抓取端点，提供 Docker 与 Python 脚本两种部署方式。",
+    "positioning": "自托管的付费墙绕过与广告屏蔽服务，替代12ft.io",
+    "summary": "13ft 是一个自托管服务器，通过模拟 GoogleBot 爬虫获取完整页面内容，帮助用户绕过 Medium、纽约时报等网站的付费墙并屏蔽广告。内置多源回退机制提升对强付费墙站点的兼容性，支持 Docker 部署、浏览器书签栏快捷调用，并具备私有网络访问限制、外部抓取端点和多语言界面等特性。",
     "scenarios": [
-      "阅读 Medium 等付费文章",
-      "浏览新闻网站付费报道",
-      "自建服务替代 12ft.io",
-      "去除网页广告干扰阅读",
-      "书签一键转换文章链接"
+      "阅读单个付费文章",
+      "屏蔽新闻网站广告干扰",
+      "浏览器书签栏快捷访问",
+      "自托管替代12ft.io服务",
+      "支持中文等多语言界面"
     ],
     "quickStart": "git clone https://github.com/wasi-master/13ft.git\ncd 13ft\ndocker compose up",
     "categories": [
@@ -234,12 +234,13 @@
     ],
     "tags": [
       "付费墙绕过",
+      "广告屏蔽",
       "自托管",
       "Python",
-      "Docker",
-      "广告屏蔽"
+      "Flask",
+      "Docker"
     ],
-    "translatedAt": "2026-12-25T23:31:27.303Z"
+    "translatedAt": "2027-01-02T00:53:02.256Z"
   },
   "eosphoros-ai/DB-GPT": {
     "positioning": "开源可控数据智能体平台，从提问到可验证查询与报告",
@@ -5216,29 +5217,29 @@
     "translatedAt": "2026-11-14T23:14:32.280Z"
   },
   "Wei-Shaw/sub2api": {
-    "positioning": "AI订阅中转网关，统一接入主流订阅并拼车分摊成本",
-    "summary": "Sub2API 是基于 Go 与 Vue 3 构建的开源 AI API 网关平台，可将 Claude、OpenAI、Gemini、Grok 等订阅额度统一转换为平台 API Key 对外分发。它内置 Token 级计费、智能调度与粘性会话、并发和速率控制、支付系统及 Web 管理后台，支持拼车共享以高效分摊订阅成本，Claude Code、Codex 等原生工具可无缝接入。",
+    "positioning": "将 AI 订阅额度转为 API 的自托管网关，支持拼车分摊成本",
+    "summary": "Sub2API 是用 Go 与 Vue 构建的 AI API 网关平台，可将 Claude、OpenAI、Gemini、Grok 等订阅账号的额度转化为 API Key 统一分发。支持多账号管理、智能调度与粘性会话、Token 级精确计费、并发与限速控制，并内置支付宝、微信、Stripe 支付系统与 Web 管理后台。提供一键脚本、Docker Compose、源码编译等多种部署方式。",
     "scenarios": [
-      "团队共享AI订阅账号",
-      "自建AI中转服务平台",
-      "Claude Code接入订阅额度",
-      "多账号统一调度管理",
-      "AI服务按量计费分发"
+      "团队拼车共享订阅额度",
+      "自建 AI API 中转站",
+      "统一管理多平台订阅账号",
+      "为 Claude Code 提供 API Key",
+      "个人开发者计费网关"
     ],
-    "quickStart": "mkdir -p sub2api-deploy && cd sub2api-deploy\ncurl -sSL https://raw.githubusercontent.com/Wei-Shaw/sub2api/main/deploy/docker-deploy.sh | bash\ndocker compose up -d",
+    "quickStart": "curl -sSL https://raw.githubusercontent.com/Wei-Shaw/sub2api/main/deploy/install.sh | sudo bash\nsudo systemctl start sub2api\nmkdir -p sub2api-deploy && cd sub2api-deploy\ncurl -sSL https://raw.githubusercontent.com/Wei-Shaw/sub2api/main/deploy/docker-deploy.sh | bash\ndocker compose up -d",
     "categories": [
-      "人工智能",
-      "自托管服务"
+      "自托管服务",
+      "DevOps运维"
     ],
     "tags": [
-      "AI网关",
-      "订阅中转",
+      "API网关",
+      "订阅转API",
       "拼车共享",
-      "账号池",
-      "计费管理",
-      "Claude"
+      "Go",
+      "自托管",
+      "AI中转"
     ],
-    "translatedAt": "2026-12-25T23:31:10.034Z"
+    "translatedAt": "2027-01-02T00:52:50.030Z"
   },
   "wechaty/wechaty": {
     "positioning": "聊天机器人对话式 RPA SDK，一次编写多平台运行",
@@ -5962,28 +5963,27 @@
     "translatedAt": "2026-10-21T17:44:39.743Z"
   },
   "Lakr233/vphone-cli": {
-    "positioning": "在 Apple Silicon Mac 上运行虚拟 iPhone 的命令行工具",
-    "summary": "vphone-cli 基于 Apple 公开的 Hypervisor.framework 在 Mac 上运行 iOS 和 cloudOS 虚拟机，全程无需关闭系统完整性保护（SIP）。它面向安全研究、逆向工程和调试场景，运行中的虚拟机还能通过 USB 连接 Mac，被 Xcode 和 Finder 识别为一台真实的 iPhone。",
+    "positioning": "在苹果芯片 Mac 上运行虚拟 iPhone 的工具",
+    "summary": "vphone-cli 可在 Apple Silicon Mac 上运行 iOS 与 cloudOS 虚拟机，面向安全研究、逆向工程和调试场景。虚拟机基于 Apple 公开的 Hypervisor.framework 运行，无需关闭 SIP；运行中的客户机还能通过 USB 连接到 Mac，像真机一样供 Xcode 和 Finder 识别使用。需要搭载 macOS 26 及以上版本的 Apple Silicon Mac。",
     "scenarios": [
       "iOS 安全研究与漏洞分析",
-      "iOS 应用逆向调试",
-      "替代真机的 Xcode 调试",
-      "启动链与固件研究",
-      "云系统 cloudOS 实验"
+      "应用逆向工程与动态调试",
+      "cloudOS 系统研究实验",
+      "USB 连接 Xcode 真机调试",
+      "不关 SIP 的虚拟化研究环境"
     ],
     "quickStart": "见 README",
     "categories": [
-      "安全隐私",
-      "测试工具"
+      "安全隐私"
     ],
     "tags": [
-      "虚拟机",
+      "虚拟化",
       "iOS",
-      "逆向工程",
       "安全研究",
-      "Apple Silicon"
+      "逆向工程",
+      "苹果芯片"
     ],
-    "translatedAt": "2026-12-25T23:31:03.858Z"
+    "translatedAt": "2027-01-02T00:52:47.419Z"
   },
   "rustfs/rustfs": {
     "positioning": "Rust 编写的高性能开源 S3 兼容对象存储系统",
@@ -6212,14 +6212,14 @@
     "translatedAt": "2026-10-21T17:45:05.890Z"
   },
   "vikiboss/60s": {
-    "positioning": "免费开源 API 集合，聚合每日资讯热搜与实用工具",
-    "summary": "基于 Hono 构建的开放 API 服务，提供每天 60 秒读懂世界、微博/B站/抖音/知乎等平台热搜榜、天气油价汇率等生活服务，以及翻译、二维码、Epic 免费游戏等工具接口。接口支持 JSON、文本、Markdown、图片多种返回格式，可一键部署到 Node.js、Docker 或 Cloudflare Workers，并提供 OpenAPI 文档与 AI 接入指引。",
+    "positioning": "开源免费 API 集合，一站获取热搜、资讯与生活数据",
+    "summary": "60s API 是一组高质量的开源开放接口集合，涵盖每天 60 秒读懂世界、微博/抖音/B站等平台热搜榜、天气油价金价等生活服务，以及翻译、二维码、Epic 免费游戏等实用与趣味接口。项目基于 Hono 构建，支持 JSON、文本、Markdown、图片多种返回格式，可部署到 Docker、Cloudflare Workers、Node.js 等多种环境，并提供 AI Skill 文档便于快速接入。",
     "scenarios": [
-      "为机器人或应用接入热搜资讯",
-      "自建个人资讯聚合 API 服务",
-      "查询天气油价汇率等生活数据",
-      "获取 Epic 免费游戏等趣味内容",
-      "为 AI 助手提供实时数据接口"
+      "机器人推送每日资讯与热搜",
+      "个人网站接入生活服务数据",
+      "AI 助手实时获取热点信息",
+      "快速生成二维码与调用翻译",
+      "资讯聚合类小程序数据源"
     ],
     "quickStart": "curl \"https://60s.viki.moe/v3/60s\"\ndocker run -d \\\n  --restart always \\\n  --name 60s \\\n  -p 4399:4399 \\\n  vikiboss/60s:latest",
     "categories": [
@@ -6231,33 +6231,34 @@
       "热搜榜单",
       "每日资讯",
       "生活服务",
-      "自托管"
+      "Docker部署"
     ],
-    "translatedAt": "2026-12-25T23:31:06.065Z"
+    "translatedAt": "2027-01-02T00:52:54.614Z"
   },
   "pranshuparmar/witr": {
-    "positioning": "溯源进程、端口、容器或文件启动原因的命令行工具",
-    "summary": "witr 旨在回答\"这个进程为什么在运行\"：把任意进程、端口、容器或被打开的文件追溯到完整启动链，标明 systemd、launchd、cron、PM2、Docker 等管理来源，并给出工作目录、Git 仓库、监听端口等上下文。它以单条命令输出人类可读报告或稳定 JSON，内置交互式 TUI，只读运行且无遥测，支持 Linux、macOS、Windows 和 FreeBSD。",
+    "positioning": "一条命令追溯进程、端口、容器的启动来源",
+    "summary": "witr 用来回答\"这个东西为什么在运行\"：输入端口、进程名、PID、文件或容器，一次给出完整启动链路（如 systemd → PM2 → node）、管理来源和日志位置，witr down 还能解释服务为何停止。单文件静态二进制、只读无遥测，跨 Linux、macOS、Windows、 FreeBSD 运行，认识 systemd、launchd、Docker、Kubernetes、PM2、cron 等各类管理器。提供交互式 TUI 仪表盘、稳定契约的 JSON 输出，并内置 MCP server 和 AI agent skill，方便接入 Claude Code 等编码助手。",
     "scenarios": [
-      "排查端口占用来源",
-      "追踪进程启动链路",
-      "事故响应与系统审计",
-      "CI 中诊断残留进程",
-      "定位持有文件锁的进程"
+      "排查端口被哪个进程占用",
+      "追溯进程完整启动链路",
+      "分析服务停止或崩溃原因",
+      "全机监听端口与进程盘点",
+      "AI 助手与 CI 中诊断端口冲突"
     ],
-    "quickStart": "curl -fsSL https://raw.githubusercontent.com/pranshuparmar/witr/main/install.sh | bash\nbrew install witr\nnpm install -g @pranshuparmar/witr\ngo install github.com/pranshuparmar/witr/cmd/witr@latest",
+    "quickStart": "curl -fsSL https://raw.githubusercontent.com/pranshuparmar/witr/main/install.sh | bash\nbrew install witr\nirm https://raw.githubusercontent.com/pranshuparmar/witr/main/install.ps1 | iex\nwitr --port 8080",
     "categories": [
       "CLI工具",
       "DevOps运维"
     ],
     "tags": [
-      "进程溯源",
+      "进程管理",
       "故障排查",
-      "命令行工具",
+      "端口诊断",
       "容器",
-      "可观测性"
+      "可观测性",
+      "TUI"
     ],
-    "translatedAt": "2026-12-24T23:41:16.248Z"
+    "translatedAt": "2027-01-02T00:52:48.600Z"
   },
   "lyhxx/photography-station": {
     "positioning": "个人摄影作品展示站，支持 Live Photo 与 HDR 照片",
@@ -6663,29 +6664,27 @@
     "translatedAt": "2026-11-15T23:29:00.285Z"
   },
   "browser-use/browser-use": {
-    "positioning": "让 AI 智能体操控真实浏览器的隐身自动化基础设施",
-    "summary": "Browser Use 是开源浏览器智能体，模型通过编写 Python 在持久化 REPL 中调用 Chrome DevTools 协议（CDP），像人一样在真实浏览器里完成任务。支持任意 LLM，可驱动本地浏览器或云端隐身浏览器，自动处理 CAPTCHA、代理轮换与登录态管理，并提供 CLI 和 MCP 接入方式。",
+    "positioning": "让 AI 智能体像人一样操控真实浏览器的自动化基础设施",
+    "summary": "Browser Use 是面向 AI 智能体的开源浏览器基础设施，模型在持久 REPL 中编写 Python，通过 Chrome DevTools Protocol 驱动真实浏览器完成任务，兼容任意 LLM，支持本地或云端运行。它在 Stealth Bench V2 上取得 97.6% 的成绩，内置隐身模式、CAPTCHA 自动求解、代理轮换、域名限制与敏感信息脱敏等能力，并提供 Python 库、CLI 和 MCP 服务器三种接入方式。",
     "scenarios": [
-      "自动化网页操作与在线预订",
-      "为 AI 智能体接入浏览器能力",
-      "网页数据抓取与采集",
-      "表单填写与登录态管理",
-      "通过 MCP 赋能编码智能体"
+      "给 Claude Code 等智能体接入浏览器",
+      "自动填写表单并完成订票流程",
+      "抓取需要登录态的网页数据",
+      "规避反爬检测的云端采集任务",
+      "基于任意 LLM 的网页自动化代理"
     ],
-    "quickStart": "uv init --python 3.12 my-agent && cd my-agent\nuv add 'browser-use==1.0.12'\nuv run browser-use login",
+    "quickStart": "uv tool install browser-use==1.0.12\nuv init --python 3.12 my-agent && cd my-agent\nuv add 'browser-use==1.0.12'\nuv run browser-use login",
     "categories": [
-      "人工智能",
-      "效率工具"
+      "人工智能"
     ],
     "tags": [
-      "AI智能体",
       "浏览器自动化",
+      "AI智能体",
       "网页抓取",
-      "MCP",
-      "CDP",
-      "LLM"
+      "无头浏览器",
+      "MCP"
     ],
-    "translatedAt": "2026-12-25T23:31:08.934Z"
+    "translatedAt": "2027-01-02T00:52:53.549Z"
   },
   "MiroMindAI/MiroThinker": {
     "positioning": "开源深度研究智能体，擅长复杂研究与预测任务",
@@ -6785,29 +6784,29 @@
     "translatedAt": "2026-12-16T08:59:26.632Z"
   },
   "selkies-project/selkies": {
-    "positioning": "浏览器里的低延迟 GPU 加速远程桌面平台",
-    "summary": "Selkies 是开源的低延迟远程桌面流媒体平台，支持 GPU/CPU 加速，可部署在自托管、容器、Kubernetes 及云/HPC 环境。以 HTML5 网页为客户端，Full HD 分辨率下可达 60 帧，支持双向剪贴板、手柄、麦克风与摄像头转发。项目由 Google 工程师发起，默认走 WebSocket 传输，WebRTC 为可选通道。",
+    "positioning": "开源低延迟 GPU 加速的 Web 远程桌面流媒体平台",
+    "summary": "Selkies 是开源的低延迟 Linux 远程桌面流媒体平台，支持 GPU/CPU 加速，可用于自托管、容器、Kubernetes 及云/HPC 环境，由 Google 工程师发起后开源。默认通过 WebSocket 串流，可选 WebRTC/WebTransport，全高清分辨率下可达 60 帧以上。HTML5 客户端兼容主流浏览器，支持双向剪贴板、游戏手柄、麦克风与摄像头转发，也可用原生客户端独立窗口打开。",
     "scenarios": [
-      "自托管云游戏与游戏串流",
-      "HPC/SLURM 集群远程可视化",
-      "Jupyter/K8s 容器桌面环境",
-      "AI 训练与机器人仿真操控",
-      "无客户端的浏览器远程办公"
+      "云游戏与 Linux 游戏串流",
+      "AI 与机器人研究的远程桌面",
+      "Jupyter/Kubernetes 可视化会话",
+      "HPC 超算集群远程访问",
+      "容器化虚拟桌面自托管"
     ],
-    "quickStart": "docker run --name selkies -it -d --rm --shm-size=2g -p 8080:8080 \\\n    ghcr.io/selkies-project/selkies/desktop:latest-ubuntu26.04\npip install selkies",
+    "quickStart": "curl -fsSL https://docs.selkies.io/install.sh | sh\ndocker run --name selkies -it -d --rm --shm-size=2g -p 8080:8080 \\\n    ghcr.io/selkies-project/selkies/desktop:latest-ubuntu26.04\npip install selkies",
     "categories": [
       "自托管服务",
-      "DevOps运维"
+      "游戏娱乐"
     ],
     "tags": [
       "远程桌面",
       "WebRTC",
-      "云游戏",
       "GPU加速",
+      "云游戏",
       "Kubernetes",
-      "Docker"
+      "容器化"
     ],
-    "translatedAt": "2026-12-25T23:31:13.444Z"
+    "translatedAt": "2027-01-02T00:52:48.545Z"
   },
   "Maciek-roboblog/Claude-Code-Usage-Monitor": {
     "positioning": "终端里的 Claude Code 用量实时监控与限额预警工具",
@@ -7182,27 +7181,27 @@
   },
   "spin311/MicrosoftRewardsWebsite": {
     "positioning": "自动完成微软 Rewards 每日搜索任务的浏览器扩展",
-    "summary": "一款免费开源（MIT）的浏览器扩展，支持 Chrome 和 Firefox，可在浏览器启动时或一键触发，自动完成微软 Rewards 的每日 Bing 搜索、每日任务集及可领取积分。支持按账户等级设定搜索次数、自定义搜索间隔与标签页存活时间，并提供进度显示、随时停止和跨浏览器设置同步。需注意自动化搜索违反微软 Rewards 条款，存在账号被限制或积分作废的风险。",
+    "summary": "开源浏览器扩展，可在浏览器启动时自动执行微软 Rewards 的每日 Bing 搜索、每日任务集并领取待领积分，也可随时手动触发。它会根据账号等级自动匹配搜索次数，支持自定义搜索间隔、进度显示与跨浏览器设置同步。基于 WXT 和 React 构建，一套代码同时支持 Chrome 和 Firefox，无分析无追踪，但需注意微软条款禁止自动化搜索，存在账号被限制的风险。",
     "scenarios": [
-      "自动赚取微软 Rewards 积分",
-      "每日 Bing 搜索任务自动化",
-      "完成每日任务集与积分领取",
-      "多浏览器同步积分任务设置",
-      "手机端配合 Android 应用打卡"
+      "自动刷每日 Bing 搜索积分",
+      "一键完成每日任务集",
+      "领取待领取的奖励积分",
+      "跨浏览器同步扩展设置",
+      "学习 WXT 跨浏览器扩展开发"
     ],
-    "quickStart": "见 README",
+    "quickStart": "cd wxt\nnpm install\nnpm run dev\nnpm run build",
     "categories": [
       "效率工具"
     ],
     "tags": [
       "浏览器扩展",
       "微软Rewards",
-      "Bing搜索",
+      "必应搜索",
       "任务自动化",
       "Chrome",
       "Firefox"
     ],
-    "translatedAt": "2026-12-25T23:31:19.541Z"
+    "translatedAt": "2027-01-02T00:52:59.199Z"
   },
   "clemcer/LoggiFly": {
     "positioning": "监控 Docker 容器日志关键词并实时推送通知的轻量工具",
@@ -7665,14 +7664,14 @@
     "translatedAt": "2026-10-21T17:47:19.417Z"
   },
   "LibreChat-AI/LibreChat": {
-    "positioning": "开源自托管 AI 平台，统一接入多家大模型",
-    "summary": "LibreChat 是一个开源自托管的 AI 对话平台，在统一界面中接入 OpenAI、Claude、Gemini、DeepSeek、Ollama 等主流及本地模型。支持 Agents 与子代理、MCP 工具协议、代码解释器、联网搜索、Artifacts、图像生成和多模态文件交互。内置 OAuth2/LDAP 多用户认证与管理面板，适合团队和企业的私有化部署。",
+    "positioning": "开源自托管 AI 平台，统一接入多家大模型与智能体",
+    "summary": "LibreChat 是一个开源自托管的 AI 对话平台，在统一界面中接入 OpenAI、Claude、Gemini、DeepSeek、Ollama 等众多模型服务商。它支持无代码构建智能体、MCP 工具调用、代码解释器、联网搜索、多模态文件对话等功能，并提供 OAuth2/LDAP 多用户认证与管理面板。项目完全开源，适合个人和团队自建可控的 AI 基础设施。",
     "scenarios": [
-      "团队私有化部署 AI 对话助手",
-      "统一管理多个大模型服务",
-      "搭建支持工具调用的智能体",
-      "基于本地模型的离线 AI 应用",
-      "企业内网安全的多用户 AI 平台"
+      "团队私有化部署 AI 对话平台",
+      "统一管理多家大模型 API",
+      "搭建企业内部 AI 智能体",
+      "本地模型离线对话",
+      "文件问答与代码解释执行"
     ],
     "quickStart": "见 README",
     "categories": [
@@ -7680,14 +7679,14 @@
       "自托管服务"
     ],
     "tags": [
-      "自托管",
-      "大模型",
       "AI对话",
+      "自托管",
       "智能体",
+      "多模型接入",
       "MCP",
-      "多模型接入"
+      "多用户"
     ],
-    "translatedAt": "2026-12-25T23:31:17.453Z"
+    "translatedAt": "2027-01-02T00:52:56.213Z"
   },
   "ViggoZ/hackernews-cn": {
     "positioning": "HackerNews 中文版，AI 自动翻译热门科技资讯",
@@ -7840,27 +7839,27 @@
     "translatedAt": "2026-10-21T17:47:48.317Z"
   },
   "monkeyWie/gopeed-extension-bilibili": {
-    "positioning": "Gopeed 的 B 站视频下载扩展，支持分 P 批量与 8K 画质",
-    "summary": "该扩展为下载器 Gopeed 增加 B 站视频解析能力，粘贴视频链接或 b23.tv 分享短链即可下载，支持全部分 P、指定分 P 及分 P 范围批量下载。最高可选 8K 画质与 HDR、杜比视界，并通过 FFmpeg 自动合并音视频为 MP4，高画质需配置相应权限的账号 Cookie。",
+    "positioning": "Gopeed 的 B 站视频下载扩展，支持分 P 批量与最高 8K 画质",
+    "summary": "Gopeed 下载器的扩展插件，粘贴 B 站视频链接或 b23.tv 短链即可下载视频。支持最高 8K 画质、HDR 与杜比视界、仅音频和弹幕下载，并通过 FFmpeg 自动合并音视频为 MP4。可批量解析分 P 视频与合集，配置 Cookie 后还能解锁登录及大会员画质。",
     "scenarios": [
-      "批量下载 B 站分 P 视频",
-      "保存高清课程教程离线学习",
-      "通过 b23.tv 短链快速下载",
-      "收藏喜欢的视频备档"
+      "下载 B 站视频离线观看",
+      "批量下载多分 P 视频和合集",
+      "高清或 HDR 画质收藏视频",
+      "仅提取音频或下载弹幕",
+      "配合 Gopeed 管理下载任务"
     ],
-    "quickStart": "打开 Gopeed 的扩展页面，输入 `https://github.com/monkeyWie/gopeed-extension-bilibili`，点击安装。",
+    "quickStart": "打开 Gopeed 的扩展页面，输入 https://github.com/monkeyWie/gopeed-extension-bilibili，点击安装。",
     "categories": [
       "效率工具"
     ],
     "tags": [
-      "Gopeed扩展",
       "B站下载",
+      "Gopeed",
       "视频下载",
-      "分P批量下载",
-      "FFmpeg"
+      "分P下载",
+      "弹幕"
     ],
-    "sourceHash": "1411fb33148d87c7054e52fa4035767dc0727ca4b34761a35b2f9e3a0b032323",
-    "translatedAt": "2026-11-10T02:23:51.597Z"
+    "translatedAt": "2027-01-02T00:52:59.250Z"
   },
   "boypt/openssh-rpms": {
     "positioning": "为 CentOS/RHEL 系发行版回移上游 OpenSSH 并打包 RPM 的脚本",
@@ -9398,28 +9397,27 @@
     "translatedAt": "2026-10-21T17:50:12.975Z"
   },
   "maboloshi/github-chinese": {
-    "positioning": "将 GitHub 界面全面汉化的浏览器用户脚本",
-    "summary": "基于 Tampermonkey、Violentmonkey 等脚本管理器的用户脚本，可将 GitHub 的菜单栏、按钮、标题等界面元素全面翻译为简体中文。支持智能正则匹配、仓库描述人机翻译和时间元素本地化，词库每周自动更新，兼容 Chrome、Firefox、Safari 等主流浏览器及 VS Code 集成浏览器。",
+    "positioning": "GitHub 界面全面中文化的浏览器用户脚本",
+    "summary": "基于 Tampermonkey、Violentmonkey 等脚本管理器的 GitHub 汉化脚本，通过词库与智能正则将菜单、按钮、标题等界面元素全面翻译为中文。支持项目描述人机翻译、时间元素自动本地化，词库每周自动更新，兼容 Chrome、Firefox、Safari 等主流浏览器及 VS Code 集成浏览器。",
     "scenarios": [
-      "日常浏览 GitHub 汉化界面",
-      "帮助新手降低 GitHub 使用门槛",
-      "移动端 Via 浏览器访问汉化",
-      "VS Code 集成浏览器界面汉化",
-      "仓库描述自动机翻辅助阅读"
+      "日常浏览 GitHub 界面汉化",
+      "新手降低英文界面阅读门槛",
+      "Safari 全平台汉化 GitHub",
+      "移动端 Via 浏览器汉化使用",
+      "VS Code 内嵌浏览器汉化"
     ],
     "quickStart": "见 README",
     "categories": [
       "效率工具"
     ],
     "tags": [
-      "GitHub汉化",
+      "GitHub",
+      "界面汉化",
       "油猴脚本",
-      "Tampermonkey",
-      "用户脚本",
-      "界面翻译"
+      "翻译",
+      "浏览器扩展"
     ],
-    "sourceHash": "4c48e820e0e1b76064f5e33aeb7adc4af9e06b40f78fb89d4e42b444ffa79c60",
-    "translatedAt": "2026-11-15T23:30:02.148Z"
+    "translatedAt": "2027-01-02T00:53:03.591Z"
   },
   "BloopAI/bloop": {
     "positioning": "Rust 打造的 AI 代码搜索引擎，用自然语言检索理解代码",
@@ -9623,16 +9621,16 @@
     "translatedAt": "2026-10-21T17:50:30.814Z"
   },
   "solidSpoon/DashPlayer": {
-    "positioning": "专为英语学习打造的视频播放器，沉浸式看视频提升英语",
-    "summary": "一款基于 Electron 的跨平台桌面视频播放器，专为英语学习者设计。支持双语字幕、按句跳转与重复播放、悬停查词、AI 整句学习和词汇工坊，内置本地语音识别模型可为无字幕视频一键生成字幕，覆盖 Windows、macOS 和 Linux。",
+    "positioning": "专为英语学习打造的开源视频播放器，沉浸语境轻松学英语",
+    "summary": "DashPlayer 是一款基于 Electron 开源的视频播放器，专为英语学习设计，支持双语字幕、按句跳转、悬停查词与 AI 整句语法拆解。内置本地语音识别模型，无需配置 API 即可为无字幕视频生成字幕，词汇工坊还能自动截取生词片段集中复习。跨平台支持 Windows、macOS 和 Linux。",
     "scenarios": [
-      "看美剧泛听磨耳朵",
-      "逐句精听攻克长难句",
-      "生词语境集中复习",
-      "无字幕视频生成字幕",
-      "沉浸式英语学习"
+      "通过美剧等英文视频练听力",
+      "逐句重复播放做精听训练",
+      "悬停查词积累生词真实语境",
+      "为无字幕视频离线生成字幕",
+      "长难句语法拆解与AI问答"
     ],
-    "quickStart": "chmod +x DashPlayer-*.AppImage\n./DashPlayer-*.AppImage\n# Debian/Ubuntu 系\nsudo dpkg -i dashplayer_*.deb\n# Fedora/RHEL 系\nsudo rpm -i dashplayer-*.rpm",
+    "quickStart": "# Windows/macOS：从 GitHub Releases 页面下载安装包双击安装\n# Linux AppImage（免安装，推荐）\nchmod +x DashPlayer-*.AppImage\n./DashPlayer-*.AppImage\n# Debian/Ubuntu 系\nsudo dpkg -i dashplayer_*.deb\n# Fedora/RHEL 系\nsudo rpm -i dashplayer-*.rpm",
     "categories": [
       "学习资源",
       "效率工具"
@@ -9640,12 +9638,11 @@
     "tags": [
       "英语学习",
       "视频播放器",
-      "听力",
       "AI字幕",
-      "美剧",
+      "听力精听",
       "桌面应用"
     ],
-    "translatedAt": "2026-12-19T22:28:02.765Z"
+    "translatedAt": "2027-01-02T00:53:08.927Z"
   },
   "zhangguanzhang/docker-need-to-know": {
     "positioning": "Docker 易错点与规范总结，助你快速上手避坑",
@@ -10472,15 +10469,15 @@
     "translatedAt": "2026-10-21T17:51:31.937Z"
   },
   "danicat/pacgo": {
-    "positioning": "用 Go 编写终端吃豆人游戏的趣味教程",
-    "summary": "Pac Go 是一个通过从零编写终端版吃豆人游戏来学习 Go 语言的分步教程，游戏界面使用 emoji 渲染。教程涵盖输入输出、函数、指针、并发等语言特性，还介绍了终端转义序列的相关知识。该项目曾在多场技术大会上分享，采用 MIT 许可证开源。",
+    "positioning": "以终端吃豆人游戏为主线、边玩边学的 Go 编程教程",
+    "summary": "Pac Go 是一个用 Go 编写的终端版吃豆人游戏，同时也是一套循序渐进的 Go 语言教程。开发过程覆盖输入输出、函数、指针、并发及终端转义序列等知识点，每个步骤配有讲解、示例代码与自动化测试，适合边玩边学。",
     "scenarios": [
       "Go 语言入门学习",
-      "通过做游戏实践编程",
-      "终端游戏开发参考",
-      "编程教学演示素材"
+      "通过游戏项目练习并发",
+      "终端 CLI 游戏开发参考",
+      "编程教学与演讲示例"
     ],
-    "quickStart": "go run main.go\ngo build\n./pacgo",
+    "quickStart": "go run main.go\ngo build\n./pacgo\ngo test ./...",
     "categories": [
       "学习资源",
       "游戏娱乐"
@@ -10490,10 +10487,10 @@
       "吃豆人",
       "终端游戏",
       "编程教程",
-      "游戏开发"
+      "入门学习",
+      "CLI"
     ],
-    "sourceHash": "bbb171fdf5688cf8a23c2174596c0f983750f1dec79167355a64022e19534524",
-    "translatedAt": "2026-10-21T17:51:33.738Z"
+    "translatedAt": "2027-01-02T00:53:07.145Z"
   },
   "Foundry376/Mailspring": {
     "positioning": "跨平台开源邮件客户端，支持AI自定义视图与日历集成",
@@ -11522,29 +11519,29 @@
     "translatedAt": "2026-10-21T17:52:59.775Z"
   },
   "yihong0618/bilingual_book_maker": {
-    "positioning": "用 AI 翻译制作双语电子书的命令行工具",
-    "summary": "基于大语言模型的翻译工具，可将 epub、txt、md、srt、pdf 文件制作成双语版本。支持 OpenAI、Claude、Gemini、DeepL、谷歌等十余种翻译服务，会话模式让全书译名和风格保持一致，还能将 PDF 转为带目录的双语 EPUB。",
+    "positioning": "用 AI 大模型翻译电子书并生成双语对照版本的命令行工具",
+    "summary": "bilingual_book_maker 是一个基于大模型的 AI 翻译工具，支持将 epub/txt/md/srt/pdf 等格式文件翻译并生成双语对照版本，PDF 还可转为带目录的双语 EPUB。它兼容 OpenAI、Anthropic、Gemini、DeepL、Google、彩云、腾讯等多种翻译服务和任意 OpenAI 兼容接口，并提供会话上下文保持译名一致、术语表、断点续译、多章节并行等功能。",
     "scenarios": [
-      "外文书籍双语对照阅读",
-      "字幕文件批量翻译",
-      "PDF 论文转双语 EPUB",
-      "公版书多语言版本制作",
-      "技术文档与 Markdown 翻译"
+      "翻译公版外文电子书",
+      "制作中英对照阅读材料",
+      "翻译 SRT 视频字幕",
+      "学术论文 PDF 转双语 EPUB",
+      "批量翻译 Markdown 文档"
     ],
-    "quickStart": "pip install -U bbook_maker\npython3 make_book.py --book_name test_books/animal_farm.epub --provider openai --test --use_context session\ndocker pull ghcr.io/yihong0618/bilingual_book_maker:latest",
+    "quickStart": "pip install -r requirements.txt      # or: pip install -U bbook_maker\ncp bbm_providers.example.json bbm_providers.json\npython3 make_book.py --book_name test_books/animal_farm.epub --provider openai --test --use_context session",
     "categories": [
       "人工智能",
       "效率工具"
     ],
     "tags": [
       "AI翻译",
-      "电子书",
-      "双语阅读",
+      "双语电子书",
       "EPUB",
-      "ChatGPT",
-      "命令行工具"
+      "大模型",
+      "命令行工具",
+      "ChatGPT"
     ],
-    "translatedAt": "2026-12-03T20:16:49.560Z"
+    "translatedAt": "2027-01-02T00:53:10.474Z"
   },
   "Chanzhaoyu/chatgpt-web": {
     "positioning": "基于 Express 和 Vue3 的自托管 ChatGPT 网页应用",
@@ -13416,16 +13413,15 @@
     "translatedAt": "2026-10-21T17:55:33.101Z"
   },
   "starship/starship": {
-    "positioning": "跨 Shell 的极速可定制终端提示符",
-    "summary": "Starship 是用 Rust 编写的跨 Shell 提示符工具，支持 Bash、Zsh、Fish、PowerShell 等几乎所有主流 Shell 和操作系统。它速度极快，可智能显示 Git 状态、语言版本等上下文信息，且每个细节都可通过配置文件自定义。",
+    "positioning": "跨 Shell 的极简高速可定制终端提示符工具",
+    "summary": "Starship 是一款用 Rust 编写的跨平台终端提示符工具，支持 Bash、Zsh、Fish、PowerShell 等几乎所有主流 Shell。它以极快的速度在提示符中显示 Git 状态、语言版本等上下文信息，每个细节均可通过配置自定义，几分钟即可安装上手。",
     "scenarios": [
-      "美化 Linux/macOS 终端提示符",
-      "跨 Shell 统一提示符体验",
-      "快速查看 Git 仓库状态",
-      "显示语言与运行时版本",
-      "替代 Oh My Zsh 主题方案"
+      "统一多系统多 Shell 的提示符体验",
+      "快速查看 Git 与语言运行环境状态",
+      "替代 Oh My Zsh 主题提升终端速度",
+      "深度定制个性化命令行提示符"
     ],
-    "quickStart": "curl -sS https://starship.rs/install.sh | sh\nbrew install starship\neval \"$(starship init zsh)\"",
+    "quickStart": "curl -sS https://starship.rs/install.sh | sh\nbrew install starship\ncargo install starship --locked\neval \"$(starship init zsh)\"",
     "categories": [
       "CLI工具",
       "效率工具"
@@ -13434,11 +13430,10 @@
       "终端提示符",
       "Shell",
       "Rust",
-      "跨平台",
-      "命令行美化"
+      "命令行",
+      "开发者工具"
     ],
-    "sourceHash": "b900d0fa369ce3f77962e59f4c51619c793fa1cc0a66a5c4999d9ec5c916570d",
-    "translatedAt": "2026-11-15T23:31:12.896Z"
+    "translatedAt": "2027-01-02T00:53:12.620Z"
   },
   "JanDeDobbeleer/oh-my-posh": {
     "positioning": "跨平台低延迟的命令行提示符主题引擎，高度可定制",
@@ -15039,18 +15034,18 @@
     "translatedAt": "2026-12-08T06:31:41.051Z"
   },
   "mobile-next/mobile-mcp": {
-    "positioning": "让 AI 代理操控 iOS/Android 应用的 MCP 服务器",
-    "summary": "这是一个 MCP 服务器，让 Claude Code、Cursor 等 AI 代理直接驱动 iOS/Android 应用与设备，支持模拟器、仿真器和真机。基于无障碍树生成结构化快照，无需视觉模型即可操控应用，仅在必要时回退到截图加坐标。提供点击、滑动、应用安装、录屏、日志与崩溃报告收集等完整设备控制能力，无需 XCUITest 或 Espresso 等平台专业知识。",
+    "positioning": "让 AI 代理驱动 iOS/Android 应用的 MCP 服务器",
+    "summary": "Mobile MCP 是一个面向移动开发与自动化的 MCP 服务器，让 AI 代理通过无障碍快照或截图坐标操控原生 iOS/Android 应用，支持模拟器、仿真器和真机。它以无障碍树驱动为主、无需视觉模型，一套 API 覆盖双平台，提供点击滑动、应用安装启动、屏幕录制、日志与崩溃报告采集等完整设备控制。兼容 Claude Code、Codex、Cursor 等任意 MCP 客户端，并可接入云端真机规模化执行。",
     "scenarios": [
-      "AI 代理自动化测试移动应用",
-      "多步骤用户旅程自动化验证",
-      "表单填写与数据录入自动化",
-      "从屏幕读取结构化数据",
-      "CI/CD 移动端测试集成"
+      "原生应用自动化测试",
+      "AI 驱动多步用户流程",
+      "移动端表单与数据录入",
+      "屏幕信息提取与数据采集",
+      "CI/CD 移动端回归测试"
     ],
     "quickStart": "npx @mobilenext/mobile-mcp@latest install",
     "categories": [
-      "移动开发",
+      "人工智能",
       "测试工具"
     ],
     "tags": [
@@ -15061,7 +15056,7 @@
       "AI代理",
       "自动化测试"
     ],
-    "translatedAt": "2026-11-24T04:22:32.142Z"
+    "translatedAt": "2027-01-02T00:52:39.486Z"
   },
   "pingdotgg/t3code": {
     "positioning": "开源编码智能体控制平台，用电脑或手机操控 AI 编程代理",
@@ -15486,52 +15481,53 @@
     "translatedAt": "2026-12-24T23:40:44.021Z"
   },
   "fullstorydev/grpcurl": {
-    "positioning": "gRPC 版 curl，命令行调用与调试 gRPC 服务",
-    "summary": "grpcurl 是一款类似 curl 的命令行工具，用于从命令行调用 gRPC 服务的 RPC 方法。它接受 JSON 格式输入并自动转换为 protobuf 二进制编码发送，解决了普通 curl 难以与 gRPC 交互的问题。支持一元、流式及双向流式调用，以及 TLS/mTLS 配置，并可通过服务器反射、proto 源文件或 protoset 文件浏览服务接口定义。",
+    "positioning": "gRPC 界的 curl，命令行调用与调试 gRPC 服务",
+    "summary": "grpcurl 是一款与 gRPC 服务器交互的命令行工具，相当于 gRPC 版的 curl。它接收 JSON 格式请求并自动转换为 protobuf 二进制编码，支持一元、流式乃至双向流式 RPC 调用，并可通过服务器反射、proto 源文件或 protoset 文件解析服务定义。项目还提供 Go 库包，方便构建其他动态调用 gRPC 端点的工具。",
     "scenarios": [
-      "命令行调用 gRPC 接口",
-      "微服务接口调试测试",
-      "浏览服务与消息定义",
-      "脚本中自动化调用 RPC",
-      "验证流式 RPC 通信"
+      "命令行调试与测试 gRPC 接口",
+      "浏览 gRPC 服务的接口定义",
+      "在脚本和流水线中自动化调用 RPC",
+      "联调流式与双向流式接口",
+      "排查 TLS 与 mTLS 连接问题"
     ],
-    "quickStart": "brew install grpcurl\ngo install github.com/fullstorydev/grpcurl/cmd/grpcurl@latest\ngrpcurl -plaintext grpc.server.com:80 my.custom.server.Service/Method",
+    "quickStart": "brew install grpcurl\ndocker pull ghcr.io/fullstorydev/grpcurl:latest\ngo install github.com/fullstorydev/grpcurl/cmd/grpcurl@latest",
     "categories": [
       "CLI工具",
-      "后端框架"
+      "测试工具"
     ],
     "tags": [
       "gRPC",
       "命令行工具",
+      "protobuf",
       "接口调试",
-      "Protobuf",
       "微服务"
     ],
-    "translatedAt": "2026-12-25T23:30:59.319Z"
+    "translatedAt": "2027-01-02T00:52:41.010Z"
   },
   "Blue-B/Cueaxis": {
-    "positioning": "本地运行的桌面应用，视频转 SRT 字幕并离线翻译，免注册无云端",
-    "summary": "Cueaxis（原名 WhisperSubTranslate）是一款本地优先的免费桌面应用，基于 whisper.cpp 将视频或音频转写为 SRT 字幕，并可用本地 Hy-MT3 模型或 DeepL、OpenAI 等在线引擎翻译成 15 种语言。数据、模型与任务历史全部保存在本地，使用不限量、无需注册，支持 GPU 加速。内置 Studio 编辑器可对照视频校正字幕，导出 SRT/VTT/ASS 或烧录进视频。",
+    "positioning": "完全本地离线的视频字幕生成与翻译桌面应用",
+    "summary": "Cueaxis 是一款本地运行的桌面应用，基于 Whisper 或 Cohere Transcribe 2 将视频、音频转为 SRT 字幕，再用 Hy-MT3 模型离线翻译成 15 种语言，全程无需注册、文件不上传。内置 Studio 编辑器可边看视频边校正字幕与时间轴，支持烧录字幕、多语言音轨切换及导出 SRT/VTT/ASS，也可用自有 API Key 调用 DeepL、OpenAI 等在线翻译。",
     "scenarios": [
-      "为外语视频生成并翻译字幕",
-      "离线翻译已有 SRT 文件",
-      "视频多语言本地化制作",
-      "隐私敏感内容的本地转写",
-      "外语学习时给视频配字幕"
+      "给无字幕视频生成翻译字幕",
+      "离线处理隐私敏感视频素材",
+      "批量翻译已有 SRT 字幕文件",
+      "校正字幕文本与时间轴",
+      "为视频添加双语字幕轨"
     ],
-    "quickStart": "# 普通用户：下载最新 Windows x64 ZIP，解压后运行 Cueaxis.exe（github.com/Blue-B/Cueaxis/releases/latest）\n# 开发者运行：\nnpm ci\nnpm start",
+    "quickStart": "Windows：从 Releases 下载 Cueaxis-v<version>-win-x64.zip 解压后运行 Cueaxis.exe\nLinux 源码运行：\nsudo apt install cmake build-essential git xz-utils ffmpeg\nnpm ci\nnpm start",
     "categories": [
-      "效率工具",
-      "人工智能"
+      "人工智能",
+      "效率工具"
     ],
     "tags": [
       "字幕生成",
       "语音识别",
-      "离线翻译",
-      "本地优先",
-      "隐私保护"
+      "机器翻译",
+      "Whisper",
+      "离线本地",
+      "视频工具"
     ],
-    "translatedAt": "2026-12-25T23:31:10.504Z"
+    "translatedAt": "2027-01-02T00:52:46.513Z"
   },
   "KnowifyLab/Understand-Anything": {
     "positioning": "把代码库变成可探索、可提问的交互式知识图谱",
@@ -16018,5 +16014,30 @@
       "学习资源"
     ],
     "translatedAt": "2027-01-01T00:53:06.332Z"
+  },
+  "yasirnoori/unslop-dashboard": {
+    "positioning": "将 AI 生成的仪表盘改造为专业设计感的 Claude 技能",
+    "summary": "unslop-dashboard 是一个 Claude 技能，作者将 Figma 设计规则转化为 AI 可执行的设计方法。它按空间、配色、图标、字体、图表五层逐层优化 AI 生成的界面，同时保留原始数据和内容不变。附带现成的 CSS 组件库和无依赖图表脚本，适用于仪表盘、后台面板等产品界面。",
+    "scenarios": [
+      "美化 AI 生成的仪表盘",
+      "重设计后台管理面板",
+      "统一产品界面视觉规范",
+      "为真实数据生成小图表",
+      "保留品牌色的界面改造"
+    ],
+    "quickStart": "git clone https://github.com/yasirnoori/unslop-dashboard.git\nmkdir -p ~/.claude/skills\ncp -r unslop-dashboard/unslop-dashboard ~/.claude/skills/",
+    "categories": [
+      "人工智能",
+      "设计资源"
+    ],
+    "tags": [
+      "Claude技能",
+      "UI设计",
+      "仪表盘",
+      "设计规范",
+      "AI编程",
+      "前端美化"
+    ],
+    "translatedAt": "2027-01-02T00:52:35.803Z"
   }
 }
